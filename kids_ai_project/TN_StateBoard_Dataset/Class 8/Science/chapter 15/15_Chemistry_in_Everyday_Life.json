@@ -1,0 +1,766 @@
+{
+  "class": 8,
+  "subject": "Science",
+  "medium": "English",
+  "chapter_number": 15,
+  "chapter_name": "Chemistry in Everyday Life",
+  "source": {
+    "filename": "8th-science-english-medium-2024.pdf",
+    "edition": 2024,
+    "textbook_pages": [
+      166,
+      179
+    ],
+    "pdf_pages": [
+      170,
+      183
+    ]
+  },
+  "learning_objectives": [
+    "know about different types of hydrocarbons.",
+    "understand the fomation of fossil fuels.",
+    "list out the properties and uses of different fuel gases.",
+    "understand the process involved in the refining of petroleum.",
+    "know about the types and uses of coal.",
+    "know about the characteristics of ideal fuel.",
+    "list out the applications of solar energy."
+  ],
+  "introduction": "When we hear the word chemistry we\nthink of chemical reactions conducted in the\nlaboratories. But chemistry is beyond that.\nWe can find chemistry in everything in our\nsurrounding. It is in the air we breathe, the\nfood we eat and in everything we use in our\ndaily life. Our body is made of elements like\nnitrogen, phosphorous, hydrogen, oxygen,\ncalcium, potassium, sulphur, magnesium etc.\nAll the chemical reactions taking place in our\nbody are due to chemistry.\nOur whole life is dependent on various\nchemical compounds. Among them,\nhydrocarbons are the most important one.\nThey find application in our daily life. We\ncan say that the whole civilization is driven\nby hydrocarbons because they make up\nthe fossil fuels petroleum, coal and natural\ngas. In this lesson we are going to study\nabout different types of hydrocarbons, fossil\nfuels like petroleum, coal and natural gas,\ncharacteristics of fuel and solar energy and its\napplications.",
+  "topics": [
+    {
+      "topic_id": "15.1",
+      "title": "Hydrocarbons",
+      "content": "Hydrocarbons are the organic compounds\nconsisting of carbon and hydrogen atoms. They\nare combustible and produce large amount\nof heat energy along with carbon dioxide\nand water vapour, on burning. Hence, many\nhydrocarbons are used as fuels.",
+      "source_pages": [
+        166,
+        167,
+        168
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.1.1",
+      "title": "Sources of Hydrocarbons",
+      "content": "Hydrocarbons occur naturally and they\nare found in fossil fuels like crude oil, natural\ngas and coal. About 300 million years ago plants\nand animals died and they were buried on the\nocean floor. Overtime they were covered by silt\nand soil layers.\nThen they were buried deep inside the\nearth and compressed through temperature\nand pressure and converted to fossil fuels like\noil and natural gas. These fuels are found in\nporous rocks which lie below large bodies of\nwater, especially oceans. By drilling these rocks\nhydrocarbons can be extracted. Hydrocarbons\nare present in different trees and plants also.\n\nCHEMISTRY\nIN EVERYDAY LIFE\n15",
+      "source_pages": [
+        166
+      ],
+      "parent_topic_id": "15.1"
+    },
+    {
+      "topic_id": "15.1.2",
+      "title": "Properties of Hydrocarbons",
+      "content": "Among all the chemical compounds\nhydrocarbons have some unique properties.\nSome of them are given below.\n• Most of the hydrocarbons are insoluble in\nwater.\n• Hydrocarbons are less dense than water. So\nthey float on top of water.\n• Most hydrocarbons react with oxygen to\nproduce carbon dioxide and water.\n• Hydrocarbons can be gases (E.g. methane\nand propane), liquids (E.g. hexane and\nbenzene) or waxes (paraffin).\n• Hydrocarbons are capable of making bonds\nwith one another. This property is known\nas catenation (chain formation). Due to\nthis property they form more number of\ncomplex molecules.",
+      "source_pages": [
+        167
+      ],
+      "parent_topic_id": "15.1"
+    },
+    {
+      "topic_id": "15.1.3",
+      "title": "Types of Hydrocarbons",
+      "content": "In hydrocarbons carbon and hydrogen\natoms are linked together through different\nchemical bonds. Depending on the bond\nbetween these atoms there are number of\nhydrocarbons. The four general classes of\nhydrocarbons are: alkanes, alkenes, alkynes and\narenes. Some of the common hydrocarbons are\nmethane, ethane, propane, butane and pentane.\nMethane is the simplest hydrocarbon in\nwhich four hydrogen atoms are linked with one\ncarbon atom. It is a colourless, odourless and\ninflammablegas.Itisaneco-friendlyfuelbecause\nit does not produce any harmful products. It is\nused as a fuel in electricity generation. Methane\nis also known as marsh gas as it is present in\nmarshes. Dead and decaying plants and animals\nrelease methane gas. It is a renewable source of\nenergy. Sewage sludge can also be decomposed by\nmicroorganisms to produce methane gas along\nwith impurities like carbon dioxide and hydrogen\nsulphide. After removing these impurities,\nmethane gas can be used as an efficient fuel.\nFigure 15.2 Structure of methane\nActivity 1\nMake a model using clay and match sticks for\nthe following hydrocarbons.\nName Formula Structure\nMethane CH4\nEthane C2\nH6\nPropane C3\nH8\nButane C4\nH10\nPentane C5\nH12\nFigure 15.1 Formation of Hydrocarbons\nPropane is an odourless and highly\ninflammable gas. It is heavier than air. It\nis liquefied through pressurisation and\ncommonly used as LPG (Liquefied Petroleum\nGas) along with butane. Propane is used as fuel\nin heating, cooking and vehicles. Propane can\nalso be used as refrigerants.\nFigure 15.3 LPG Cylinders\nPropane is used in LPG\ncylinders. Since it is an\nodouress gas, any leakage\ncannot be detected. Hence, a chemical by\nname Mercaptan is mixed with LPG to help\nin detection of any leakage of LPG.\nButane is a gas at room temperature\nand atmospheric pressure. They are highly\nflammable, colorless gases that quickly vaporize\nat room temperature. Butane is used as a fuel\ngas and propellant in aerosol sprays such as\ndeodorants. Pure forms of butane can be used\nas refrigerants. Butane is also used as lighter\nfuel for a common lighter or butane torch.\nPentanes are liquids with low boiling\npoint. They are used as fuels and solvents in\nthe laboratory. They are also used to produce\npolystyrene.",
+      "source_pages": [
+        167,
+        168
+      ],
+      "parent_topic_id": "15.1"
+    },
+    {
+      "topic_id": "15.2",
+      "title": "Natural Gas",
+      "content": "Natural gas is a naturally occurring\nhydrocarbon gas mixture consisting primarily\nof methane along with other higher alkanes\nand a small percentage of carbon dioxide,\nnitrogen and hydrogen sulphide (H2\nS). If the\nnatural gas contains lower hydrocarbons like\nmethane and ethane, it is called dry gas. If\nhigher hydrocarbons like propane and butane\nare also present in the gas, it is called wet gas.\nNatural gas is always found above the oil in\nthe oil wells. This gas is trapped inside the small\nspaces in underground rocks called reservoirs.\nConventional natural gas can be extracted\nthrough drilling wells. Natural gas can also be\nfound in reservoirs with oil and is extracted\nalong with oil. This is called associated gas.\nNatural gas is a fossil fuel used as a source\nof energy for heating, cooking and electricity\ngeneration. Natural gas occurs in Tripura,\nRajasthan, Maharashtra, Andhra Pradesh\n(Krishna, Godavari Basins) and Tamil Nadu\n(Cauveri Delta). It is also formed by the\ndecomposition of organic matter in marshy\nareas and waste sewages. The natural gas\nformed by this way contains mainly methane.\nFigure 15.4 Extraction of natural gas\nActivity 2\nTake a glass bottle and put some leaves, twigs,\nwaste paper and saw-dust in it. Pour some\nwater in it and keep it for 20 days. Open the\nbottle and bring a glowing splinter near the\nmouth. You can see a gas burning near the\nmouth showing its combustible nature. It is\ndue to the evolution of natural gas.",
+      "source_pages": [
+        168,
+        169
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.2.1",
+      "title": "Uses of Natural Gas",
+      "content": "• Natural gas is used as an industrial and\ndomestic fuel.\n• It is used in thermal power stations.\n• It is used as fuel in vehicles as an alternative\nfor petrol and diesel.\n• When heated it decomposes and forms\nhydrogen and carbon. Hydrogen thus formed\nis used in the manufacture of fertilizers.\n• It is used to manufacture chemicals, fabrics,\nglass, steel, plastics and paints.\n• It is also used in electricity generation.\nFigure 15.5 Uses of natural gas\nModerate temperature\nand humidity is needed to\nkeep paintings and other\nancient artifacts from being destroyed by\nenvironmental factors. Thus natural gas is\nused in museums to protect the monuments.",
+      "source_pages": [
+        169
+      ],
+      "parent_topic_id": "15.2"
+    },
+    {
+      "topic_id": "15.2.2",
+      "title": "Advantages of Natural Gas",
+      "content": "• It produces lot of heat as it can be easily\nburnt.\n• It does not leave any residue.\n• It burns without smoke and so causes no\npollution.\n• This can be easily supplied through pipes.\n• It can be directly used as fuel in homes and\nindustries.",
+      "source_pages": [
+        169
+      ],
+      "parent_topic_id": "15.2"
+    },
+    {
+      "topic_id": "15.2.3",
+      "title": "Compressed Natural Gas",
+      "content": "When the natural gas is compressed at\nhigh pressure, it is called Compressed Natural\nGas (CNG). Nowadays it is used as fuel in\nautomobiles. The primary hydrocarbon\npresent in CNG is methane (88.5%). Natural\ngas is liquefied for shipping in large tankers.\nThis is called Liquefied Natural Gas (LNG).\nCNG is stored at high pressure whereas LNG\nis stored in ultra cold liquid form. CNG has the\nfollowing properties.\n• It is the cheapest and cleanest fuel.\n• Vehicles using this gas produce less carbon\ndioxide and hydrocarbon emission.\n• It is less expensive than petrol and diesel.\nMore to Know\nThe average composition of CNG.\nConstituents Percentage\nMethane 88.5\nEthane 5.5\nPropane 3.7\nButane 1.8\nPentane 0.5",
+      "source_pages": [
+        169
+      ],
+      "parent_topic_id": "15.2"
+    },
+    {
+      "topic_id": "15.3",
+      "title": "Other Gases",
+      "content": "Apart from natural gas, there are some\nother gases which are used as fuel. Producer\ngas, coal gas, bio gas and water gas are some\nof them.\nProducer Gas\nProducer gas is a gaseous mixture of\ncarbon monoxide and nitrogen. It is produced\nby passing air mixed with steam, over red hot\ncoke at a temperature of 1100 ˚C. It is used as an\nindustrial fuel for iron and steel manufacturing.\nProducer gas is known by\ndifferent names in different\ncountries. It is referred as Wood\ngas in USA and as Suction gas in UK.\nCoal Gas\nIt is a mixture of gases like hydrogen,\nmethane and carbon monoxide obtained by\nthe destructive distillation of coal. Heating\ncoal in the absence of air is called destructive\ndistillation. It is used in heating open hearth\nfurnace in the manufacture of steel. It is also\nusedasareducingagentincertainmetallurgical\noperations.\nFigure 15.7 Production of coal gas\nHearth\nfurnace\nWater Gas\nItisagaseousmixtureofcarbonmonoxide\nand hydrogen. It is made by passing steam\nover incandescent coke at a temperature of\n1000°C.\nC(g)\n+ H2\nO(g)\nCO(g)\n+ H2 (g)\n1000°C\nIt is also called as syngas or synthesis gas\nas it is used to synthesize methanol and simple\nhydrocarbons. It is used as an industrial fuel also.\nBio-Gas\nBio-gasisamixtureofmethaneandcarbon\ndioxide. It is produced by the decomposition of\nplant and animal waste which form the organic\nmatter. The breaking down of organic matter\nin anaerobic condition (ie., in the absence of\noxygen) leads to the formation of biogas. It is\nan example for renewable source of energy.\nFigure 15.8 Bio-gas\nWaste Tank\nMethane\nSteam\nTurbine\nGenerator\nSteam\n1\n2\n3 4\nActivity 3\nVisit a bio-gas plant in your area with your\nteacher. Find out how it is prepared. Discuss\nabout the uses and advantages of bio gas. In\nwhat way it will be helpful to the people in\nrural area?",
+      "source_pages": [
+        169,
+        170
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.4",
+      "title": "Coal",
+      "content": "Coal is one of the fossil fuels. It is a\nmixture of free carbon and compounds of\ncarbon containing hydrogen, oxygen, nitrogen\nand sulphur. Three hundred million years ago,\nsome plants grew into giant ferns and mosses.\nThese plants got buried into the bottom of the\nsoil. They slowly started to decompose and\nformed a dense, sponge like material called\npeat. Over time peat was compressed due to\nhigh temperature and pressure and coal was\nformed. As coal contains mainly carbon, the\nslow process of conversion of dead vegetation\ninto coal is called carbonization.",
+      "source_pages": [
+        170,
+        171,
+        172,
+        173
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.4.1",
+      "title": "Extraction of Coal",
+      "content": "Coal is extracted from the coal beds found\nbelowthesurfaceoftheearth.Coalfoundinside\nthe earth is broken into pieces by explosives\nand brought above. Depending on the depth of\nthe coal bed, coal is extracted in two ways.\nWater\nH2O 6−8%\nCarbon dioxide\n(CO2)\n5−15%\n15−30%\nCarbon Monoxide (CO)\n2−4%\nMethane\nCH4\nNitrogen (N2)\n45−60%\nHydrogen (H2\n)\n10−20%\nProducer gas\nconstitutents\nFigure 15.6 Composition of Producer Gas\nSurface mining\nIf the coal beds lie within 22 feet of the\nearth’s surface, the top soil is removed and coal\nis dug out. This is called surface mining.\nFigure 15.9 Surface mining of coal\nUnderground mining\nIn some places, coal beds are found very\ndeep inside the earth. In that case underground\ntunnels are made to get this coal. This is called\nunderground mining or deep mining.\nFigure 15.10 Underground mining of coal\nCoal reserves can be found in about 70\ncountries worldwide. The largest coal reserves\nare available in United State, Russia, China,\nAustralia and India. The US is the international\nleader in coal reserves, with nearly 30% of the\nworld’s supply. Coal mining was started in India\nin 1774. India now ranks third among the coal\nproducing countries in the world. USA and\nChina have two third of the world’s coal reserve.",
+      "source_pages": [
+        170,
+        171
+      ],
+      "parent_topic_id": "15.4"
+    },
+    {
+      "topic_id": "15.4.2",
+      "title": "Types of Coal",
+      "content": "Coal is classified into four main categories\nbased on the amounts of carbon it contains and\nthe heat energy it can produce. They are lignite,\nsub bituminous, bituminous and anthracite.\nAmong these four types anthracite is the most\ndesirable one due to its high heat content.\nLignite\nLignite is a brown colored coal of lowest\ngrade. It has the lowest carbon content.\nThe carbon content of lignite is 25 – 35%.\nLignite contains a high amount of water and\nmakes up almost half of our total coal reserves.\nIt is used for electricity generation. The other\nuses include generating synthetic natural gas\nand producing fertilizer products.\nSub-bituminous\nWhen lignite becomes darker and harder\nover time sub-bituminous coal is formed. Sub\nbituminous coal is a black and dull coal. It has\nhigher heating value than lignite and contains\n35-44% carbon. It is used primarily as fuel for\nelectricity power generation. This coal has lower\nsulphurcontentthanothertypesandburnscleaner.\nBituminous\nWith more chemical and physical\nchanges, sub-bituminous coal is developed\ninto bituminous coal. Bituminous coal is\ndark and hard. It contains 45-86% carbon. It\nhas high heating value. It is used to generate\nelectricity. Other important use of this coal is\nFigure 15.11 Types of Coal\nAnthracite\nBituminous\nSub bituminous\nLignite\nto provide coke to iron and steel industries.\nBy-products of this coal can be converted into\ndifferent chemicals which are used to make\npaint, nylon, and many other items.\nAnthracite\nAnthracite is the highest grade coal. It\nhas a very light weight and the highest heat\ncontent. Anthracite coal is very hard, deep\nblack and shiny. It contains 86-97% carbon\nand has a heating value slightly higher than\nbituminous coal. It burns longer with more\nheat and less dust.\nActivity 4\nIn an outline map of India mark the places\nwhere coal mines are found. Also identify the\ntype of coal found in those areas.",
+      "source_pages": [
+        171,
+        172
+      ],
+      "parent_topic_id": "15.4"
+    },
+    {
+      "topic_id": "15.4.3",
+      "title": "Uses of Coal",
+      "content": "• Coal is used to generate heat and electricity.\n• It is used to make derivatives of silicon\nwhich are used to make lubricants,\nwater repellents, resins, cosmetics, hair\nshampoos, and toothpaste.\n• Activated charcoal is used to make face\npacks and cosmetics.\n• Coal is used to make paper.\n• Coal helps to create alumina refineries.\n• Carbonfibrewhichisanextremelystrongbut\nlight weight material is used in construction,\nmountain bikes, and tennis rackets.\n• Activated carbon, used in filters for water\nand air purification and in kidney dialysis\nmachines is obtained from coal.",
+      "source_pages": [
+        172
+      ],
+      "parent_topic_id": "15.4"
+    },
+    {
+      "topic_id": "15.4.4",
+      "title": "Products obtained from coal",
+      "content": "Coal when heated in the absence of air\ndoes not burn but produces many by-products.\nThis process of heating coal in the absence of\nair is called destructive distillation of coal. The\ndestructive distillation of coal can be carried\nout in the laboratories. The apparatus is as\nshown in Figure 15.13.\nPowdered\ncoal\nBoiling tube\nBurner\nE\nA\nC D\nB\nCoal tar\nCoal gas\nWater\n(this dissolves\nammonia to form\nammoniacal\nliquor)\nFigure 15.13 Destructive Distillation\nFinely powdered coal is taken in a test\ntube and heated. At a particular temperature\ncoal breaks down to produce coke, coal tar,\nammonia and coal gas. Coal tar is deposited at\nthe bottom of the second test tube and coal gas\nescapes out through the side tube. Ammonia\nproduced is absorbed in the water, forming\nammonium hydroxide. Finally a black residue\ncalled coke is left in the tube.\nThousands of different products have coal\nor coal by-products as their components. Some\nof them are soap, aspirins (tablet), solvents,\ndyes, plastics, and fibres, such as rayon and\nnylon. The main by products obtained during\ndestructive distillation are coke, coal tar,\nammonia and coal gas.\nCoke\nCoke contains 98% carbon. It is a\nporous, black and the purest form of coal.\nIt is a good fuel and burns without smoke.\nIt is largely used as a reducing agent in the\nLubricant Water proof dress\nActivated\nCharcoal\nCarbon\nFibre\nFigure 15.12 Uses of Coal\nextraction of metals from their ores. It is also\nused in making fuel gases like producer gas\nand water gas.\nCoal tar\nCoal tar is a mixture of different carbon\ncompounds. It is a thick, black liquid with\nunpleasant smell. The fractional distillation of\ncoal tar gives many chemical substances like\nbenzene, toluene, phenol and aniline. They\nare used in the preparation of dyes, explosives,\npaints, synthetics fibers, drugs, and pesticides.\nAnother product obtained from coal tar is\nnaphthalene balls which are used to repel moth\nand other insects.\nCoal gas\nCoal gas also known as town gas is mainly\na mixture of gases like hydrogen, methane and\ncarbon monoxide. The gases present in coal gas\nare combustible and hence, it is an excellent\nfuel. It has high calorific value.\nAmmonia\nThe other by product obtained from coal\nis ammonia. It is used for making fertilizers\nsuch as ammonium sulphate, ammonium\nsuperphosphate etc.\nIt is also known as Black\nDiamond owing to its precious\nnature. On destructive\ndistillation, 1000 kg of coal gives 700 kg of\ncoke, 100 litres of ammonia, 50 litres of coal\ntar and 400 m3 of coal gas.",
+      "source_pages": [
+        172,
+        173
+      ],
+      "parent_topic_id": "15.4"
+    },
+    {
+      "topic_id": "15.5",
+      "title": "Petroleum",
+      "content": "The term ‘petroleum’ is\nderived from the latin words\n‘petra’ meaning rock and\n‘oleum’ meaning oil. It is a\nfossil fuel formed from the\nremains of ancient marine\norganismsthroughdecayingprocess.Petroleum\nisacomplexmixtureofhydrocarbonsthatoccur\nin Earth in liquid, gaseous, or solid form. The\nterm petroleum commonly denotes the liquid\nform, crude oil. But technically petroleum also\nincludes natural gas and bitumen, a solid form.\nThe natural gas and the crude oil constitute the\nprimary fossil fuels.\nFigure 15.14 Petroleum Extraction\nPeople in ancient cultures used\ncrude oil for binding materials.\nIt was also used as a sealant for\nwaterproofing various surfaces.",
+      "source_pages": [
+        173,
+        174,
+        175
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.5.1",
+      "title": "Occurrence of Petroleum",
+      "content": "The chief petroleum producing countries\nare U.S.A, Kuwait, Iraq, Iran, Russia and\nMexico. In India, petroleum is found in\nAssam, Gujarat, Maharashtra (Mumbai),\nE\nW\nN\nS\nNot to Scale\nINDIA\nOUTLINE MAP\nArabian\nSea\nIndian Ocean\nBay of\nBengal\nGujarat\nMumbai\nHigh\nAssam\nFigure 15.15 Places where petroleum is extracted\nAndhra Pradesh (Godavari and Krishna\nbasin) and Tamil Nadu (Cauveri Basins). By\ndrilling through the earth the crude oil is\npumped out from the well as a black liquid.\nThe first oil well in the world\nwas drilled in Pennsylvania,\nUSA in 1859. The second oil\nwell was drilled in Makum, Assam, India\nin 1867.",
+      "source_pages": [
+        173,
+        174
+      ],
+      "parent_topic_id": "15.5"
+    },
+    {
+      "topic_id": "15.5.2",
+      "title": "Refining of crude petroleum",
+      "content": "The crude petroleum obtained from the\nwell is a dark colored viscous liquid which\ncontains many impurities such as water, solid\nparticles and gases like methane and ethane.\nTo make it useful for different purposes, it\nmust be separated into various components.\nThe process of separating petroleum into\nuseful by-products and removal of undesirable\nimpurities is called refining. The steps involved\nin this process are given below.\nFigure 15.16 Crude Oil\nSeparation of water\nThe crude oil obtained from the oil\nwells will have salt water mixed with it. As\nthe first step the water is removed from the\ncrude oil.\nRemoval of sulphur compounds\nThe crude oil will have harmful sulphur\ncompounds as impurities. In this step these\nimpurities are removed.\nFractional distillation\nPetroleum is a mixture of various\nconstituents such as petroleum gas, petrol,\ndiesel, kerosene, lubricating oil, paraffin wax,\netc. The process of separation of various\nconstituents or fractions of petroleum is done\nby fractional distillation in fractionating\ncolumns. The process of heating a mixture of\nliquids having different boiling points and then\nseparating them by cooling is called fractional\ndistillation.\nCrude petroleum is first heated to about\n400°C in a furnace. As the vapours of crude\noil move up the tower, the various fractions\ncondenseaccordingtotheirboilingpointranges.\nThe various fractions of petroleum obtained are\ngiven in Figure 15.17. Many useful substances\nare obtained from petroleum and natural gas.\nThese are termed as ‘petrochemicals’. These are\nused in the manufacture of detergents, fibres,\nand other man-made plastics like polythene.\nHydrogen gas obtained from natural gas, is\nused in the production of fertilizers. Due to\nits great commercial importance, pertoleum is\nalso called ‘black gold’.",
+      "source_pages": [
+        174,
+        175
+      ],
+      "parent_topic_id": "15.5"
+    },
+    {
+      "topic_id": "15.5.3",
+      "title": "Uses of Petroleum",
+      "content": "Products obtained from crude oil have a\nnumber of uses.\n• Liquefied Petroleum Gas or LPG is used in\nhouses as well as in the industry.\n• Diesel and petrol are used as fuels for\nvehicles. It is also used to run electric\ngenerators.\n• Petrol is used as a solvent for dry\ncleaning.\n• Kerosene is used as a fuel for stoves and\nalso in jet planes.\n• Lubricating oil reduces wear and tear and\ncorrosion of machines.\n• Paraffin wax is used to make candles,\nointments, ink, crayons, etc.\n• Bitumen or asphalt is mainly used to\nsurface roads.\nFigure 15.17 Product obtained from petroleum\nActivity 5\nFind out where petroleum is extracted\non a large scale in India. Also list out the\npetroleum refineries in India.",
+      "source_pages": [
+        174
+      ],
+      "parent_topic_id": "15.5"
+    },
+    {
+      "topic_id": "15.6",
+      "title": "Fuel",
+      "content": "Any substance that can produce heat\nand energy on burning is called fuel. We\nuse this heat for various purposes such as\ncooking, heating and many industrial and\nmanufacturing purposes. Some of the fuels\nthat we use in our daily life are wood, coal,\npetrol, diesel and natural gas.",
+      "source_pages": [
+        175,
+        176
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.6.1",
+      "title": "Types of fuel",
+      "content": "Fuels are classified into different types\naccording to their physical state. They are\nclassified into solid, liquid and gaseous fuels.\nSolid fuels\nFuels like wood and coal are in solid state\nand they are called solid fuels. This type of fuel\nwas the first one to be used by man. These fuels\nare easy to store and transport. The production\ncost is also very low.\nLiquid fuels\nMost of the liquid fuels are derived from\nthe fossil remains of dead plants and animals.\nPetroleum oil, coal tar and alcohol are some of\nthe liquid fuels. These fuels give more energy\non burning and burn without ash.\nGaseous fuel\nCoal gas, oil gas, producer gas and\nhydrogen are some of the gaseous fuels. These\nfuels can be easily transported through pipes\nand they do not produce pollution.",
+      "source_pages": [
+        175
+      ],
+      "parent_topic_id": "15.6"
+    },
+    {
+      "topic_id": "15.6.2",
+      "title": "Characteristics of fuel",
+      "content": "An ideal fuel should have the following\ncharacteristics.\n• It should be readily available\n• It should be easily transportable\n• It should be less expensive\n• It should have high calorific value\n• It should produce large amount of heat\n• It should not leave behind any undesirable\nsubstances",
+      "source_pages": [
+        176
+      ],
+      "parent_topic_id": "15.6"
+    },
+    {
+      "topic_id": "15.6.3",
+      "title": "Efficiency of Fuel",
+      "content": "Any fuel contains carbon as its main\nconstituent. During the combustion of fuel\ncarbon combines with oxygen and liberates\nlarge amount of heat. It is expected that a fuel\nliberates maximum amount of heat in the short\ntime. The efficiency of a fuel can be understood\nfrom the following terms.\nSpecific Energy\nSpecific energy is the amount of energy\nproduced by unit mass of a fuel. It is defined as\nthe energy per unit mass. It is used to measure the\nstoredenergyincertainsubstances.ItsunitisJkg-1\n.\nCalorific Value\nIt is the quantity of heat produced by\nthe complete combustion of fuel at constant\npressure and normal conditions. It is measured\nin terms of KJkg-1\n.\nTable 15.1 Calorific value of some fuels\nFuel Calorific Value (KJ/kg)\nCow dung cake 6000 – 8000\nWood 17000 – 22000\nCoal 25000 – 33000\nPetrol 45000\nKerosene 45000\nDiesel 45000\nMethane 50000\nCNG 50000\nLPG 55000\nBiogas 35000 – 40000\nHydrogen 150000\nOctane Number\nOctane number denotes the amount of\noctane present in petrol. The fuel having high\noctane number is called as an ideal fuel.\nCetane Number\nCetane number measures the ignition\ndelay of the fuel in diesel engine. When cetane\nnumber is higher the ignition delay is shorter.\nThe fuel with high cetane number is called as\nthe ideal fuel.\nTable 15.3 Difference between Octane number\nand Cetane number\nOctane Number Cetane Number\nOctane rating is used for\npetrol\nCetane rating is used\nfor diesel\nIt measures the amount\nof octane present in\npetrol.\nIt measures the\nignition delay of the\nfuel in diesel engine.\nOctane number of petrol\ncan be increased by adding\nbenzene or toluene.\nCetane number of\ndiesel can be increased\nby adding acetone.\nThe fuel with high octane\nnumber has low cetane\nnumber\nThe fuel with high\ncetane number has\nlow octane number.",
+      "source_pages": [
+        176
+      ],
+      "parent_topic_id": "15.6"
+    },
+    {
+      "topic_id": "15.7",
+      "title": "Alternative Fuel",
+      "content": "The natural resources in the world have\nbeen used by man in a rapid way and they will\nbe exhausted soon. The traditional fuel that\nwe use today including petroleum are non\nrenewable and they would be depleted soon.\nIt is estimated that coal will last for 148 years,\npetroleum for 40 years and natural gas for 61\nyears. So we need to find alternative sources\nof energy. More over fossil fuels emit harmful\ngases like carbon dioxide, carbon monoxide\nand sulphur dioxide which pollute the\natmosphere. Burning fossil fuels also cause\ntemperature rise in the earth’s atmosphere.\nMany believe that fuel which does not cause\npollution is needed to enhance the quality\nof our environment. Some of the alternative\nfuels are given below.\nBio diesel\nBio diesel is a fuel obtained from vegetable\noils such as soya bean oil, jatropha oil, corn oil,\nsunflower oil, cotton seed oil, rice-bran oil and\nrubber seed oil.\nHydrogen - The future fuel\nHydrogen could be the best\nalternative fuel in the future. It\nis a clean fuel as it gives out only water while\nburning. Moreover, it has the highest energy\ncontent. It does not pollute air.\nWind energy\nWind energy is obtained with the help\nof wind mills. When wind blows, they rotate\nthe blades of the wind mills and electricity\nis produced by the dynamo. Wind mills are\nmostly located at Kayathar, Aralvaimozhi,\nPalladam and Kudimangalam in Tamil Nadu.\nFigure 15.18 Wind Mill\nGobar Gas\nGobar gas is obtained by the fermentation\nof cow dung in the absence of air (anaerobic\nconditions). It mainly contains methane and a\nlittle ethane. It is widely used in rural areas for\ncooking and operating engines.",
+      "source_pages": [
+        176,
+        177
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.8",
+      "title": "Solar Energy",
+      "content": "Sun is the first and foremost energy\nsource that makes life possible on the earth.\nSolar energy is the only viable fuel source\nof non depleting nature for sun provides a\nfree and renewable source of energy. It is the\nrenewable type of energy without endangering\nthe environment. It is the potential source\nto replace the fossil fuel in order to meet the\nneeds of the world. With the advancements\nin science and technology, solar energy has\nbecome more affordable, and it can overcome\nenergy crisis. Solar energy is a clean energy.\nWith the minimum efforts maximum energy\ncan be harnessed using various equipments.",
+      "source_pages": [
+        177
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "15.8.1",
+      "title": "Applications of Solar Energy",
+      "content": "Solar energy has wider applications in\nvarious fields.\n• It is used in solar water heater.\n• It is used in drying of agricultural and\nanimal products.\n• It is used in electric power generation.\n• It is used in solar green houses.\n• It is used in solar pumping and solar\ndistillation. It is used for solar cooking and\nsolar furnaces also.\nFigure 15.19 Solar panel",
+      "source_pages": [
+        177
+      ],
+      "parent_topic_id": "15.8"
+    }
+  ],
+  "tables": [
+    {
+      "title": "Hydrocarbon formulas",
+      "source_page": 167,
+      "columns": [
+        "name",
+        "formula"
+      ],
+      "rows": [
+        [
+          "Methane",
+          "CH4"
+        ],
+        [
+          "Ethane",
+          "C2H6"
+        ],
+        [
+          "Propane",
+          "C3H8"
+        ],
+        [
+          "Butane",
+          "C4H10"
+        ],
+        [
+          "Pentane",
+          "C5H12"
+        ]
+      ]
+    },
+    {
+      "title": "Average composition of CNG",
+      "source_page": 169,
+      "columns": [
+        "constituent",
+        "percentage"
+      ],
+      "rows": [
+        [
+          "Methane",
+          88.5
+        ],
+        [
+          "Ethane",
+          5.5
+        ],
+        [
+          "Propane",
+          3.7
+        ],
+        [
+          "Butane",
+          1.8
+        ],
+        [
+          "Pentane",
+          0.5
+        ]
+      ]
+    },
+    {
+      "title": "Calorific value of some fuels",
+      "source_page": 176,
+      "columns": [
+        "fuel",
+        "kJ/kg"
+      ],
+      "rows": [
+        [
+          "Cow dung cake",
+          "6000–8000"
+        ],
+        [
+          "Wood",
+          "17000–22000"
+        ],
+        [
+          "Coal",
+          "25000–33000"
+        ],
+        [
+          "Petrol",
+          45000
+        ],
+        [
+          "Kerosene",
+          45000
+        ],
+        [
+          "Diesel",
+          45000
+        ],
+        [
+          "Methane",
+          50000
+        ],
+        [
+          "CNG",
+          50000
+        ],
+        [
+          "LPG",
+          55000
+        ],
+        [
+          "Biogas",
+          "35000–40000"
+        ],
+        [
+          "Hydrogen",
+          150000
+        ]
+      ]
+    },
+    {
+      "title": "Petroleum fractions (Figure 15.17)",
+      "source_page": 175,
+      "columns": [
+        "fraction",
+        "boiling_range_C",
+        "uses"
+      ],
+      "rows": [
+        [
+          "Refinery gas",
+          "<40",
+          "Bottled gas"
+        ],
+        [
+          "Petrol",
+          "40–205",
+          "Gasoline"
+        ],
+        [
+          "Naphtha",
+          "60–100",
+          "Chemicals"
+        ],
+        [
+          "Kerosene",
+          "175–325",
+          "Jet fuel, paraffin for lighting and heating"
+        ],
+        [
+          "Diesel",
+          "250–350",
+          "Diesel fuels"
+        ],
+        [
+          "Lubricating oil",
+          "300–370",
+          "Lubricating oils, waxes and polishes"
+        ],
+        [
+          "Fuel oil",
+          "370–600",
+          "Ships, factories and central heating"
+        ],
+        [
+          "Residue",
+          ">600",
+          "Bitumen for roads and roofing"
+        ]
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activity_number": 1,
+      "description": "Make clay and matchstick models of methane, ethane, propane, butane and pentane.",
+      "source_page": 167
+    },
+    {
+      "activity_number": 2,
+      "description": "Observe natural gas evolution from organic waste as described in the textbook.",
+      "source_page": 168
+    },
+    {
+      "activity_number": 3,
+      "description": "Visit a biogas plant with a teacher and discuss its preparation, uses and rural benefits.",
+      "source_page": 170
+    },
+    {
+      "activity_number": 4,
+      "description": "Mark coal mines on an outline map of India and identify coal types.",
+      "source_page": 172
+    },
+    {
+      "activity_number": 5,
+      "description": "Find major petroleum extraction locations and refineries in India.",
+      "source_page": 175
+    }
+  ],
+  "diagrams": [
+    {
+      "figure_id": "15.2",
+      "caption": "Structure of methane",
+      "source_page": 167
+    },
+    {
+      "figure_id": "15.1",
+      "caption": "Formation of Hydrocarbons",
+      "source_page": 167
+    },
+    {
+      "figure_id": "15.3",
+      "caption": "LPG Cylinders",
+      "source_page": 168
+    },
+    {
+      "figure_id": "15.4",
+      "caption": "Extraction of natural gas",
+      "source_page": 168
+    },
+    {
+      "figure_id": "15.5",
+      "caption": "Uses of natural gas",
+      "source_page": 169
+    },
+    {
+      "figure_id": "15.7",
+      "caption": "Production of coal gas",
+      "source_page": 170
+    },
+    {
+      "figure_id": "15.8",
+      "caption": "Bio-gas",
+      "source_page": 170
+    },
+    {
+      "figure_id": "15.6",
+      "caption": "Composition of Producer Gas",
+      "source_page": 170
+    },
+    {
+      "figure_id": "15.9",
+      "caption": "Surface mining of coal",
+      "source_page": 171
+    },
+    {
+      "figure_id": "15.10",
+      "caption": "Underground mining of coal",
+      "source_page": 171
+    },
+    {
+      "figure_id": "15.11",
+      "caption": "Types of Coal",
+      "source_page": 171
+    },
+    {
+      "figure_id": "15.13",
+      "caption": "Destructive Distillation",
+      "source_page": 172
+    },
+    {
+      "figure_id": "15.12",
+      "caption": "Uses of Coal",
+      "source_page": 172
+    },
+    {
+      "figure_id": "15.14",
+      "caption": "Petroleum Extraction",
+      "source_page": 173
+    },
+    {
+      "figure_id": "15.15",
+      "caption": "Places where petroleum is extracted",
+      "source_page": 173
+    },
+    {
+      "figure_id": "15.16",
+      "caption": "Crude Oil",
+      "source_page": 174
+    },
+    {
+      "figure_id": "15.17",
+      "caption": "Product obtained from petroleum",
+      "source_page": 175
+    },
+    {
+      "figure_id": "15.18",
+      "caption": "Wind Mill",
+      "source_page": 177
+    },
+    {
+      "figure_id": "15.19",
+      "caption": "Solar panel",
+      "source_page": 177
+    }
+  ],
+  "chapter_summary": "•\n• Methane is the simplest hydrocarbon in\nwhich four hydrogen atoms are linked with\none carbon atom.\n•\n• Natural gas is a naturally occurring\nhydrocarbon gas mixture consisting\nprimarily of methane.\n•\n• CNG is the cheapest and cleanest fuel.\nVehicles using this gas produce less carbon\ndioxide and hydrocarbon emission. It is less\nexpensive than petrol and diesel.\n•\n• Producer gas is a gaseous mixture of carbon\nmonoxide and nitrogen.\n•\n• Water gas is a gaseous mixture of carbon\nmonoxide and hydrogen. It is also called as\nsyngas or synthesis gas.\n•\n• The term ‘petroleum’ is derived from the\nlatin words ‘petra’ meaning rock and ‘oleum’\nmeaning oil.\n•\n• Any substance that can produce heat and\nenergy on burning is called fuel.\n•\n• Specific energy is defined as the energy per\nunit mass. It is used to measure the stored\nenergy in certain substances. Its unit\nis Jkg-1\n.\n•\n• Cetane number measures the ignition delay\nof the fuel in diesel engine.\n•\n• Solar energy is the energy derived from the\nsun in the form of solar radiation.",
+  "glossary": "Bio Gas Mixture of the gases methane and carbon dioxide.\nCalorific Value The quantity of heat produced by the complete combustion of fuel at\nconstant pressure and normal conditions.\nCatenation The property of carbon atom to form bonds with itself resulting in a\nsingle large structure or chain.\nCNG Compressed natural gas obtained at high pressure.\nDestructive distillation The process of heating coal in the absence of air.\nFractional distillation The process of heating a mixture of liquids having different boiling\npoints and then separating them by cooling.\nHydrocarbons Organic compounds consisting of hydrogen and carbon atoms.\nLPG Liquefied Petroleum Gas\nOctane Number The number which denotes the amount of octane present in petrol.\nWater Gas Gaseous mixture of carbon monoxide and hydrogen.",
+  "exercises": {
+    "multiple_choice_questions": [
+      {
+        "question": "The chemical mixed with LPG that helps in the detection of its leakage is ______.",
+        "options": [
+          "methanol",
+          "ethanol",
+          "camphor",
+          "mercapton"
+        ]
+      },
+      {
+        "question": "Which is known as syn gas?",
+        "options": [
+          "Marsh gas",
+          "Water gas",
+          "Producer gas",
+          "Coal gas"
+        ]
+      },
+      {
+        "question": "The unit of calorific value of fuel is ______.",
+        "options": [
+          "kJ/mol",
+          "kJ/g",
+          "kJ/kg",
+          "J/kg"
+        ]
+      },
+      {
+        "question": "______ is the coal of superior quality.",
+        "options": [
+          "Peat",
+          "Lignite",
+          "Bituminous",
+          "Anthracite"
+        ]
+      },
+      {
+        "question": "The main component of natural gas is ______.",
+        "options": [
+          "methane",
+          "ethane",
+          "propane",
+          "butane"
+        ]
+      }
+    ],
+    "fill_in_the_blanks": [
+      "Producer gas is a mixture of ______ and ______.",
+      "______ is known as marsh gas.",
+      "The term petroleum means ______.",
+      "Heating coal in the absence of air is called ______.",
+      "An example for fossil fuel is ______."
+    ],
+    "match_the_following": {
+      "left": [
+        "Octane rating",
+        "Cetane rating",
+        "Simplest hydrocarbon",
+        "Peat",
+        "Lignite"
+      ],
+      "right": [
+        "Diesel",
+        "Methane",
+        "Petrol",
+        "Brown in colour",
+        "First stage coal"
+      ]
+    },
+    "short_answer_questions": [
+      "What do you mean by catenation?",
+      "Mention the advantages of natural gas.",
+      "Expand CNG. List out its uses.",
+      "Identify the gas known as syngas. Why is it called so?",
+      "Anthracite is known as the highest grade coal. Give reason.",
+      "Distinguish between octane number and cetane number.",
+      "Name the places in Tamilnadu harnessing wind energy from wind mills.",
+      "Solar energy is a non depleting energy. Justify."
+    ],
+    "long_answer_questions": [
+      "Explain the different types of coal.",
+      "What is known as destructive distillation? Write about the products obtained from fractional distillation of petroleum.",
+      "Explain the different types of fuel gases."
+    ],
+    "source_pages": [
+      178,
+      179
+    ],
+    "textbook_answer_key": null
+  },
+  "source_pages": [
+    {
+      "page_number": 166,
+      "pdf_page_number": 170,
+      "content": "Learning Objectives\nAfter the completion of this lesson, students will be able to:\n\n know about different types of hydrocarbons.\n\n understand the fomation of fossil fuels.\n\n list out the properties and uses of different fuel gases.\n\n understand the process involved in the refining of petroleum.\n\n know about the types and uses of coal.\n\n know about the characteristics of ideal fuel.\n\n list out the applications of solar energy.\nIntroduction\nWhen we hear the word chemistry we\nthink of chemical reactions conducted in the\nlaboratories. But chemistry is beyond that.\nWe can find chemistry in everything in our\nsurrounding. It is in the air we breathe, the\nfood we eat and in everything we use in our\ndaily life. Our body is made of elements like\nnitrogen, phosphorous, hydrogen, oxygen,\ncalcium, potassium, sulphur, magnesium etc.\nAll the chemical reactions taking place in our\nbody are due to chemistry.\nOur whole life is dependent on various\nchemical compounds. Among them,\nhydrocarbons are the most important one.\nThey find application in our daily life. We\ncan say that the whole civilization is driven\nby hydrocarbons because they make up\nthe fossil fuels petroleum, coal and natural\ngas. In this lesson we are going to study\nabout different types of hydrocarbons, fossil\nfuels like petroleum, coal and natural gas,\ncharacteristics of fuel and solar energy and its\napplications.\n15.1 Hydrocarbons\nHydrocarbons are the organic compounds\nconsisting of carbon and hydrogen atoms. They\nare combustible and produce large amount\nof heat energy along with carbon dioxide\nand water vapour, on burning. Hence, many\nhydrocarbons are used as fuels.\n15.1.1 Sources of Hydrocarbons\nHydrocarbons occur naturally and they\nare found in fossil fuels like crude oil, natural\ngas and coal. About 300 million years ago plants\nand animals died and they were buried on the\nocean floor. Overtime they were covered by silt\nand soil layers.\nThen they were buried deep inside the\nearth and compressed through temperature\nand pressure and converted to fossil fuels like\noil and natural gas. These fuels are found in\nporous rocks which lie below large bodies of\nwater, especially oceans. By drilling these rocks\nhydrocarbons can be extracted. Hydrocarbons\nare present in different trees and plants also.\n\nCHEMISTRY\nIN EVERYDAY LIFE\n15"
+    },
+    {
+      "page_number": 167,
+      "pdf_page_number": 171,
+      "content": "15.1.2 Properties of Hydrocarbons\nAmong all the chemical compounds\nhydrocarbons have some unique properties.\nSome of them are given below.\n• Most of the hydrocarbons are insoluble in\nwater.\n• Hydrocarbons are less dense than water. So\nthey float on top of water.\n• Most hydrocarbons react with oxygen to\nproduce carbon dioxide and water.\n• Hydrocarbons can be gases (E.g. methane\nand propane), liquids (E.g. hexane and\nbenzene) or waxes (paraffin).\n• Hydrocarbons are capable of making bonds\nwith one another. This property is known\nas catenation (chain formation). Due to\nthis property they form more number of\ncomplex molecules.\n15.1.3 Types of Hydrocarbons\nIn hydrocarbons carbon and hydrogen\natoms are linked together through different\nchemical bonds. Depending on the bond\nbetween these atoms there are number of\nhydrocarbons. The four general classes of\nhydrocarbons are: alkanes, alkenes, alkynes and\narenes. Some of the common hydrocarbons are\nmethane, ethane, propane, butane and pentane.\nMethane is the simplest hydrocarbon in\nwhich four hydrogen atoms are linked with one\ncarbon atom. It is a colourless, odourless and\ninflammablegas.Itisaneco-friendlyfuelbecause\nit does not produce any harmful products. It is\nused as a fuel in electricity generation. Methane\nis also known as marsh gas as it is present in\nmarshes. Dead and decaying plants and animals\nrelease methane gas. It is a renewable source of\nenergy. Sewage sludge can also be decomposed by\nmicroorganisms to produce methane gas along\nwith impurities like carbon dioxide and hydrogen\nsulphide. After removing these impurities,\nmethane gas can be used as an efficient fuel.\nFigure 15.2 Structure of methane\nActivity 1\nMake a model using clay and match sticks for\nthe following hydrocarbons.\nName Formula Structure\nMethane CH4\nEthane C2\nH6\nPropane C3\nH8\nButane C4\nH10\nPentane C5\nH12\nFigure 15.1 Formation of Hydrocarbons"
+    },
+    {
+      "page_number": 168,
+      "pdf_page_number": 172,
+      "content": "Propane is an odourless and highly\ninflammable gas. It is heavier than air. It\nis liquefied through pressurisation and\ncommonly used as LPG (Liquefied Petroleum\nGas) along with butane. Propane is used as fuel\nin heating, cooking and vehicles. Propane can\nalso be used as refrigerants.\nFigure 15.3 LPG Cylinders\nPropane is used in LPG\ncylinders. Since it is an\nodouress gas, any leakage\ncannot be detected. Hence, a chemical by\nname Mercaptan is mixed with LPG to help\nin detection of any leakage of LPG.\nButane is a gas at room temperature\nand atmospheric pressure. They are highly\nflammable, colorless gases that quickly vaporize\nat room temperature. Butane is used as a fuel\ngas and propellant in aerosol sprays such as\ndeodorants. Pure forms of butane can be used\nas refrigerants. Butane is also used as lighter\nfuel for a common lighter or butane torch.\nPentanes are liquids with low boiling\npoint. They are used as fuels and solvents in\nthe laboratory. They are also used to produce\npolystyrene.\n15.2 Natural Gas\nNatural gas is a naturally occurring\nhydrocarbon gas mixture consisting primarily\nof methane along with other higher alkanes\nand a small percentage of carbon dioxide,\nnitrogen and hydrogen sulphide (H2\nS). If the\nnatural gas contains lower hydrocarbons like\nmethane and ethane, it is called dry gas. If\nhigher hydrocarbons like propane and butane\nare also present in the gas, it is called wet gas.\nNatural gas is always found above the oil in\nthe oil wells. This gas is trapped inside the small\nspaces in underground rocks called reservoirs.\nConventional natural gas can be extracted\nthrough drilling wells. Natural gas can also be\nfound in reservoirs with oil and is extracted\nalong with oil. This is called associated gas.\nNatural gas is a fossil fuel used as a source\nof energy for heating, cooking and electricity\ngeneration. Natural gas occurs in Tripura,\nRajasthan, Maharashtra, Andhra Pradesh\n(Krishna, Godavari Basins) and Tamil Nadu\n(Cauveri Delta). It is also formed by the\ndecomposition of organic matter in marshy\nareas and waste sewages. The natural gas\nformed by this way contains mainly methane.\nFigure 15.4 Extraction of natural gas\nActivity 2\nTake a glass bottle and put some leaves, twigs,\nwaste paper and saw-dust in it. Pour some\nwater in it and keep it for 20 days. Open the\nbottle and bring a glowing splinter near the\nmouth. You can see a gas burning near the\nmouth showing its combustible nature. It is\ndue to the evolution of natural gas."
+    },
+    {
+      "page_number": 169,
+      "pdf_page_number": 173,
+      "content": "15.2.1 Uses of Natural Gas\n• Natural gas is used as an industrial and\ndomestic fuel.\n• It is used in thermal power stations.\n• It is used as fuel in vehicles as an alternative\nfor petrol and diesel.\n• When heated it decomposes and forms\nhydrogen and carbon. Hydrogen thus formed\nis used in the manufacture of fertilizers.\n• It is used to manufacture chemicals, fabrics,\nglass, steel, plastics and paints.\n• It is also used in electricity generation.\nFigure 15.5 Uses of natural gas\nModerate temperature\nand humidity is needed to\nkeep paintings and other\nancient artifacts from being destroyed by\nenvironmental factors. Thus natural gas is\nused in museums to protect the monuments.\n15.2.2 Advantages of Natural Gas\n• It produces lot of heat as it can be easily\nburnt.\n• It does not leave any residue.\n• It burns without smoke and so causes no\npollution.\n• This can be easily supplied through pipes.\n• It can be directly used as fuel in homes and\nindustries.\n15.2.3 Compressed Natural Gas\nWhen the natural gas is compressed at\nhigh pressure, it is called Compressed Natural\nGas (CNG). Nowadays it is used as fuel in\nautomobiles. The primary hydrocarbon\npresent in CNG is methane (88.5%). Natural\ngas is liquefied for shipping in large tankers.\nThis is called Liquefied Natural Gas (LNG).\nCNG is stored at high pressure whereas LNG\nis stored in ultra cold liquid form. CNG has the\nfollowing properties.\n• It is the cheapest and cleanest fuel.\n• Vehicles using this gas produce less carbon\ndioxide and hydrocarbon emission.\n• It is less expensive than petrol and diesel.\nMore to Know\nThe average composition of CNG.\nConstituents Percentage\nMethane 88.5\nEthane 5.5\nPropane 3.7\nButane 1.8\nPentane 0.5\n15.3 Other Gases\nApart from natural gas, there are some\nother gases which are used as fuel. Producer\ngas, coal gas, bio gas and water gas are some\nof them.\nProducer Gas\nProducer gas is a gaseous mixture of\ncarbon monoxide and nitrogen. It is produced\nby passing air mixed with steam, over red hot\ncoke at a temperature of 1100 ˚C. It is used as an\nindustrial fuel for iron and steel manufacturing.\nProducer gas is known by\ndifferent names in different\ncountries. It is referred as Wood\ngas in USA and as Suction gas in UK."
+    },
+    {
+      "page_number": 170,
+      "pdf_page_number": 174,
+      "content": "Coal Gas\nIt is a mixture of gases like hydrogen,\nmethane and carbon monoxide obtained by\nthe destructive distillation of coal. Heating\ncoal in the absence of air is called destructive\ndistillation. It is used in heating open hearth\nfurnace in the manufacture of steel. It is also\nusedasareducingagentincertainmetallurgical\noperations.\nFigure 15.7 Production of coal gas\nHearth\nfurnace\nWater Gas\nItisagaseousmixtureofcarbonmonoxide\nand hydrogen. It is made by passing steam\nover incandescent coke at a temperature of\n1000°C.\nC(g)\n+ H2\nO(g)\nCO(g)\n+ H2 (g)\n1000°C\nIt is also called as syngas or synthesis gas\nas it is used to synthesize methanol and simple\nhydrocarbons. It is used as an industrial fuel also.\nBio-Gas\nBio-gasisamixtureofmethaneandcarbon\ndioxide. It is produced by the decomposition of\nplant and animal waste which form the organic\nmatter. The breaking down of organic matter\nin anaerobic condition (ie., in the absence of\noxygen) leads to the formation of biogas. It is\nan example for renewable source of energy.\nFigure 15.8 Bio-gas\nWaste Tank\nMethane\nSteam\nTurbine\nGenerator\nSteam\n1\n2\n3 4\nActivity 3\nVisit a bio-gas plant in your area with your\nteacher. Find out how it is prepared. Discuss\nabout the uses and advantages of bio gas. In\nwhat way it will be helpful to the people in\nrural area?\n15.4 Coal\nCoal is one of the fossil fuels. It is a\nmixture of free carbon and compounds of\ncarbon containing hydrogen, oxygen, nitrogen\nand sulphur. Three hundred million years ago,\nsome plants grew into giant ferns and mosses.\nThese plants got buried into the bottom of the\nsoil. They slowly started to decompose and\nformed a dense, sponge like material called\npeat. Over time peat was compressed due to\nhigh temperature and pressure and coal was\nformed. As coal contains mainly carbon, the\nslow process of conversion of dead vegetation\ninto coal is called carbonization.\n15.4.1 Extraction of Coal\nCoal is extracted from the coal beds found\nbelowthesurfaceoftheearth.Coalfoundinside\nthe earth is broken into pieces by explosives\nand brought above. Depending on the depth of\nthe coal bed, coal is extracted in two ways.\nWater\nH2O 6−8%\nCarbon dioxide\n(CO2)\n5−15%\n15−30%\nCarbon Monoxide (CO)\n2−4%\nMethane\nCH4\nNitrogen (N2)\n45−60%\nHydrogen (H2\n)\n10−20%\nProducer gas\nconstitutents\nFigure 15.6 Composition of Producer Gas"
+    },
+    {
+      "page_number": 171,
+      "pdf_page_number": 175,
+      "content": "Surface mining\nIf the coal beds lie within 22 feet of the\nearth’s surface, the top soil is removed and coal\nis dug out. This is called surface mining.\nFigure 15.9 Surface mining of coal\nUnderground mining\nIn some places, coal beds are found very\ndeep inside the earth. In that case underground\ntunnels are made to get this coal. This is called\nunderground mining or deep mining.\nFigure 15.10 Underground mining of coal\nCoal reserves can be found in about 70\ncountries worldwide. The largest coal reserves\nare available in United State, Russia, China,\nAustralia and India. The US is the international\nleader in coal reserves, with nearly 30% of the\nworld’s supply. Coal mining was started in India\nin 1774. India now ranks third among the coal\nproducing countries in the world. USA and\nChina have two third of the world’s coal reserve.\n15.4.2 Types of Coal\nCoal is classified into four main categories\nbased on the amounts of carbon it contains and\nthe heat energy it can produce. They are lignite,\nsub bituminous, bituminous and anthracite.\nAmong these four types anthracite is the most\ndesirable one due to its high heat content.\nLignite\nLignite is a brown colored coal of lowest\ngrade. It has the lowest carbon content.\nThe carbon content of lignite is 25 – 35%.\nLignite contains a high amount of water and\nmakes up almost half of our total coal reserves.\nIt is used for electricity generation. The other\nuses include generating synthetic natural gas\nand producing fertilizer products.\nSub-bituminous\nWhen lignite becomes darker and harder\nover time sub-bituminous coal is formed. Sub\nbituminous coal is a black and dull coal. It has\nhigher heating value than lignite and contains\n35-44% carbon. It is used primarily as fuel for\nelectricity power generation. This coal has lower\nsulphurcontentthanothertypesandburnscleaner.\nBituminous\nWith more chemical and physical\nchanges, sub-bituminous coal is developed\ninto bituminous coal. Bituminous coal is\ndark and hard. It contains 45-86% carbon. It\nhas high heating value. It is used to generate\nelectricity. Other important use of this coal is\nFigure 15.11 Types of Coal\nAnthracite\nBituminous\nSub bituminous\nLignite"
+    },
+    {
+      "page_number": 172,
+      "pdf_page_number": 176,
+      "content": "to provide coke to iron and steel industries.\nBy-products of this coal can be converted into\ndifferent chemicals which are used to make\npaint, nylon, and many other items.\nAnthracite\nAnthracite is the highest grade coal. It\nhas a very light weight and the highest heat\ncontent. Anthracite coal is very hard, deep\nblack and shiny. It contains 86-97% carbon\nand has a heating value slightly higher than\nbituminous coal. It burns longer with more\nheat and less dust.\nActivity 4\nIn an outline map of India mark the places\nwhere coal mines are found. Also identify the\ntype of coal found in those areas.\n15.4.3 Uses of Coal\n• Coal is used to generate heat and electricity.\n• It is used to make derivatives of silicon\nwhich are used to make lubricants,\nwater repellents, resins, cosmetics, hair\nshampoos, and toothpaste.\n• Activated charcoal is used to make face\npacks and cosmetics.\n• Coal is used to make paper.\n• Coal helps to create alumina refineries.\n• Carbonfibrewhichisanextremelystrongbut\nlight weight material is used in construction,\nmountain bikes, and tennis rackets.\n• Activated carbon, used in filters for water\nand air purification and in kidney dialysis\nmachines is obtained from coal.\n15.4.4 \nProducts obtained from coal\nCoal when heated in the absence of air\ndoes not burn but produces many by-products.\nThis process of heating coal in the absence of\nair is called destructive distillation of coal. The\ndestructive distillation of coal can be carried\nout in the laboratories. The apparatus is as\nshown in Figure 15.13.\nPowdered\ncoal\nBoiling tube\nBurner\nE\nA\nC D\nB\nCoal tar\nCoal gas\nWater\n(this dissolves\nammonia to form\nammoniacal\nliquor)\nFigure 15.13 Destructive Distillation\nFinely powdered coal is taken in a test\ntube and heated. At a particular temperature\ncoal breaks down to produce coke, coal tar,\nammonia and coal gas. Coal tar is deposited at\nthe bottom of the second test tube and coal gas\nescapes out through the side tube. Ammonia\nproduced is absorbed in the water, forming\nammonium hydroxide. Finally a black residue\ncalled coke is left in the tube.\nThousands of different products have coal\nor coal by-products as their components. Some\nof them are soap, aspirins (tablet), solvents,\ndyes, plastics, and fibres, such as rayon and\nnylon. The main by products obtained during\ndestructive distillation are coke, coal tar,\nammonia and coal gas.\nCoke\nCoke contains 98% carbon. It is a\nporous, black and the purest form of coal.\nIt is a good fuel and burns without smoke.\nIt is largely used as a reducing agent in the\nLubricant Water proof dress\nActivated\nCharcoal\nCarbon\nFibre\nFigure 15.12 Uses of Coal"
+    },
+    {
+      "page_number": 173,
+      "pdf_page_number": 177,
+      "content": "extraction of metals from their ores. It is also\nused in making fuel gases like producer gas\nand water gas.\nCoal tar\nCoal tar is a mixture of different carbon\ncompounds. It is a thick, black liquid with\nunpleasant smell. The fractional distillation of\ncoal tar gives many chemical substances like\nbenzene, toluene, phenol and aniline. They\nare used in the preparation of dyes, explosives,\npaints, synthetics fibers, drugs, and pesticides.\nAnother product obtained from coal tar is\nnaphthalene balls which are used to repel moth\nand other insects.\nCoal gas\nCoal gas also known as town gas is mainly\na mixture of gases like hydrogen, methane and\ncarbon monoxide. The gases present in coal gas\nare combustible and hence, it is an excellent\nfuel. It has high calorific value.\nAmmonia\nThe other by product obtained from coal\nis ammonia. It is used for making fertilizers\nsuch as ammonium sulphate, ammonium\nsuperphosphate etc.\nIt is also known as Black\nDiamond owing to its precious\nnature. On destructive\ndistillation, 1000 kg of coal gives 700 kg of\ncoke, 100 litres of ammonia, 50 litres of coal\ntar and 400 m3 of coal gas.\n15.5 Petroleum\nThe term ‘petroleum’ is\nderived from the latin words\n‘petra’ meaning rock and\n‘oleum’ meaning oil. It is a\nfossil fuel formed from the\nremains of ancient marine\norganismsthroughdecayingprocess.Petroleum\nisacomplexmixtureofhydrocarbonsthatoccur\nin Earth in liquid, gaseous, or solid form. The\nterm petroleum commonly denotes the liquid\nform, crude oil. But technically petroleum also\nincludes natural gas and bitumen, a solid form.\nThe natural gas and the crude oil constitute the\nprimary fossil fuels.\nFigure 15.14 Petroleum Extraction\nPeople in ancient cultures used\ncrude oil for binding materials.\nIt was also used as a sealant for\nwaterproofing various surfaces.\n15.5.1 Occurrence of Petroleum\nThe chief petroleum producing countries\nare U.S.A, Kuwait, Iraq, Iran, Russia and\nMexico. In India, petroleum is found in\nAssam, Gujarat, Maharashtra (Mumbai),\nE\nW\nN\nS\nNot to Scale\nINDIA\nOUTLINE MAP\nArabian\nSea\nIndian Ocean\nBay of\nBengal\nGujarat\nMumbai\nHigh\nAssam\nFigure 15.15 Places where petroleum is extracted"
+    },
+    {
+      "page_number": 174,
+      "pdf_page_number": 178,
+      "content": "Andhra Pradesh (Godavari and Krishna\nbasin) and Tamil Nadu (Cauveri Basins). By\ndrilling through the earth the crude oil is\npumped out from the well as a black liquid.\nThe first oil well in the world\nwas drilled in Pennsylvania,\nUSA in 1859. The second oil\nwell was drilled in Makum, Assam, India\nin 1867.\n15.5.2 \nRefining of crude petroleum\nThe crude petroleum obtained from the\nwell is a dark colored viscous liquid which\ncontains many impurities such as water, solid\nparticles and gases like methane and ethane.\nTo make it useful for different purposes, it\nmust be separated into various components.\nThe process of separating petroleum into\nuseful by-products and removal of undesirable\nimpurities is called refining. The steps involved\nin this process are given below.\nFigure 15.16 Crude Oil\nSeparation of water\nThe crude oil obtained from the oil\nwells will have salt water mixed with it. As\nthe first step the water is removed from the\ncrude oil.\nRemoval of sulphur compounds\nThe crude oil will have harmful sulphur\ncompounds as impurities. In this step these\nimpurities are removed.\nFractional distillation\nPetroleum is a mixture of various\nconstituents such as petroleum gas, petrol,\ndiesel, kerosene, lubricating oil, paraffin wax,\netc. The process of separation of various\nconstituents or fractions of petroleum is done\nby fractional distillation in fractionating\ncolumns. The process of heating a mixture of\nliquids having different boiling points and then\nseparating them by cooling is called fractional\ndistillation.\nCrude petroleum is first heated to about\n400°C in a furnace. As the vapours of crude\noil move up the tower, the various fractions\ncondenseaccordingtotheirboilingpointranges.\nThe various fractions of petroleum obtained are\ngiven in Figure 15.17. Many useful substances\nare obtained from petroleum and natural gas.\nThese are termed as ‘petrochemicals’. These are\nused in the manufacture of detergents, fibres,\nand other man-made plastics like polythene.\nHydrogen gas obtained from natural gas, is\nused in the production of fertilizers. Due to\nits great commercial importance, pertoleum is\nalso called ‘black gold’.\n15.5.3 Uses of Petroleum\nProducts obtained from crude oil have a\nnumber of uses.\n• Liquefied Petroleum Gas or LPG is used in\nhouses as well as in the industry.\n• Diesel and petrol are used as fuels for\nvehicles. It is also used to run electric\ngenerators.\n• Petrol is used as a solvent for dry\ncleaning.\n• Kerosene is used as a fuel for stoves and\nalso in jet planes.\n• Lubricating oil reduces wear and tear and\ncorrosion of machines.\n• Paraffin wax is used to make candles,\nointments, ink, crayons, etc.\n• Bitumen or asphalt is mainly used to\nsurface roads."
+    },
+    {
+      "page_number": 175,
+      "pdf_page_number": 179,
+      "content": "Figure 15.17 Product obtained from petroleum\nActivity 5\nFind out where petroleum is extracted\non a large scale in India. Also list out the\npetroleum refineries in India.\n15.6 Fuel\nAny substance that can produce heat\nand energy on burning is called fuel. We\nuse this heat for various purposes such as\ncooking, heating and many industrial and\nmanufacturing purposes. Some of the fuels\nthat we use in our daily life are wood, coal,\npetrol, diesel and natural gas.\n15.6.1 Types of fuel\nFuels are classified into different types\naccording to their physical state. They are\nclassified into solid, liquid and gaseous fuels.\nSolid fuels\nFuels like wood and coal are in solid state\nand they are called solid fuels. This type of fuel\nwas the first one to be used by man. These fuels\nare easy to store and transport. The production\ncost is also very low.\nLiquid fuels\nMost of the liquid fuels are derived from\nthe fossil remains of dead plants and animals.\nPetroleum oil, coal tar and alcohol are some of\nthe liquid fuels. These fuels give more energy\non burning and burn without ash.\nGaseous fuel\nCoal gas, oil gas, producer gas and\nhydrogen are some of the gaseous fuels. These\nfuels can be easily transported through pipes\nand they do not produce pollution."
+    },
+    {
+      "page_number": 176,
+      "pdf_page_number": 180,
+      "content": "15.6.2 Characteristics of fuel\nAn ideal fuel should have the following\ncharacteristics.\n• It should be readily available\n• It should be easily transportable\n• It should be less expensive\n• It should have high calorific value\n• It should produce large amount of heat\n• It should not leave behind any undesirable\nsubstances\n15.6.3 Efficiency of Fuel\nAny fuel contains carbon as its main\nconstituent. During the combustion of fuel\ncarbon combines with oxygen and liberates\nlarge amount of heat. It is expected that a fuel\nliberates maximum amount of heat in the short\ntime. The efficiency of a fuel can be understood\nfrom the following terms.\nSpecific Energy\nSpecific energy is the amount of energy\nproduced by unit mass of a fuel. It is defined as\nthe energy per unit mass. It is used to measure the\nstoredenergyincertainsubstances.ItsunitisJkg-1\n.\nCalorific Value\nIt is the quantity of heat produced by\nthe complete combustion of fuel at constant\npressure and normal conditions. It is measured\nin terms of KJkg-1\n.\nTable 15.1 Calorific value of some fuels\nFuel Calorific Value (KJ/kg)\nCow dung cake 6000 – 8000\nWood 17000 – 22000\nCoal 25000 – 33000\nPetrol 45000\nKerosene 45000\nDiesel 45000\nMethane 50000\nCNG 50000\nLPG 55000\nBiogas 35000 – 40000\nHydrogen 150000\nOctane Number\nOctane number denotes the amount of\noctane present in petrol. The fuel having high\noctane number is called as an ideal fuel.\nCetane Number\nCetane number measures the ignition\ndelay of the fuel in diesel engine. When cetane\nnumber is higher the ignition delay is shorter.\nThe fuel with high cetane number is called as\nthe ideal fuel.\nTable 15.3 Difference between Octane number\nand Cetane number\nOctane Number Cetane Number\nOctane rating is used for\npetrol\nCetane rating is used\nfor diesel\nIt measures the amount\nof octane present in\npetrol.\nIt measures the\nignition delay of the\nfuel in diesel engine.\nOctane number of petrol\ncan be increased by adding\nbenzene or toluene.\nCetane number of\ndiesel can be increased\nby adding acetone.\nThe fuel with high octane\nnumber has low cetane\nnumber\nThe fuel with high\ncetane number has\nlow octane number.\n15.7 Alternative Fuel\nThe natural resources in the world have\nbeen used by man in a rapid way and they will\nbe exhausted soon. The traditional fuel that\nwe use today including petroleum are non\nrenewable and they would be depleted soon.\nIt is estimated that coal will last for 148 years,\npetroleum for 40 years and natural gas for 61\nyears. So we need to find alternative sources\nof energy. More over fossil fuels emit harmful\ngases like carbon dioxide, carbon monoxide\nand sulphur dioxide which pollute the\natmosphere. Burning fossil fuels also cause\ntemperature rise in the earth’s atmosphere.\nMany believe that fuel which does not cause\npollution is needed to enhance the quality\nof our environment. Some of the alternative\nfuels are given below."
+    },
+    {
+      "page_number": 177,
+      "pdf_page_number": 181,
+      "content": "Bio diesel\nBio diesel is a fuel obtained from vegetable\noils such as soya bean oil, jatropha oil, corn oil,\nsunflower oil, cotton seed oil, rice-bran oil and\nrubber seed oil.\nHydrogen - The future fuel\nHydrogen could be the best\nalternative fuel in the future. It\nis a clean fuel as it gives out only water while\nburning. Moreover, it has the highest energy\ncontent. It does not pollute air.\nWind energy\nWind energy is obtained with the help\nof wind mills. When wind blows, they rotate\nthe blades of the wind mills and electricity\nis produced by the dynamo. Wind mills are\nmostly located at Kayathar, Aralvaimozhi,\nPalladam and Kudimangalam in Tamil Nadu.\nFigure 15.18 Wind Mill\nGobar Gas\nGobar gas is obtained by the fermentation\nof cow dung in the absence of air (anaerobic\nconditions). It mainly contains methane and a\nlittle ethane. It is widely used in rural areas for\ncooking and operating engines.\n15.8 Solar Energy\nSun is the first and foremost energy\nsource that makes life possible on the earth.\nSolar energy is the only viable fuel source\nof non depleting nature for sun provides a\nfree and renewable source of energy. It is the\nrenewable type of energy without endangering\nthe environment. It is the potential source\nto replace the fossil fuel in order to meet the\nneeds of the world. With the advancements\nin science and technology, solar energy has\nbecome more affordable, and it can overcome\nenergy crisis. Solar energy is a clean energy.\nWith the minimum efforts maximum energy\ncan be harnessed using various equipments.\n15.8.1 Applications of Solar Energy\nSolar energy has wider applications in\nvarious fields.\n• It is used in solar water heater.\n• It is used in drying of agricultural and\nanimal products.\n• It is used in electric power generation.\n• It is used in solar green houses.\n• It is used in solar pumping and solar\ndistillation. It is used for solar cooking and\nsolar furnaces also.\nFigure 15.19 Solar panel\nPoints to Remember\n•\n• Methane is the simplest hydrocarbon in\nwhich four hydrogen atoms are linked with\none carbon atom.\n•\n• Natural gas is a naturally occurring\nhydrocarbon gas mixture consisting\nprimarily of methane.\n•\n• CNG is the cheapest and cleanest fuel.\nVehicles using this gas produce less carbon\ndioxide and hydrocarbon emission. It is less\nexpensive than petrol and diesel.\n•\n• Producer gas is a gaseous mixture of carbon\nmonoxide and nitrogen."
+    },
+    {
+      "page_number": 178,
+      "pdf_page_number": 182,
+      "content": "•\n• Water gas is a gaseous mixture of carbon\nmonoxide and hydrogen. It is also called as\nsyngas or synthesis gas.\n•\n• The term ‘petroleum’ is derived from the\nlatin words ‘petra’ meaning rock and ‘oleum’\nmeaning oil.\n•\n• Any substance that can produce heat and\nenergy on burning is called fuel.\n•\n• Specific energy is defined as the energy per\nunit mass. It is used to measure the stored\nenergy in certain substances. Its unit\nis Jkg-1\n.\n•\n• Cetane number measures the ignition delay\nof the fuel in diesel engine.\n•\n• Solar energy is the energy derived from the\nsun in the form of solar radiation.\nGLOSSARY\nBio Gas Mixture of the gases methane and carbon dioxide.\nCalorific Value The quantity of heat produced by the complete combustion of fuel at\nconstant pressure and normal conditions.\nCatenation The property of carbon atom to form bonds with itself resulting in a\nsingle large structure or chain.\nCNG Compressed natural gas obtained at high pressure.\nDestructive distillation The process of heating coal in the absence of air.\nFractional distillation The process of heating a mixture of liquids having different boiling\npoints and then separating them by cooling.\nHydrocarbons Organic compounds consisting of hydrogen and carbon atoms.\nLPG Liquefied Petroleum Gas\nOctane Number The number which denotes the amount of octane present in petrol.\nWater Gas Gaseous mixture of carbon monoxide and hydrogen.\nTEXTBOOK EXERCISES\nI. \nChoose the best answer.\n1. The chemical mixed with LPG that helps in\nthe detection of its leakage is __________\na. methanol b. ethanol\nc. camphor d. mercapton\n2. Which is known as syn gas?\na. Marsh gas b. Water gas\nc. Producer gas d. Coal gas\n3. The unit of calorific value of fuel is\n__________\na. KJmol-1\n\t\t b. KJg-1\nc. KJkg-1\n\t\t d. Jkg-1\n4. _____________ is the coal of superior\nquality.\na. Peat b. Lignite\nc. Bituminous d. Anthracite"
+    },
+    {
+      "page_number": 179,
+      "pdf_page_number": 183,
+      "content": "6. Distinguish between octane number and\ncetane number.\n7. Name the places in Tamilnadu harnessing\nwind energy from wind mills.\n8. Solar energy is a non depleting energy.\nJustify.\nV. Answer in detail.\n1. Explain the different types of coal.\n2. What is known as destructive distillation?\nWrite about the products obtained from\nfractional distillation of petroleum.\n3. Explain the different types of fuel gases.\nREFERENCE BOOKS\n1 Chemistry in daily life by Kirpal Singh.\n2 Chemistry in action: The molecules of\neveryday life by Nina Morgan.\n3 Engineering Chemistry by Dr. A. Ravi\nkrishnan.\nINTERNET RESOURCES\n1. www.learnchem.net\n2. https://edu.rsc.org/resources\nChemistry in Everyday Life\nHydrocarbons\n• Sources\n• Properties\n• Types\n• Producer Gas\n• Coal Gas\n• Water Gas\n• Bio Gas\nFuel Gases\n• Occurrence\n• Refining\n• Uses\nPetroleum\n• Bio-diesel\n• Gober Gas\n• Wind Energy\n• Solar Energy\nAlternative\nEnergy\n• Extraction\n• Types\n• Uses\n• Products\nCoal\nConcept Map\n5. The main component of natural gas is\n__________\na. methane b. ethane\nc. propane d. butane\nII. Fill in the blanks.\n1. Producer gas is a mixture of _______ and\n_______\n2. __________ is known as marsh gas.\n3. The term petroleum means __________\n4. Heating coal in the absence of air is called\n__________\n5. An example for fossil fuel is __________\nIII. Match the following.\nOctane rating Diesel\nCetane rating Methane\nSimplest hydrocarbon Petrol\nPeat Bown in colour\nLignite First stage coal\nIV. Answer briefly.\n1. What do you mean by catenation?\n2. Mention the advantages of natural gas.\n3. Expand CNG. List out its uses.\n4. Identify the gas known as syngas. Why is\nit called so?\n5. Anthracite is known as the highest grade\ncoal. Give reason."
+    }
+  ],
+  "extraction_notes": [
+    "Source text is retained page by page; PDF line breaks and some extraction artifacts remain.",
+    "Figures are represented by captions and selected transcribed data, not embedded images.",
+    "No answer key is supplied in this chapter; no answers were invented.",
+    "Textbook claims are preserved without external fact checking."
+  ],
+  "concept_map": {
+    "Hydrocarbons": [
+      "Sources",
+      "Properties",
+      "Types"
+    ],
+    "Fuel Gases": [
+      "Producer Gas",
+      "Coal Gas",
+      "Water Gas",
+      "Bio Gas"
+    ],
+    "Coal": [
+      "Extraction",
+      "Types",
+      "Uses",
+      "Products"
+    ],
+    "Petroleum": [
+      "Occurrence",
+      "Refining",
+      "Uses"
+    ],
+    "Alternative Energy": [
+      "Bio-diesel",
+      "Gobar Gas",
+      "Wind Energy",
+      "Solar Energy"
+    ]
+  }
+}

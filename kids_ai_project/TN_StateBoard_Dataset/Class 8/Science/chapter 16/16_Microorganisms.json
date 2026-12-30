@@ -1,0 +1,632 @@
+{
+  "class": 8,
+  "subject": "Science",
+  "medium": "English",
+  "chapter_number": 16,
+  "chapter_name": "Microorganisms",
+  "source": {
+    "filename": "8th-science-english-medium-2024.pdf",
+    "edition": 2024,
+    "textbook_pages": [
+      180,
+      191
+    ],
+    "pdf_pages": [
+      184,
+      195
+    ]
+  },
+  "learning_objectives": [
+    "understand different types of microorganisms.",
+    "differentiate various microorganisms based on their shape and occurrence.",
+    "know the role of microbes in various fields such as medicine, agriculture, industry and daily life.",
+    "know the effects of harmful microorganisms.",
+    "understand the relationship between man and microbes.",
+    "know the effects of prions and virions on human health."
+  ],
+  "introduction": "Microorganisms are very small in size that\nthey cannot be seen through naked eye. These\norganisms can be seen only with the help of a\nmicroscope. Therefore, they are also known as\nmicrobes. The science that deals with the study\nof microorganisms is known as microbiology.\nMicroorganisms are found everywhere. They\nare found in air, water (ponds, lakes, rivers and\noceans), soil and even inside our bodies. They\nremain inactive under unfavourable conditions\nand become active during favourable conditions.\nMicroorganisms can be studied under five\ncategories. They are: virus, bacteria, fungi, algae\nand protozoa. Let us study about them in detail.",
+  "topics": [
+    {
+      "topic_id": "16.1",
+      "title": "Virus",
+      "content": "A virus is a tiny particle made up of genetic\nmaterial and protein. They are intermediate\nbetween living and non living things. Virus\nmeans‘poison’inLatin.Virusesareintracellular\nobligatory parasites. The study of virus is called\nvirology. Viruses are 10,000 times smaller than\nbacteria. Viruses have different shapes. They\ncan be rod shaped, spherical or of other shapes.",
+      "source_pages": [
+        180
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.1.1",
+      "title": "Structure of Virus",
+      "content": "A virus contains a core DNA or RNA.\nSurrounding that core is a protein coat. In\nsome viruses, the protein coat is covered by\nan envelope made of proteins, lipids, and\ncarbohydrates. These envelopes have spikes\nthat help the virus particles attach to the host\ncells. Viruses cause many diseases to plants,\nanimals and human beings.",
+      "source_pages": [
+        180
+      ],
+      "parent_topic_id": "16.1"
+    },
+    {
+      "topic_id": "16.1.2",
+      "title": "Characteristics of Virus",
+      "content": "Viruses show both living and non living\ncharacters.\nLiving characters\n• \nThey respond to heat, chemicals and\nradiations.\n• \nThey reproduce inside the host cells and\nproduce copies of themselves.\nNon-living characters\n• \nThey are inactive when\npresent freely in the\nenvironment.\n• \nThey can be crystallized\nand stored for a very long\ntime, like other non-living things.",
+      "source_pages": [
+        180
+      ],
+      "parent_topic_id": "16.1"
+    },
+    {
+      "topic_id": "16.2",
+      "title": "Bacteria",
+      "content": "Bacteria are single-celled prokaryotes\n(cells without nuclei). They are considered to be\nthe first living organisms on earth. Bacteria are\ngrouped under the kingdom Monera. The study\nof bacteria is called bacteriology. The size of\nbacteria ranges from 1µm to 5µm (micrometer).\nBacteria are of two types based on respiration.\nThey are:\n• \nAerobic bacteria (requires oxygen).\n• \nAnaerobic bacteria (does not require\noxygen).",
+      "source_pages": [
+        181
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.2.1",
+      "title": "Cell structure of Bacteria",
+      "content": "A bacterium has an outer covering\nknown as the cell wall. Nuclear material is\nrepresented by a nucleoid without nuclear\nmembrane. An extra chromosomal DNA called\nplasmid is present in the cytoplasm. Protein\nsynthesis is carried out by 70S ribosomes.\nOther cell organelles (mitochondria, golgi\nbody, endoplasmic reticulum etc.,) are absent.\nFlagella aids in locomotion.\nBacteria are classified according to the\nshape of their cells. They are:\n• \nBacilli: Rod shaped bacteria.\nEg. Bacillus anthracis\n• \nSpirilla: Spiral shaped bacteria.\nEg. Helicobacter pylori\n• \nCocci: Spherical or ball shaped bacteria.\nThey can stick together in pairs (diplococcus)\nor form a chain (streptococcus) or occur in\nbunches (staphylococcus).\n• \nVibrio - Comma shaped bacteria.\nEg. Vibrio cholera.\nFigure 16.3 Shapes of Bacteria\nBacteria are also classified according to the\nnumber and arrangement of flagella. They are\nas follows.\n• \nMonotrichous: Single flagella at one end.\nEg. Vibrio cholera\n• \nLophotrichous: Tuft of flagella at one end.\nEg. Pseudomonas.\n• \nAmphitrichous: Tuft of flagella at both ends.\nEg. Rhodospirillum rubrum.\n• \nPeritrichous: Flagella all around. Eg. E.coli.\n• \nAtrichous: Without any flagella.\nEg. Corynebacterium diptherae.\nAtrichous Monotrichous amphitrichous\nPeritrichous Lophotrichous\n\nBacteria get their food in many ways.\nPhotosynthetic bacteria make their own food\n(Eg. Cyanobacteria). Bacteria that live in\nharsh environment use chemicals (Ammonia,\nHydrogen sulphide) to produce their food\ninstead of utilizing energy from the sun. This\nprocess is called chemosynthesis. Some bacteria\nexhibit symbiotic relationship (Eg. E.coli lives\nin the intestine of man). Bacteria reproduces by\nfission (Binary and multiple fission).",
+      "source_pages": [
+        181,
+        182
+      ],
+      "parent_topic_id": "16.2"
+    },
+    {
+      "topic_id": "16.3",
+      "title": "Fungi",
+      "content": "Fungi are a group of eukaryotic organisms\nthat lack chlorophyll. They grow in dark\nenvironments. They may be either unicellular\n(Eg. Yeast) or multicellular (Eg. Penicillium).\nThey are found in all kinds of habitats. They\nare included under kingdom Fungi. The study\nof fungi is called mycology. Some fungi are\nmacroscopic (Eg. Mushroom). There are around\n70,000 species of fungi, living in the world.\nHere, we will study about yeast which\nis a unicellular fungi. You will study about\nmulticellular fungi elaborately in Chapter 17.",
+      "source_pages": [
+        182
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.3.1",
+      "title": "Cell structure of Yeast",
+      "content": "Yeasts are found freely in the atmosphere.\nYeast grows in all kinds of media containing\nsugar. The cell is ovoid in shape, containing cell\nwall and a nucleus. The cytoplasm is granular,\nand has vacuoles, organelles and glycogen an\noil globules. Yeast aids in fermentation with\nthe help of the enzyme zymase. It respires\nanaerobically and reproduces by budding.",
+      "source_pages": [
+        182
+      ],
+      "parent_topic_id": "16.3"
+    },
+    {
+      "topic_id": "16.4",
+      "title": "Algae",
+      "content": "Algae are very simple plant like eukaryotic\norganisms. They are found in moist habitats.\nThey are rich in chlorophyll and can be seen\nas thin film on the surface of lakes and ponds.\nTherefore they are known as ‘grass of water’.\nTheyareautotrophicandtheyproducetheirown\nfood with the help of chloroplast. Chloroplast\ncontain chlorophyll (green pigments) for\nphotosynthesis. The study of algae is called\nalgology (phycology).\nTheir size variesfrom 1 micron to 50 meter.\nAlgae may be unicellular and microscopic\n(Eg. Chlamydomonas) or multicellular and\nmacroscopic (Eg. Sargassum). Unicellular\nalgae exhibits variety of shapes (i.e., spherical,\nrod, spindle), where as multicellular algae are\nin the form of filaments and branches. In this\nsection we will study about unicellular algae\n(Chlamydomonas) alone. Multicellular algae\nare explained in detail in the next chapter.",
+      "source_pages": [
+        182,
+        183
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.4.1",
+      "title": "Cell structure of Chlamydomonas",
+      "content": "Chlamydomonas is a simple, unicellular,\nmotile fresh water algae. They are oval,\nspherical or pyriform in shape. The pyriform\n(pear shape) is a common one found in ponds,\nditches and water tanks. They have a narrow\nanterior end and a broad posterior end.\nThecellissurroundedbyathinandfirmcell\nwall made of cellulose. The cytoplasm is seen in\nbetween the cell membrane and the chloroplast.\nThe cell contains large dark nucleus lying inside\nthe cavity of the cup shaped chloroplast. The\nanterior part of the cell bears two flagella which\nhelps in locomotion. Two contractile vacuoles\nare seen at the base of each flagellum. The\nanterior side of the chloroplast contains a tiny\nred coloured eyespot. Chlamydomonas exhibits\nsexual and asexual modes of reproduction.\n",
+      "source_pages": [
+        183
+      ],
+      "parent_topic_id": "16.4"
+    },
+    {
+      "topic_id": "16.5",
+      "title": "Protozoa",
+      "content": "A protozoan (In Greek, ‘protos’ means\nfirst and ‘zoan’ means animal) is a single-\ncelled eukaryote. They are included under the\nkingdom Protista. The study of protozoa is\ncalled Protozoology. They are found in ponds,\nocean, in moist soil, and in the cells and tissues\nof plants and animals causing diseases. They\nrange from 2 to 200 microns. Protozoans have\nspecialized organelles. These organelles are used\nfor movement, feeding, and other functions.\nThe types of protozoans are as follows:\nCiliates: \nPresence of cilia for locomotion.\nEg. Paramecium\nFlagellates: Presence of flagella for locomotion.\nEg. Euglena\nPseudopods: Presence of pseudopodia for\nlocomotion. Eg. Amoeba\nSporozoans: Parasites.\nEg. Plasmodium",
+      "source_pages": [
+        183
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.5.1",
+      "title": "Cell structure of Protozoa",
+      "content": "Amoeba is a unicellular microscopic\norganism. It is found in ponds. Amoeba is\nirregular in shape. It has cell membrane,\ncytoplasm and nucleus. It is a protozoan that\nmoves by means of pseudopodia (In Latin,\n‘false feet’). Pseudopodia are the extended\npart of cell membrane. It helps to catch its\nprey (Algae). The body flows around the food\nparticle and engulfs it forming food vacuoles.\nContractile vacuoles are seen in the cytoplasm\nthat help in excretion. Amoeba reproduces by\nmeans of fission and sporulation.",
+      "source_pages": [
+        184
+      ],
+      "parent_topic_id": "16.5"
+    },
+    {
+      "topic_id": "16.6",
+      "title": "Prions",
+      "content": "The word prion is derived from ‘protinaceous\ninfectious particle’. Prions have neither DNA nor\nRNA to transmit infection. A prion is a mutted\nform of a usually harmless protein. Prions cause\ndiseases by affecting brain or neural tissue.\nEg. Creutzfeldt-Jackob disease. Another example\nis Kuru- associated with cannibalism.",
+      "source_pages": [
+        184
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.7",
+      "title": "Virions",
+      "content": "Virion is an entire virus particle\nconsisting of an outer protein shell called a\ncapsid and an inner core of nucleic acid (RNA\nor DNA). If the virus is found outside the cell\n(extracellular) it is known as virion. Virion\nhas the capacity to infect the living tissue.",
+      "source_pages": [
+        184
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.8",
+      "title": "Uses of Microorganisms",
+      "content": "Microorganisms are useful in different\nfields such as medicine, agriculture and\nindustry. Some of them are given below.",
+      "source_pages": [
+        184
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.8.1",
+      "title": "Medicine",
+      "content": "We obtain antibiotics and vaccines from\nmicrobes.\nAntibiotics\nThe word ‘anti’ means ‘against’.\nAntibiotic is a substance produced by living\norganisms which is toxic for other organisms.\nSir Alexander Fleming was the first person to\ndiscover the antibiotic penicillin in the year\n1928. The antibiotic penicillin was obtained\nfrom the fungi Penicillium chrysogenum. It\nis used to treat diseases such as tetanus and\ndiphtheria. The antibiotic, streptomycin is\nobtained from Streptomyces bacteria to cure\nvarious bacterial infections. Eg. Plague.\nVaccines\nVaccines are prepared from dead or\nweakened microbes. Edward Jenner was the\nfirst person to discover small pox vaccine.\nHe coined the term vaccination. When the\nvaccine is injected to the body of a patient,\nthe body produces antibodies to fight against\nthe germs. These antibodies remain inside\nthe body and protect from future invasion\nof the germs. Therefore, vaccination is\notherwise called as immunization. Eg: MMR\nvaccine is given for preventing Measles,\nMumps and Rubella. BCG (Bacille Calmette\nGuerin) vaccine is given for preventing\nTuberculosis.\n",
+      "source_pages": [
+        184,
+        185
+      ],
+      "parent_topic_id": "16.8"
+    },
+    {
+      "topic_id": "16.8.2",
+      "title": "Agriculture",
+      "content": "Natural fertilizer\nMicroorganisms are called as\ndecomposers because they act upon\ndegradable wastes. During the process,\nnitrates and other inorganic nutrients are\nreleased into the soil, making the soil fertile.\nThis compost is called as natural fertilizer.\nNitrogen fixation\nRhizobium bacteria living in the root\nnodules of leguminous plants enrich the soil by\nfixing the atmospheric nitrogen as nitrates which\nare essential for the growth of plants. Some\nfree living bacteria in soil, like Cyanobacteria\nNostoc can also fix nitrogen biologically.\nBio-control agents\nMicrobes are used to protect the crops\nfrom pests. Some of them are given below.\n• \nBacillus thuringiensis (Bt cotton) helps to\ncontrol insects.\n• Trichoderma (Fungi) helps to protect roots\nand controls plant pathogens.\n• \nBaculoviruses (Virus) attack insects and\nother arthropods.",
+      "source_pages": [
+        185
+      ],
+      "parent_topic_id": "16.8"
+    },
+    {
+      "topic_id": "16.8.3",
+      "title": "Industry",
+      "content": "Sewage treatment\nAerobic microbes are allowed to grow\nin the primary effluent during the secondary\nstage of waste water treatment. These\nmicrobes consume the major part of the\norganic matter in the effluent. Eg. Nitrobacter\nsps. In the anaerobic treatment of sewage\nMethanobacterium is used.\nProduction of biogas\nHuman and animal faecal matter and\nplant wastes are broken down by anaerobic\nbacteria to produce methane (biogas) along\nwith carbon dioxide and hydrogen. These\nbacteria are called as methanogens.\n\nProduction of alcohol and wine\nAlcoholic drinks are prepared by\nfermentation process using yeast. Sugars present\nin grapes are fermented by using yeast. Beer is\nproduced by the fermentation of sugars in rice\nand barley.\n\nMicrobes in retting and tanning\nFlax plants are tied in bundles and kept\nin water. Bacteria loosen the supporting fibres\nof the stem by acting on the stem tissues. This\nprocess is known as retting. Linen thread is\nmade from these fibres. Eg. Pseudomonas\naeruginosa.\nIn tanning industry bacteria act upon the\nskin of animals and makes it soft and therefore\nit becomes pliable.",
+      "source_pages": [
+        186
+      ],
+      "parent_topic_id": "16.8"
+    },
+    {
+      "topic_id": "16.8.4",
+      "title": "In daily life",
+      "content": "Making bread\nYeast is used in bakeries to make bread\nand cakes. They are added to the dough to\nproduce carbon dioxide which makes the\ndough rise. Bread and cakes are soft due to\ncarbon dioxide gas. Chlorella (green algae)\nwhich is rich in proteins and vitamins is\nadded to the dough to enrich the bread with\nnutrients.\n\nPreparation of curd and cottage\ncheese\nLactose in the milk gets\nturned into Lactic acid by\nthe action of Lactobacillus\n(bacteria). Therefore, milk\nbecomes thick (curd). It gives\nthe sour taste. When curd is processed cottage\ncheese (panneer) is obtained.\nIn Human Intestine\n• Lactobacillus acidophilus that lives in the\nhuman intestine helps in digestion of food\nand fights against harmful disease causing\norganisms.\n• E.coli bacteria living in human intestine\nhelp in synthesizing vitamin K and vitamin B\ncomplex.",
+      "source_pages": [
+        186
+      ],
+      "parent_topic_id": "16.8"
+    },
+    {
+      "topic_id": "16.8.5",
+      "title": "Microbes in Food Process",
+      "content": "Microorganisms commonly used for food\nprocessing are yeast, bacteria, and moulds.\nFermentation process which is carried out by\nmicroorganisms results in the production of\norganic acids, alcohol and esters. They help\nto preserve food and generate distinctive new\nfood products.\na. Food preservation\nTwo techniques are followed in food\npreservation. They are:\n• Traditional techniques\n• Modern techniques\n1. Traditional techniques\nFermentation, pickling, boiling and\nsugaring are the traditional techniques\nfollowed in food preservation.\nFermentation\nFermentation is the microbial conversion\nof starch and sugars into alcohol. It makes\nfoods more nutritious and palatable.\nPickling\nPickling is a method of preserving food in\nan edible antimicrobial liquid. It is of two types:\nchemical pickling and fermentation pickling.\nIn chemical pickling, food is placed\nin an edible liquid that kills bacteria and\nother microorganisms. Eg. Vinegar, alcohol,\nvegetable oil (pickling agents). In fermentation\npickling, bacteria in the liquid produce organic\nacid as preservation agent that produces lactic\nacid due to the presence of Lactobacillus.\nBoiling\nBoiling liquid food items kill all the\nmicrobes. Eg. Milk and Water.\nSugaring\nSugar is used to preserve fruits in an\nantimicrobial syrup with fruits such as apples,\npears, peaches, plums or in a crystallized form,\nso that the product is stored in dry condition.\n2. Modern techniques\nPasteurization\nIt is a process for preservation of liquid\nfood. This method was invented by Louis\nPasteur in 1862. Milk is preserved by this\nmethod. It is heated up to 70ºC to kill the\nbacteria and it is cooled to 10ºC to prevent\nthe growth of remaining bacteria. Then milk is\nstored in sterilized bottles in cold places.\nb. Food production\nProbiotics\nProbiotics are live food supplements\nused in yoghurt and other fermented milk\nproducts. Eg. Lactobacillus acidophilus and\nBifidobacterium bifidum. These bacteria\nimprove the microbial spectrum in the gut and\nthus contribute to the following effects.\n• Decrease the risk of colon cancer\n• Decrease cholesterol absorption\n• Prevent diarrheal diseases by increasing\nimmunity.",
+      "source_pages": [
+        186,
+        187
+      ],
+      "parent_topic_id": "16.8"
+    },
+    {
+      "topic_id": "16.9",
+      "title": "Harmful Microorganisms",
+      "content": "A few microorganisms are harmful to\nplants, animals and humans. They cause\ndiseases and hence they are called as\npathogens. Pathogens enter into the body\nthrough cuts and wounds in the skin, mouth\nor nose and cause diseases. Viruses causing\n‘flu’ are spread through air. When the patient\nsneezes droplets containing viruses spread in\nair and it gets entered to another person when\nhe breathes. Some of the diseases caused by\nthe microorganisms in plants, animals and\nhumans are given in the tables below.",
+      "source_pages": [
+        187,
+        188
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "16.10",
+      "title": "Relationship Between Man and Microbes- Balances, Imbalances and Uses",
+      "content": "Thousands of bacteria, fungi and other\nmicrobes that live in our gut are essential\ncontributors to a good health. They break down\ntoxins,manufacturesomevitaminsandessential\namino acids and form a barrier against invaders.\nGut microbes are the bacteria in human gut.\nThey are one of the most important allies in\nour overall health and well being. Gut ensures\nthat the body is absorbing all the important\nnutrients, to function at its highest level. Many\ndifferent aspects of health are attached to it.",
+      "source_pages": [
+        188
+      ],
+      "parent_topic_id": null
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "16.1",
+      "title": "Diseases caused by microorganisms in plants",
+      "source_page": 187,
+      "columns": [
+        "disease",
+        "causative_microorganisms",
+        "mode_of_transmission",
+        "symptoms",
+        "preventive_measures_or_treatment"
+      ],
+      "rows": [
+        [
+          "Citrus canker",
+          "Xanthomonas axonopodis (Bacteria)",
+          "Air, water",
+          "Lesions on leaves, stems and fruit",
+          "Copper based bactericides can be used"
+        ],
+        [
+          "Potato blight disease",
+          "Phytophthora infestans (Fungi)",
+          "Air",
+          "Brown lesions on the surface of tubers",
+          "Fungicides are used"
+        ]
+      ]
+    },
+    {
+      "table_id": "16.2",
+      "title": "Diseases caused by microorganisms in animals",
+      "source_page": 188,
+      "columns": [
+        "disease",
+        "causative_microorganisms",
+        "mode_of_transmission",
+        "symptoms",
+        "preventive_measures_or_treatment"
+      ],
+      "rows": [
+        [
+          "Anthrax (also affects humans)",
+          "Bacillus anthracis (Bacteria)",
+          "Through contaminated soil and food",
+          "Difficulty in breathing, unconsciousness, loss of appetite",
+          "Anthrax vaccine"
+        ],
+        [
+          "Foot and mouth disease",
+          "Aphthovirus (Virus)",
+          "Through air and animal vectors",
+          "Fever, blisters in mouth, weight loss, decreased milk production",
+          "FMD vaccine"
+        ]
+      ]
+    },
+    {
+      "table_id": "16.3",
+      "title": "Diseases caused by microorganisms in humans",
+      "source_page": 188,
+      "columns": [
+        "disease",
+        "causative_microorganisms",
+        "mode_of_transmission",
+        "symptoms",
+        "preventive_measures_or_treatment"
+      ],
+      "rows": [
+        [
+          "Tuberculosis",
+          "Mycobacterium tuberculosis (Bacteria)",
+          "Through air and sputum of infected person",
+          "Persistent cough, blood mucus, loss of weight, breathlessness",
+          "BCG Vaccine"
+        ],
+        [
+          "Cholera",
+          "Vibrio cholera (Bacteria)",
+          "By flies and contaminated food and water",
+          "Watery diarrhoea, vomiting, rapid dehydration",
+          "Anticholera vaccine, maintaining personal hygiene"
+        ],
+        [
+          "Common cold",
+          "Influenza (virus)",
+          "Through air",
+          "Running nose, sneezing",
+          "Isolation of patient"
+        ],
+        [
+          "Rabies",
+          "Rhabdo viridae (Virus)",
+          "Animal bite",
+          "Fever, hallucination, paralysis, inability to swallow",
+          "Anti-rabies vaccine"
+        ],
+        [
+          "Amoebic dysentery",
+          "Entamoeba histolytica (Protozoa)",
+          "Food water and flies",
+          "Severe diarrhea and blood in stool",
+          "Proper sanitation to be followed and metronidazole antibiotic to be administered"
+        ],
+        [
+          "Malaria",
+          "Plasmodium (Protozoa)",
+          "Female anopheles mosquito",
+          "Nausea, vomiting, high fever",
+          "Antimalarial drugs like quinine and chloroquine to be taken and usage of mosquito repellents and nets."
+        ]
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activity_number": 1,
+      "description": "Take one or two drops of butter milk on a slide\nand spread it. Heat the slide slightly on a lamp\n( 3 – 4 seconds). Add a few drops of crystal\nviolet and leave it for 30 to 60 seconds. Then\nwash the slide gently with water. Observe the\nslide under the compound microscope.",
+      "source_page": 182
+    },
+    {
+      "activity_number": 2,
+      "description": "Take one or two drops of hay (In tamil,\nvaikol) decoction on a slide and observe it\nunder the microscope.",
+      "source_page": 184
+    }
+  ],
+  "diagrams": [
+    {
+      "figure_id": "16.1",
+      "caption": "Shapes of Virus",
+      "source_page": 181
+    },
+    {
+      "figure_id": "16.2",
+      "caption": "Cell structure of Bacteria",
+      "source_page": 181
+    },
+    {
+      "figure_id": "16.3",
+      "caption": "Shapes of Bacteria",
+      "source_page": 181
+    },
+    {
+      "figure_id": "16.4",
+      "caption": "Flagellation types in Bacteria",
+      "source_page": 182
+    },
+    {
+      "figure_id": "16.5",
+      "caption": "Structure of Yeast",
+      "source_page": 182
+    },
+    {
+      "figure_id": "16.6",
+      "caption": "Different types of Algae",
+      "source_page": 182
+    },
+    {
+      "figure_id": "16.7",
+      "caption": "Structure of Chlamydomonas",
+      "source_page": 183
+    },
+    {
+      "figure_id": "16.8",
+      "caption": "Common Protozoans",
+      "source_page": 183
+    },
+    {
+      "figure_id": "16.9",
+      "caption": "Amoeba",
+      "source_page": 184
+    },
+    {
+      "figure_id": "16.10",
+      "caption": "Structure of Prion Figure 16.12 Penicillium chrysogenum",
+      "source_page": 184
+    },
+    {
+      "figure_id": "16.11",
+      "caption": "Structure of Virion",
+      "source_page": 184
+    },
+    {
+      "figure_id": "16.13",
+      "caption": "Types of Biofertilizers",
+      "source_page": 185
+    },
+    {
+      "figure_id": "16.14",
+      "caption": "Nitrogen fixation in plants",
+      "source_page": 185
+    },
+    {
+      "figure_id": "16.15",
+      "caption": "Biocontrol agents",
+      "source_page": 185
+    },
+    {
+      "figure_id": "16.16",
+      "caption": "Disease in plants",
+      "source_page": 187
+    }
+  ],
+  "chapter_summary": "¾\n¾ The organisms which can be seen only\nwith the help of microscope are called\nmicroorganisms.\n¾\n¾ Virus show both living and non living\ncharacteristics.\n¾\n¾ Bacteria is a prokaryotic, single celled\norganism.\n¾\n¾ Fungi is a eukaryotic, non-photosynthetic,\nspore-forming organism. They range from\nsingle celled organisms to very complex\nmulticellular organisms.\n¾\n¾ Algae is a single-celled or multicellular\neukaryotic, photosynthetic organism.\n¾\n¾ Protozoa is a eukaryotic, single celled\norganism that usually lacks chlorophyll.\n",
+  "glossary": "Antibiotic A chemical that kills or inhibits the growth of micro organism and is used to\ntreat infections.\nBacteria A prokaryotic, single celled organism.\nCapsid The protein coat surrounding a virus.\nFermentation Conversion of organic compounds such as carbohydrate into simpler substances by\nmicrobes, usually under anaerobic conditions (with no oxygen present).\nHyphae A very fine thread that is the basic structure of fungi.\nMicroorganism A small living thing which includes bacteria, protozoa, algae, fungi and viruses.\nPathogen An organism that causes disease.\nVaccine A special type of medicine that is given to both people and animals to \nartificially\nincrease immunity to a particular disease and to prevent an \ninfectious disease\nfrom developing.",
+  "exercises": {
+    "multiple_choice_questions": [
+      {
+        "question": "Microorganisms are measured in _______.",
+        "options": [
+          "cm",
+          "mm",
+          "micron",
+          "meter"
+        ]
+      },
+      {
+        "question": "_______ shows both living and nonliving characteristics.",
+        "options": [
+          "Protozoa",
+          "Virus",
+          "Bacteria",
+          "Fungi"
+        ]
+      },
+      {
+        "question": "______ is a prokaryotic microorganisms.",
+        "options": [
+          "Virus",
+          "Algae",
+          "Fungi",
+          "Bacteria"
+        ]
+      },
+      {
+        "question": "Based on shape, the bacteria are classified into _______ types.",
+        "options": [
+          "two",
+          "three",
+          "four",
+          "five"
+        ]
+      },
+      {
+        "question": "Common cold in human is caused by ______.",
+        "options": [
+          "plasmodium",
+          "influenza",
+          "vibrio cholera",
+          "aphthovirus"
+        ]
+      }
+    ],
+    "fill_in_the_blanks": [
+      "_______ is prepared from a mould called penicillium.",
+      "_______ are the infectious protein particles.",
+      "The infecting virus particle found outside the host cell is _______.",
+      "Microorganism can be seen with the help of a _______.",
+      "Bacteria, which has a flagellum at one end is classified as _______."
+    ],
+    "true_or_false": [
+      "Disease causing microorganisms are called pathogens.",
+      "Female anopheles mosquito is a carrier of dengue virus.",
+      "Chicken pox is a communicable disease.",
+      "Citrus canker is transmitted by insects.",
+      "Yeast is used in the large scale production of alcohol."
+    ],
+    "match_the_following": {
+      "left": [
+        "Nitrogen fixing bacteria",
+        "Tuberculosis",
+        "Kuru",
+        "Probiotics",
+        "Edward Jenner"
+      ],
+      "right": [
+        "Vaccine",
+        "Prion",
+        "Lactobacillus acidophilus",
+        "Bacteria",
+        "Rhizobium"
+      ]
+    },
+    "assertion_reason": {
+      "instructions": "a. If both assertion and reason are true\nand reason is the correct explanation of\nassertion.\nb. If both assertion and reason are true and\nreason is not the correct explanation of\nassertion.\nc. If assertion is true but reason is false.\nd. If both assertion and reason are false.",
+      "questions": [
+        "Assertion: Malaria is caused by Protozoa. Reason: The disease is transmitted by mosquito.",
+        "Assertion: Algae are heterotrophic. Reason: They do not have chlorophyll."
+      ]
+    },
+    "very_short_answer_questions": [
+      "Write the name of any nitrogen fixing bacteria.",
+      "Name the bacteria used in the production of vinegar.",
+      "Write the names of any three protozoans.",
+      "Who discovered penicillin?",
+      "Which diseases can be prevented by vaccination?"
+    ],
+    "short_answer_questions": [
+      "Write the four types of bacteria, based on their shape.",
+      "What are antibiotics?",
+      "What are pathogens?",
+      "How disease causing microorganisms enter into human beings?",
+      "Why microorganisms are essential for agriculture?"
+    ],
+    "long_answer_questions": [
+      "Write a short note on bacteria and its structure.",
+      "How microorganisms are useful in the field of medicine?",
+      "Write a short note on common human diseases caused by microorganisms.",
+      "How can we improve the beneficial bacterial count in human beings?",
+      "Write a short note on probiotics."
+    ]
+  },
+  "source_pages": [
+    {
+      "page_number": 180,
+      "pdf_page_number": 184,
+      "content": "Introduction\nMicroorganisms are very small in size that\nthey cannot be seen through naked eye. These\norganisms can be seen only with the help of a\nmicroscope. Therefore, they are also known as\nmicrobes. The science that deals with the study\nof microorganisms is known as microbiology.\nMicroorganisms are found everywhere. They\nare found in air, water (ponds, lakes, rivers and\noceans), soil and even inside our bodies. They\nremain inactive under unfavourable conditions\nand become active during favourable conditions.\nMicroorganisms can be studied under five\ncategories. They are: virus, bacteria, fungi, algae\nand protozoa. Let us study about them in detail.\n16.1 Virus\nA virus is a tiny particle made up of genetic\nmaterial and protein. They are intermediate\nbetween living and non living things. Virus\nmeans‘poison’inLatin.Virusesareintracellular\nobligatory parasites. The study of virus is called\nvirology. Viruses are 10,000 times smaller than\nbacteria. Viruses have different shapes. They\ncan be rod shaped, spherical or of other shapes.\nLearning Objectives\nAfter the completion of this lesson, students will be able to:\n\n understand different types of microorganisms.\n\n differentiate various microorganisms based on their shape and occurrence.\n\n know the role of microbes in various fields such as medicine, agriculture, industry and daily life.\n\n know the effects of harmful microorganisms.\n\n understand the relationship between man and microbes.\n\n know the effects of prions and virions on human health.\n16.1.1 Structure of Virus\nA virus contains a core DNA or RNA.\nSurrounding that core is a protein coat. In\nsome viruses, the protein coat is covered by\nan envelope made of proteins, lipids, and\ncarbohydrates. These envelopes have spikes\nthat help the virus particles attach to the host\ncells. Viruses cause many diseases to plants,\nanimals and human beings.\n16.1.2 Characteristics of Virus\nViruses show both living and non living\ncharacters.\nLiving characters\n• \nThey respond to heat, chemicals and\nradiations.\n• \nThey reproduce inside the host cells and\nproduce copies of themselves.\nNon-living characters\n• \nThey are inactive when\npresent freely in the\nenvironment.\n• \nThey can be crystallized\nand stored for a very long\ntime, like other non-living things.\nMICROORGANISMS\n16\nU N I T"
+    },
+    {
+      "page_number": 181,
+      "pdf_page_number": 185,
+      "content": "16.2 Bacteria\nBacteria are single-celled prokaryotes\n(cells without nuclei). They are considered to be\nthe first living organisms on earth. Bacteria are\ngrouped under the kingdom Monera. The study\nof bacteria is called bacteriology. The size of\nbacteria ranges from 1µm to 5µm (micrometer).\nBacteria are of two types based on respiration.\nThey are:\n• \nAerobic bacteria (requires oxygen).\n• \nAnaerobic bacteria (does not require\noxygen).\n16.2.1 Cell structure of Bacteria\nA bacterium has an outer covering\nknown as the cell wall. Nuclear material is\nrepresented by a nucleoid without nuclear\nmembrane. An extra chromosomal DNA called\nplasmid is present in the cytoplasm. Protein\nsynthesis is carried out by 70S ribosomes.\nOther cell organelles (mitochondria, golgi\nbody, endoplasmic reticulum etc.,) are absent.\nFlagella aids in locomotion.\nBacteria are classified according to the\nshape of their cells. They are:\n• \nBacilli: Rod shaped bacteria.\nEg. Bacillus anthracis\n• \nSpirilla: Spiral shaped bacteria.\nEg. Helicobacter pylori\n• \nCocci: Spherical or ball shaped bacteria.\nThey can stick together in pairs (diplococcus)\nor form a chain (streptococcus) or occur in\nbunches (staphylococcus).\n• \nVibrio - Comma shaped bacteria.\nEg. Vibrio cholera.\nFigure 16.3 Shapes of Bacteria\nBacteria are also classified according to the\nnumber and arrangement of flagella. They are\nas follows.\n• \nMonotrichous: Single flagella at one end.\nEg. Vibrio cholera\n• \nLophotrichous: Tuft of flagella at one end.\nEg. Pseudomonas.\n• \nAmphitrichous: Tuft of flagella at both ends.\nEg. Rhodospirillum rubrum.\nFigure 16.1 Shapes of Virus\nHead Capsid\nDNA\nSheath\nCore\nBacteriophage (Complex)\nCapsid\nRNA\nSurface Proteins\nInfluenza (Spherical)\nRNA\nCapsid\nProteins\nTobacco Mosaic Virus (Helical)\nFigure 16.2 Cell structure of Bacteria\nCell wall\nCytoplasm\nFlagella\nCapsule\nPili\nNucleoid\n(Circular DNA)\nCell membrane"
+    },
+    {
+      "page_number": 182,
+      "pdf_page_number": 186,
+      "content": "• \nPeritrichous: Flagella all around. Eg. E.coli.\n• \nAtrichous: Without any flagella.\nEg. Corynebacterium diptherae.\nAtrichous Monotrichous amphitrichous\nPeritrichous Lophotrichous\nFigure 16.4 Flagellation types in Bacteria\nBacteria get their food in many ways.\nPhotosynthetic bacteria make their own food\n(Eg. Cyanobacteria). Bacteria that live in\nharsh environment use chemicals (Ammonia,\nHydrogen sulphide) to produce their food\ninstead of utilizing energy from the sun. This\nprocess is called chemosynthesis. Some bacteria\nexhibit symbiotic relationship (Eg. E.coli lives\nin the intestine of man). Bacteria reproduces by\nfission (Binary and multiple fission).\nActivity 1\nTake one or two drops of butter milk on a slide\nand spread it. Heat the slide slightly on a lamp\n( 3 – 4 seconds). Add a few drops of crystal\nviolet and leave it for 30 to 60 seconds. Then\nwash the slide gently with water. Observe the\nslide under the compound microscope.\n16.3 Fungi\nFungi are a group of eukaryotic organisms\nthat lack chlorophyll. They grow in dark\nenvironments. They may be either unicellular\n(Eg. Yeast) or multicellular (Eg. Penicillium).\nThey are found in all kinds of habitats. They\nare included under kingdom Fungi. The study\nof fungi is called mycology. Some fungi are\nmacroscopic (Eg. Mushroom). There are around\n70,000 species of fungi, living in the world.\nHere, we will study about yeast which\nis a unicellular fungi. You will study about\nmulticellular fungi elaborately in Chapter 17.\n16.3.1 Cell structure of Yeast\nYeasts are found freely in the atmosphere.\nYeast grows in all kinds of media containing\nsugar. The cell is ovoid in shape, containing cell\nwall and a nucleus. The cytoplasm is granular,\nand has vacuoles, organelles and glycogen an\noil globules. Yeast aids in fermentation with\nthe help of the enzyme zymase. It respires\nanaerobically and reproduces by budding.\nCell membrance\nVacuole\nFood granule\nNucleus\nCytoplasm\nFigure 16.5 Structure of Yeast\n16.4 Algae\nAlgae are very simple plant like eukaryotic\norganisms. They are found in moist habitats.\nThey are rich in chlorophyll and can be seen\nas thin film on the surface of lakes and ponds.\nTherefore they are known as ‘grass of water’.\nTheyareautotrophicandtheyproducetheirown\nfood with the help of chloroplast. Chloroplast\ncontain chlorophyll (green pigments) for\nphotosynthesis. The study of algae is called\nalgology (phycology).\nChalmydomonas Volvox Ulothrix\nFristschiella\nUlva Hydrodicatyon\nFigure 16.6 Different types of Algae"
+    },
+    {
+      "page_number": 183,
+      "pdf_page_number": 187,
+      "content": "between the cell membrane and the chloroplast.\nThe cell contains large dark nucleus lying inside\nthe cavity of the cup shaped chloroplast. The\nanterior part of the cell bears two flagella which\nhelps in locomotion. Two contractile vacuoles\nare seen at the base of each flagellum. The\nanterior side of the chloroplast contains a tiny\nred coloured eyespot. Chlamydomonas exhibits\nsexual and asexual modes of reproduction.\n16.5 Protozoa\nA protozoan (In Greek, ‘protos’ means\nfirst and ‘zoan’ means animal) is a single-\ncelled eukaryote. They are included under the\nkingdom Protista. The study of protozoa is\ncalled Protozoology. They are found in ponds,\nocean, in moist soil, and in the cells and tissues\nof plants and animals causing diseases. They\nrange from 2 to 200 microns. Protozoans have\nspecialized organelles. These organelles are used\nfor movement, feeding, and other functions.\nThe types of protozoans are as follows:\nCiliates: \nPresence of cilia for locomotion.\nEg. Paramecium\nFlagellates: Presence of flagella for locomotion.\nEg. Euglena\nPseudopods: Presence of pseudopodia for\nlocomotion. Eg. Amoeba\nSporozoans: Parasites.\nEg. Plasmodium\nTheir size varies from 1 micron to 50 meter.\nAlgae may be unicellular and microscopic\n(Eg. Chlamydomonas) or multicellular and\nmacroscopic (Eg. Sargassum). Unicellular\nalgae exhibits variety of shapes (i.e., spherical,\nrod, spindle), where as multicellular algae are\nin the form of filaments and branches. In this\nsection we will study about unicellular algae\n(Chlamydomonas) alone. Multicellular algae\nare explained in detail in the next chapter.\n16.4.1 \nCell structure of\nChlamydomonas\nChlamydomonas is a simple, unicellular,\nmotile fresh water algae. They are oval,\nspherical or pyriform in shape. The pyriform\n(pear shape) is a common one found in ponds,\nditches and water tanks. They have a narrow\nanterior end and a broad posterior end.\nThecellissurroundedbyathinandfirmcell\nwall made of cellulose. The cytoplasm is seen in\nFigure 16.8 Common Protozoans\nFigure 16.7 Structure of Chlamydomonas\nEndoplasmic\nreticulum\nMitochondrion\nRhoptries\nApical cap\nMicrotubules\nGolgi\napparatus\nNucleus\nPlasmodium\nMicronucleus\nMacronucleus\nCaudal tuft\nOral groove\nFormation of\nfood vacuole\nCytopyge\nCytopharynx\nFood\nVacuole\nContractile\nVacuole\nMacronucleus\nTrichocyst\nPellicle\nCilia\nParamecium\nStigma(eye spot)\nChloroplast\nEndoplasmic\nreticulum\nGolgi apparatus\nFlagellum\nPhotoreceptor\nNucleolus\nNucleus\nMitochondrion\nContractile vacuole\nEuglena"
+    },
+    {
+      "page_number": 184,
+      "pdf_page_number": 188,
+      "content": "16.5.1 \nCell structure of Protozoa\nAmoeba is a unicellular microscopic\norganism. It is found in ponds. Amoeba is\nirregular in shape. It has cell membrane,\ncytoplasm and nucleus. It is a protozoan that\nmoves by means of pseudopodia (In Latin,\n‘false feet’). Pseudopodia are the extended\npart of cell membrane. It helps to catch its\nprey (Algae). The body flows around the food\nparticle and engulfs it forming food vacuoles.\nContractile vacuoles are seen in the cytoplasm\nthat help in excretion. Amoeba reproduces by\nmeans of fission and sporulation.\nFigure 16.9 Amoeba\n16.6 Prions\nThe word prion is derived from ‘protinaceous\ninfectious particle’. Prions have neither DNA nor\nRNA to transmit infection. A prion is a mutted\nform of a usually harmless protein. Prions cause\ndiseases by affecting brain or neural tissue.\nEg. Creutzfeldt-Jackob disease. Another example\nis Kuru- associated with cannibalism.\n16.7 Virions\nVirion is an entire virus particle\nconsisting of an outer protein shell called a\ncapsid and an inner core of nucleic acid (RNA\nor DNA). If the virus is found outside the cell\n(extracellular) it is known as virion. Virion\nhas the capacity to infect the living tissue.\nNucleic acid\nVirion Structure\nSpike\nProjections\nVirion\nAssociated\nPolymerase\nProtein\nCapsid\nLipid Envelope\nFigure 16.11 Structure of Virion\n16.8  \nUses of Microorganisms\nMicroorganisms are useful in different\nfields such as medicine, agriculture and\nindustry. Some of them are given below.\n16.8.1 Medicine\nWe obtain antibiotics and vaccines from\nmicrobes.\nAntibiotics\nThe word ‘anti’ means ‘against’.\nAntibiotic is a substance produced by living\norganisms which is toxic for other organisms.\nActivity 2\nTake one or two drops of hay (In tamil,\nvaikol) decoction on a slide and observe it\nunder the microscope.\nFigure 16.10 Structure of Prion Figure 16.12 Penicillium chrysogenum"
+    },
+    {
+      "page_number": 185,
+      "pdf_page_number": 189,
+      "content": "Sir Alexander Fleming was the first person to\ndiscover the antibiotic penicillin in the year\n1928. The antibiotic penicillin was obtained\nfrom the fungi Penicillium chrysogenum. It\nis used to treat diseases such as tetanus and\ndiphtheria. The antibiotic, streptomycin is\nobtained from Streptomyces bacteria to cure\nvarious bacterial infections. Eg. Plague.\nVaccines\nVaccines are prepared from dead or\nweakened microbes. Edward Jenner was the\nfirst person to discover small pox vaccine.\nHe coined the term vaccination. When the\nvaccine is injected to the body of a patient,\nthe body produces antibodies to fight against\nthe germs. These antibodies remain inside\nthe body and protect from future invasion\nof the germs. Therefore, vaccination is\notherwise called as immunization. Eg: MMR\nvaccine is given for preventing Measles,\nMumps and Rubella. BCG (Bacille Calmette\nGuerin) vaccine is given for preventing\nTuberculosis.\n16.8.2 Agriculture\nNatural fertilizer\nMicroorganisms are called as\ndecomposers because they act upon\ndegradable wastes. During the process,\nnitrates and other inorganic nutrients are\nreleased into the soil, making the soil fertile.\nThis compost is called as natural fertilizer.\nNitrogen fixation\nRhizobium bacteria living in the root\nnodules of leguminous plants enrich the soil by\nfixing the atmospheric nitrogen as nitrates which\nare essential for the growth of plants. Some\nfree living bacteria in soil, like Cyanobacteria\nNostoc can also fix nitrogen biologically.\nCarbohydrates\nNitrogen in the Air\nPlant fixing Nitrogen\nN\nN\nN\nN\nN\nN\nN\nN\nN\nN\nN\nN\nN\nN N\nN\nN\nN N\nN\nN N\nN\nN\nN\nN\nN\nN\nMicrobes “fix”\nnitrogen in nodules\non the roots of the\npulse crop.\nFigure 16.14 Nitrogen fixation in plants\nBio-control agents\nMicrobes are used to protect the crops\nfrom pests. Some of them are given below.\n• \nBacillus thuringiensis (Bt cotton) helps to\ncontrol insects.\n• Trichoderma (Fungi) helps to protect roots\nand controls plant pathogens.\n• \nBaculoviruses (Virus) attack insects and\nother arthropods.\nBacillus\nthuringiensis\nBt Gene is\ninserted\ninto crop\nPest dies when feeding on\nany plant part\nCrop is infected by\nEuropean corn borer\nFigure 16.15 Biocontrol agents\nRhizobium\nAzolla Cyanobacteria AM fungi\nAzotobacater Azospirillum PSM\nBacterial\nFungal\nAlgal\nAquatic fern\nEarthworms\nTYPES OF BIOFERTILIZERS\nFigure 16.13 Types of Biofertilizers"
+    },
+    {
+      "page_number": 186,
+      "pdf_page_number": 190,
+      "content": "16.8.3 Industry\nSewage treatment\nAerobic microbes are allowed to grow\nin the primary effluent during the secondary\nstage of waste water treatment. These\nmicrobes consume the major part of the\norganic matter in the effluent. Eg. Nitrobacter\nsps. In the anaerobic treatment of sewage\nMethanobacterium is used.\nProduction of biogas\nHuman and animal faecal matter and\nplant wastes are broken down by anaerobic\nbacteria to produce methane (biogas) along\nwith carbon dioxide and hydrogen. These\nbacteria are called as methanogens.\n\nProduction of alcohol and wine\nAlcoholic drinks are prepared by\nfermentation process using yeast. Sugars present\nin grapes are fermented by using yeast. Beer is\nproduced by the fermentation of sugars in rice\nand barley.\n\nMicrobes in retting and tanning\nFlax plants are tied in bundles and kept\nin water. Bacteria loosen the supporting fibres\nof the stem by acting on the stem tissues. This\nprocess is known as retting. Linen thread is\nmade from these fibres. Eg. Pseudomonas\naeruginosa.\nIn tanning industry bacteria act upon the\nskin of animals and makes it soft and therefore\nit becomes pliable.\n16.8.4 In daily life\nMaking bread\nYeast is used in bakeries to make bread\nand cakes. They are added to the dough to\nproduce carbon dioxide which makes the\ndough rise. Bread and cakes are soft due to\ncarbon dioxide gas. Chlorella (green algae)\nwhich is rich in proteins and vitamins is\nadded to the dough to enrich the bread with\nnutrients.\n\nPreparation of curd and cottage\ncheese\nLactose in the milk gets\nturned into Lactic acid by\nthe action of Lactobacillus\n(bacteria). Therefore, milk\nbecomes thick (curd). It gives\nthe sour taste. When curd is processed cottage\ncheese (panneer) is obtained.\nIn Human Intestine\n• Lactobacillus acidophilus that lives in the\nhuman intestine helps in digestion of food\nand fights against harmful disease causing\norganisms.\n• E.coli bacteria living in human intestine\nhelp in synthesizing vitamin K and vitamin B\ncomplex.\n16.8.5 Microbes in Food Process\nMicroorganisms commonly used for food\nprocessing are yeast, bacteria, and moulds.\nFermentation process which is carried out by\nmicroorganisms results in the production of\norganic acids, alcohol and esters. They help\nto preserve food and generate distinctive new\nfood products.\na. Food preservation\nTwo techniques are followed in food\npreservation. They are:\n• Traditional techniques\n• Modern techniques\n1. Traditional techniques\nFermentation, pickling, boiling and\nsugaring are the traditional techniques\nfollowed in food preservation."
+    },
+    {
+      "page_number": 187,
+      "pdf_page_number": 191,
+      "content": "Plant\ndiseases\nCausative\nmicroorganisms\nMode of\ntransmission\nSymptoms\nPreventive measures/\nTreatment\nCitrus\ncanker\nXanthomonas\naxonopodis (Bacteria)\nAir, water Lesions on leaves,\nstems and fruit\nCopper based\nbactericides can be used\nPotato blight\ndisease\nPhytophthora infestans\n(Fungi)\nAir Brown lesions on\nthe surface of tubers\nFungicides are used\nTable 16.1 Diseases caused by microorganisms in plants\nFermentation\nFermentation is the microbial conversion\nof starch and sugars into alcohol. It makes\nfoods more nutritious and palatable.\nPickling\nPickling is a method of preserving food in\nan edible antimicrobial liquid. It is of two types:\nchemical pickling and fermentation pickling.\nIn chemical pickling, food is placed\nin an edible liquid that kills bacteria and\nother microorganisms. Eg. Vinegar, alcohol,\nvegetable oil (pickling agents). In fermentation\npickling, bacteria in the liquid produce organic\nacid as preservation agent that produces lactic\nacid due to the presence of Lactobacillus.\nBoiling\nBoiling liquid food items kill all the\nmicrobes. Eg. Milk and Water.\nSugaring\nSugar is used to preserve fruits in an\nantimicrobial syrup with fruits such as apples,\npears, peaches, plums or in a crystallized form,\nso that the product is stored in dry condition.\n2. Modern techniques\nPasteurization\nIt is a process for preservation of liquid\nfood. This method was invented by Louis\nPasteur in 1862. Milk is preserved by this\nmethod. It is heated up to 70ºC to kill the\nbacteria and it is cooled to 10ºC to prevent\nthe growth of remaining bacteria. Then milk is\nstored in sterilized bottles in cold places.\nb. Food production\nProbiotics\nProbiotics are live food supplements\nused in yoghurt and other fermented milk\nproducts. Eg. Lactobacillus acidophilus and\nBifidobacterium bifidum. These bacteria\nimprove the microbial spectrum in the gut and\nthus contribute to the following effects.\n• Decrease the risk of colon cancer\n• Decrease cholesterol absorption\n• Prevent diarrheal diseases by increasing\nimmunity.\n16.9 Harmful Microorganisms\nA few microorganisms are harmful to\nplants, animals and humans. They cause\ndiseases and hence they are called as\npathogens. Pathogens enter into the body\nthrough cuts and wounds in the skin, mouth\nor nose and cause diseases. Viruses causing\n‘flu’ are spread through air. When the patient\nsneezes droplets containing viruses spread in\nair and it gets entered to another person when\nhe breathes. Some of the diseases caused by\nthe microorganisms in plants, animals and\nhumans are given in the tables below.\nFigure 16.16 Disease in plants\nCitrus canker Potato blight disease"
+    },
+    {
+      "page_number": 188,
+      "pdf_page_number": 192,
+      "content": "16.10  \nRelationship Between\nMan and Microbes-\nBalances, Imbalances\nand Uses\nThousands of bacteria, fungi and other\nmicrobes that live in our gut are essential\ncontributors to a good health. They break down\ntoxins,manufacturesomevitaminsandessential\namino acids and form a barrier against invaders.\nGut microbes are the bacteria in human gut.\nThey are one of the most important allies in\nour overall health and well being. Gut ensures\nthat the body is absorbing all the important\nnutrients, to function at its highest level. Many\ndifferent aspects of health are attached to it.\nPoints to Remember\n¾\n¾ The organisms which can be seen only\nwith the help of microscope are called\nmicroorganisms.\nHuman\ndiseases\nCausative\nmicroorganisms\nMode of\ntransmission\nSymptoms\nPreventive measures/\nTreatment\nTuberculosis Mycobacterium\ntuberculosis\n(Bacteria)\nThrough air\nand sputum\nof infected\nperson\nPersistent cough,\nblood mucus,\nloss of weight,\nbreathlessness\nBCG Vaccine\nCholera Vibrio cholera\n(Bacteria)\nBy flies and\ncontaminated\nfood and\nwater\nWatery diarrhoea,\nvomiting, rapid\ndehydration.\nAnticholera vaccine,\nmaintaining personal\nhygiene.\nCommon\ncold\nInfluenza (virus) Through air Running nose,\nsneezing\nIsolation of patient\nRabies Rhabdo viridae\n(Virus)\nAnimal bite Fever, hallucination,\nparalysis, inability to\nswallow\nAnti-rabies vaccine\nAmoebic\ndysentery\nEntamoeba\nhistolytica\n(Protozoa)\nFood water\nand flies\nSevere diarrhea and\nblood in stool\nProper sanitation\nto be followed and\nmetronidazole antibiotic\nto be administered\nMalaria Plasmodium\n(Protozoa)\nFemale\nanopheles\nmosquito\nNausea, vomiting,\nhigh fever\nAntimalarial drugs like\nquinine and chloroquine\nto be taken and usage\nof mosquito repellents\nand nets.\nTable 16.3 Diseases caused by microorganisms in humans\nAnimal\ndiseases\nCausative\nmicroorganisms\nMode of\ntransmission\nSymptoms\nPreventive\nmeasures/Treatment\nAnthrax (also\naffects humans)\nBacillus anthracis\n(Bacteria)\nThrough\ncontaminated\nsoil and food\nDifficulty in breathing,\nunconsciousness, loss\nof appetite\nAnthrax vaccine\nFoot and mouth\ndisease\nAphthovirus\n(Virus)\nThrough air and\nanimal vectors\nFever, blisters in mouth,\nweight loss, decreased\nmilk production\nFMD vaccine\nTable 16.2 Diseases caused by microorganisms in animals"
+    },
+    {
+      "page_number": 189,
+      "pdf_page_number": 193,
+      "content": "¾\n¾ Virus show both living and non living\ncharacteristics.\n¾\n¾ Bacteria is a prokaryotic, single celled\norganism.\n¾\n¾ Fungi is a eukaryotic, non-photosynthetic,\nspore-forming organism. They range from\nsingle celled organisms to very complex\nmulticellular organisms.\n¾\n¾ Algae is a single-celled or multicellular\neukaryotic, photosynthetic organism.\n¾\n¾ Protozoa is a eukaryotic, single celled\norganism that usually lacks chlorophyll.\nGLOSSARY\nAntibiotic A chemical that kills or inhibits the growth of micro organism and is used to\ntreat infections.\nBacteria A prokaryotic, single celled organism.\nCapsid The protein coat surrounding a virus.\nFermentation Conversion of organic compounds such as carbohydrate into simpler substances by\nmicrobes, usually under anaerobic conditions (with no oxygen present).\nHyphae A very fine thread that is the basic structure of fungi.\nMicroorganism A small living thing which includes bacteria, protozoa, algae, fungi and viruses.\nPathogen An organism that causes disease.\nVaccine A special type of medicine that is given to both people and animals to \nartificially\nincrease immunity to a particular disease and to prevent an \ninfectious disease\nfrom developing.\nTEXTBOOK EXERCISES\nI. Choose the best answer.\n1. Microorganisms are measured in _______.\na) cm   b) mm   c) micron   d) meter.\n2. _______ shows both living and nonliving\ncharacteristics.\na) Protozoa b) Virus c) Bacteria d) Fungi\n3. ______ is a prokaryotic microorganisms.\na) Virus b) Algae c) Fungi d) Bacteria\n4. Based on shape, the bacteria are classified\ninto _______ types.\na) two   b) three c) four d) five\n5. Common cold in human is caused by\n______.\na) plasmodium   b) influenza\nc) vibrio cholera   d) aphthovirus\nII. Fill in the blanks.\n1. _______ is prepared from a mould called\npenicillium.\n2. _______ are the infectious protein\nparticles.\n3. The infecting virus particle found outside\nthe host cell is _______.\n4. Microorganism can be seen with the help\nof a _______.\n5. Bacteria, which has a flagellum at one end\nis classified as _______.\nIII. \nState true or false. If false,\ncorrect the statement.\n1. Disease causing microorganisms are\ncalled pathogens."
+    },
+    {
+      "page_number": 190,
+      "pdf_page_number": 194,
+      "content": "2. Female anopheles mosquito is a carrier of\ndengue virus.\n3. Chicken pox is a communicable disease.\n4. Citrus canker is transmitted by insects.\n5. Yeast is used in the large scale production\nof alcohol.\nIV. Match the following.\nNitrogen fixing bacteria Vaccine\nTuberculosis Prion\nKuru Lactobacillus\nacidophilus\nProbiotics Bacteria\nEdward Jenner Rhizobium\nV. \nAnswer the following\nquestions.\nMark the correct one as:\na. If both assertion and reason are true\nand reason is the correct explanation of\nassertion.\nb. If both assertion and reason are true and\nreason is not the correct explanation of\nassertion.\nc. If assertion is true but reason is false.\nd. If both assertion and reason are false.\n1. \nAssertion: Malaria is caused by Protozoa.\nReason: The disease is transmitted by\nmosquito.\n2. \nAssertion: Algae are heterotrophic.\nReason: They do not have chlorophyll.\nVI. Answer very briefly.\n1. Write the name of any nitrogen fixing\nbacteria.\n2. Name the bacteria used in the production\nof vinegar.\n3. Write the names of any three protozoans.\n4. Who discovered penicillin?\n5. Which diseases can be prevented by\nvaccination?\nVII. Answer briefly.\n1. Write the four types of bacteria, based on\ntheir shape.\n2. What are antibiotics?\n3. What are pathogens?\n4. How disease causing microorganisms\nenter into human beings?\n5. Why microorganisms are essential for\nagriculture?\nVIII. Answer in detail.\n1. Write a short note on bacteria and its\nstructure.\n2. How microorganisms are useful in the\nfield of medicine?\n3. Write a short note on common human\ndiseases caused by microorganisms.\n4. How can we improve the beneficial\nbacterial count in human beings?\n5. Write a short note on probiotics.\nREFERENCE BOOKS\n1. Ananthnarayan and Panicker’s-Textbook\nof Medical Microbiology. Edited by\nC.K.J.Panicker.\n2. Essential Microbiology - Stuart Hogg.\n3. Textbook of Microbiology - Surinder\nKumar.\nINTERNET RESOURCES\n1. h t t p s : / / e n . w i k i p e d i a . o r g / w i k i /\nMicroorganism\n2. https://www.sciencedirect.com/topics/\nagricultural-and-biological-sciences/\nmicroorganisms"
+    },
+    {
+      "page_number": 191,
+      "pdf_page_number": 195,
+      "content": "Web link: https://www.slideshare.net/mgcnkedahsc/11-classsification-of-\nmicroorganisms\n(or) scan the QR Code\nICT CORNER MICROORGANISMS\n• Open the Browser and type the given URL (or) Scan the QR Code.\n• Options will be given. Select the “Classification of Microorganisms”\n• Click and touch the button slides one by one\n• To know about the “Classification of Microorganisms”\nSteps\nThis activity enables the students to know\nabout the Classification of Micro organisms\nStep1 Step2 Step3 Step4\n↓\n↓\n↓ ↓ ↓\nMicroorganisms\nCategories\n• Virus\n• Bacteria\n• Fungi\n• Algae\n• Protozoa\n↓\n↓ ↓ ↓\n• Diseases in\nplants\n• Diseases in\nanimals\n• Diseases in\nhumans\n• Fermentation\n• Pickling\n• Boiling\n• Sugaring\n• Pasteurization\nDiseases\nFood\nPreservation\nUses\n• Medicine\n• Agriculture\n• Industry\n• Daily life\nConcept Map"
+    }
+  ],
+  "extraction_notes": [
+    "Textbook wording retained; PDF extraction may retain line breaks, joined words and spelling errors.",
+    "Figures represented by captions; visual-only labels may be missing from extracted text.",
+    "No generated answers or external fact checking; disease treatment entries are textbook content, not medical advice."
+  ],
+  "concept_map": {
+    "Categories": [
+      "Virus",
+      "Bacteria",
+      "Fungi",
+      "Algae",
+      "Protozoa"
+    ],
+    "Diseases": [
+      "Diseases in plants",
+      "Diseases in animals",
+      "Diseases in humans"
+    ],
+    "Food Preservation": [
+      "Fermentation",
+      "Pickling",
+      "Boiling",
+      "Sugaring",
+      "Pasteurization"
+    ],
+    "Uses": [
+      "Medicine",
+      "Agriculture",
+      "Industry",
+      "Daily life"
+    ]
+  },
+  "ict_corner": "Web link: https://www.slideshare.net/mgcnkedahsc/11-classsification-of-\nmicroorganisms\n(or) scan the QR Code\nICT CORNER MICROORGANISMS\n• Open the Browser and type the given URL (or) Scan the QR Code.\n• Options will be given. Select the “Classification of Microorganisms”\n• Click and touch the button slides one by one\n• To know about the “Classification of Microorganisms”\nSteps\nThis activity enables the students to know\nabout the Classification of Micro organisms\nStep1 Step2 Step3 Step4\n↓\n↓\n↓ ↓ ↓\nMicroorganisms\nCategories\n• Virus\n• Bacteria\n• Fungi\n• Algae\n• Protozoa\n↓\n↓ ↓ ↓\n• Diseases in\nplants\n• Diseases in\nanimals\n• Diseases in\nhumans\n• Fermentation\n• Pickling\n• Boiling\n• Sugaring\n• Pasteurization\nDiseases\nFood\nPreservation\nUses\n• Medicine\n• Agriculture\n• Industry\n• Daily life\n",
+  "references": "1. Ananthnarayan and Panicker’s-Textbook\nof Medical Microbiology. Edited by\nC.K.J.Panicker.\n2. Essential Microbiology - Stuart Hogg.\n3. Textbook of Microbiology - Surinder\nKumar.\nINTERNET RESOURCES\n1. h t t p s : / / e n . w i k i p e d i a . o r g / w i k i /\nMicroorganism\n2. https://www.sciencedirect.com/topics/\nagricultural-and-biological-sciences/\nmicroorganisms"
+}
