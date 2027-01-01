@@ -1,0 +1,715 @@
+{
+  "subject": "Science",
+  "medium": "English",
+  "chapter_number": 17,
+  "chapter_name": "Plant Kingdom",
+  "source": {
+    "filename": "8th-science-english-medium-2024.pdf",
+    "edition": 2024,
+    "textbook_pages": [
+      192,
+      204
+    ],
+    "pdf_pages": [
+      196,
+      208
+    ]
+  },
+  "learning_objectives": [
+    "know the general characteristics of algae",
+    "classify the types of algae based on the pigmentation",
+    "know about the salient features, mode of nutrition, classification and the uses of fungi",
+    "differentiate bryophytes from pteridophytes",
+    "list out the importance of medicinal plants and their uses",
+    "understand the classes of angiosperms and their charecteristics",
+    "tabulate Bentham and Hooker’s classification of seeded plants"
+  ],
+  "introduction": "The living organisms found on the earth\ndiffer in their structures, habit, habitat, mode of\nnutrition and physiology. The estimated number\nof plant species on the earth is 8.7 million\n(1 million = 10 lakhs). Among them 6.5 million\nspecies are living on land and 2.2 million species\nare living in the ocean. Out of them 4,00,000\nspecies are flowering plants. The living organisms\nshow lot of similarities and differences so that they\ncan be arranged into many groups systematically.\nIn traditional system of classification, plant\nkingdom is divided into two sub-kingdoms called\nnon flowering plants (Cryptogams) and flowering\nplants (Phenerogams). Thalophyta, bryophyta\nand pteridophyt are non flowering plants. In this\nlesson,wewillstudyaboutalgae,fungi,bryophytes,\npteridophytes and classification of plants.",
+  "topics": [
+    {
+      "topic_id": "17.1",
+      "title": "Algae",
+      "content": "Algae is a latin word (Algae - Sea weeds).\nThey are chlorophyll bearing, simple and\nprimitive plants. These plants are autotrophs.\nAlgae belongs to thallophyta and the plant body\nof algae is called thallus. i.e. the plant body is\nnot differentiated into root, stem and leaf.\nMost of the algae are living in aquatic\nregion. It may be fresh water or marine water.\nVery few algae can survive in wet soil. Some\nalgae are very minute and float on the surface of\nthe water. These algae are called phytoplankton.\nSome of the algae are symbionts (Algae\nliving with fungi and they both are mutually\nbenefitted). E.g. Lichen. A few species of algae\nare epiphytes. The branch of study of algae is\ncalled phycology or algalogy. Algae reproduces\nby three methods. They are:\n• Vegetative reproduction takes place by\nfragmentation. E.g. Spirogyra.\n• Asexual reproduction takes place by spore\nformation. E.g. Chlamydomonos.\n• Sexual reproduction takes place by means of\nfusion of gametes. E.g. Spirogyra, Chara.",
+      "source_pages": [
+        192
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.1.1",
+      "title": "Clarification of Algae",
+      "content": "Algae are classified into different classes\nbased on the pigments. They are given in\nTable 17.1.\n",
+      "source_pages": [
+        192,
+        193
+      ],
+      "parent_topic_id": "17.1"
+    },
+    {
+      "topic_id": "17.1.2",
+      "title": "Economic importance",
+      "content": "Food\nAlgae are consumed\nas food by people in Japan,\nEngland and also in India.\nE.g. Ulva, Spirulina, Chlorella\netc. Some algae are used as\nfood for domestic animals.\nE.g. Laminaria, Ascophyllum.\nAgriculture\nSome of the blue green algae are essential\nfor the fixing of atmospheric nitrogen into the\nsoil, which increases the fertility of the soil.\nE.g. Nostoc, Anabaena.\nAgar Agar\nAgar agar is extracted from some red algae,\nnamely Gelidium and Gracillaria. It is used to\nprepare growth medium in laboratories.\nIodine\nIodine is obtained from brown algae like\nLaminaria.\nTable 17.1 Classification of algae based on pigments\nClass Example Types of Pigments Reserve food material\nBluegreen algae (Cyanophyceae) Ocillatoria Phycocyanin Cyanophycean Starch\nGreen algae (Chlorophyceae) Chylamydomonas Chlorophyll Starch\nBrown algae (Phaeophyceae) Laminaria Fucoxanthin Laminarian starch and Manitol\nRed algae (Rhodophyceae) Polysiphonia Phycoerythirin Floridian Starch\nSpace travel\nChlorella pyrenoidosa is used in space travel\nto get rid of CO2 and to decompose human\nwastes.\nSingle Cell Protein (SCP)\nSome of the single cell algae and blue green\nalgae are used to produce protein. E.g. Chlorella,\nSpirulina.",
+      "source_pages": [
+        193
+      ],
+      "parent_topic_id": "17.1"
+    },
+    {
+      "topic_id": "17.2",
+      "title": "Fungi Fungi",
+      "content": "(Singular – Fungus) belongs to\nthallophyta. Its plant body is not differentiated\ninto root, stem, and leaves. The plant body of\nfungus consists of filament like structures called\nhyphae. Several hyphae are arranged in the\nform of network called mycelium. The cells of\nfungi are multicellular and eukaryotic. Some\nspecies of fungi like yeast are unicellular and\neukaryotic. Cell wall of fungi is made up of a\nchemical substance called chitin.\nThe reserve food materials of fungi are\nglycogen and oil. They have no starch because\nthey have no chlorophyll pigments. So, they are\nheterotrophs. Heterotrophs are of three types\nnamely, parasites, saprophytes and symbionts.\nSome species of fungus live as parasites.\nThey absorb food from the living organisms\nwith the help of special root called haustoria.\nE.g. Cercospora personata. It affects groundnut\nplants and cause Tikka disease.\nFigure 17.1 Algae\nOscillatoria\nChylamydomonas\nLaminaria\nPolysiphonia\nThe branch of study of fungus is\ncalled mycology.\nFigure 17.2 Tikka disease in groundnut leaves\nSome species of fungi live as saprophytes.\nThey grow upon the dead and decaying organic\nmatters and get food from them. E.g. Rhizopus.\nFigure 17.3 Rhizopus\nSome species of fungi are living with algae\nand mutually benefitted. E.g. Lichen. Some of\nthem live symbiotically with higher plants in\ntheir roots called Mycorrhizae",
+      "source_pages": [
+        193,
+        194
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.2.1",
+      "title": "Classification of Fungi Fungi",
+      "content": "are classified into different classes as\ngiven below.\nClass 1\nPhycomycetes\nClass 2\nAscomycetes\nClass 3\nBasidiomycetes\nClass 4\nDeuteromycetes\nMyxomycetes Eumycetes\nFungi",
+      "source_pages": [
+        194
+      ],
+      "parent_topic_id": "17.2"
+    },
+    {
+      "topic_id": "17.2.2",
+      "title": "Economic importance of Fungi",
+      "content": "Fungi are useful to us in many ways. The\nimportance of fungi are given below.\nAntibiotic\nPenicillin (Penicillium notatum) and\nCephalosporin which cure different diseases are\nobtained from fungi.\nFigure 17.4 Penicillium notatum\nFood\nMushroom contains rich protein and\nminerals. The most common edible mushroom\nis Agaricus (Button mushroom).\nFigure 17.5 Agaricus\nVitamins\nFungus like Ashbya gospii and Eremothecium\ngoshbyii) are used to produce vitamin B2\n(riboflavin).\nAlcohol\nFungus like yeast contain enzymes invertase\nand zymase, which ferment the sugar molasses\ninto alcohol.\nFigure 17.6 Yeast\nMore to Know\nClaviceps purpuriya is the hallucinogenic fungi\nwhich causes greatest damages to the frustrated\nyouth by giving unreal, extraordinary lightness\nand hovering sensations.\nAspergillus species cause allergy to children\nwhile Cladosporium protects against allergy.",
+      "source_pages": [
+        194,
+        195
+      ],
+      "parent_topic_id": "17.2"
+    },
+    {
+      "topic_id": "17.2.3",
+      "title": "Harmful effects of Fungi Fungi",
+      "content": "cause various diseases in plants and\nanimals. They are given in the tables below.\nTable 17.2 Diseases caused by fungi in plants\nPathogen Name of the Disease\nFusarium\noxysporum\nWilt disease in cotton\nCercospora\npersonata\nTikka disease in ground\nnut\nColletotrichum\nfalcatum\nRed rot in sugar cane\nPyricularia oryzae Blast disease in paddy\nAlbugo candida White rust in radish\nWilt disease of Cotton Red rot of Sugar cane\nBlast disease of Paddy White rust of Radish\nFigure.17.7 Diseases caused by fungi in plants\nInfo bits\nFungi are placed as third kingdom in\nR.H. Wittekar’s five kingdom of classification\nbecause of absence of chlorophyll and starch.\nTable 17.3 Diseases caused by fungi in human\nName of the\nFungi\nName of the Disease\nTrichophyton sp.\nRing worm\n(Circular rash on the skin)\nMicrosporum\nfurfur\nDandruff\nTinea pedis Athletes foot\nActivity 1\nTake a piece of bread, pour some water on it\nand cover it for four days. After four days place\nthe bread on a slide and observe it through\nmicroscope. What will you see? Name the\norganisms which you see in the slide.\nTable 17.4 Difference between algae and fungi\nAlgae Fungi\nAlgae are autotrophs. Fungi are heterotrophs.\nThey have pigments. They have no pigments\nReserve food\nmaterial is starch.\nReserve food materials\nare glycogen and oil.\nSome algae are\nprokaryotic in nature\nE.g: Cyanobacteria\n(Nostac, Anabenae)\nAll are eukaryotic\nnature.\nE.g: Agaricus\nFigure 17.8 Diseases caused by Fungi in human\nAthlete's foot\nRing worm\nDandruff\nPenicillin is known as Queen of\nMedicine. It was discovered by\nSir Alexander Fleming in 1928.",
+      "source_pages": [
+        195,
+        196
+      ],
+      "parent_topic_id": "17.2"
+    },
+    {
+      "topic_id": "17.3",
+      "title": "Bryophytes Bryophytes",
+      "content": "are the primitive and simplest\ngroup of plants. These are terrestrial and non-\nvascular cryptogams (They have no vascular\ntissues like xylem and phloem). Bryophytes\nlive on land and in water. Therefore, they are\nnamed as amphibians of plant kingdom. Water\nis essential to complete their life cycle.\nBryophytes have distinct alternation\nof generation. Gametophyte generation is\ndominant and sporophytic generation is\nsmall. Sporophytic generation depends on the\ngametophytic generation. The gametophytic\nplant can be either thalloid (liverworts) or\nleafy (mosses). The plant remains fixed to the\nsubstratum with the help of root like structure\ncalled rhizoid.\nSexual reproduction is oogamous type.\nThey have well developed sex organs like\nantheridia and archegonia. The male sex organ\nis antheridium, which produces antherozoid.\nThe female sex organ is archegonium which\ncontains an egg. Antherozoid swims with the\nhelp of water and reaches the archegonium.\nIt fertilizes the egg and forms zygote (2n).\nZygote is the first cell which develops into\nsporophytic generation and produces haploid\nspore (n) by meiosis. Spore is the first cell of\nthe gametophytic generation.",
+      "source_pages": [
+        196
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.3.1",
+      "title": "Classification of Bryophytes",
+      "content": "Bryophytes are classified into three classes.\nThey are:\n1. Hepaticopsida (Liverworts)\n2. Anthocerotopsida (Hornworts)\n3. Bryopsida (Mosses)\nHepaticopsida (E.g. Riccia)\n• These are lower forms of bryophytes. They\nare simple in structure than moss.\n• Sporophyte is very simple and short lived.\nAnthocerotopsida (E.g. Anthoceros)\n• Gametophyte is undifferentiated thallus.\nRhizoids are unicellular and unbranched.\n• Protonemal stage is absent. Sporophyte is\ndifferentiated into foot and capsule only.\nBryopsida (E.g. Funaria)\n• These are higher forms in which the\ngametophyte is differentiated into stem, leaf\nand root like parts.\n• Protonemal stage is present.\n• Sporophytes are differentiated into foot,\nseta, and capsule.",
+      "source_pages": [
+        196
+      ],
+      "parent_topic_id": "17.3"
+    },
+    {
+      "topic_id": "17.3.2",
+      "title": "Economic importance",
+      "content": "• Bryophytes prevent soil erosion.\n• Sphagnam can absorb large amount of water.\nHence, it is used by the gardeners in nursery.\n• Peat which is a valuable fuel like coal is\nobtained from Sphagnum.\nFigure 17.9 Bryophytes\nAnthoceros Riccia Funaria\nActivity 2\nVisit a nearby nursery and observe how\nSphagnum is used in horticulture and make\na note on it.",
+      "source_pages": [
+        196,
+        197
+      ],
+      "parent_topic_id": "17.3"
+    },
+    {
+      "topic_id": "17.4",
+      "title": "Pteridophytes Pteridophytes",
+      "content": "are the first true land\nplants with xylem and phloem. Hence, they\nare called vascular cryptogams. The main\nplant body is differentiated into true root,\nstem and leaves.\nPteridophytes also exhibit alternation\nof generation. The diploid sporophytic phase\nalternateswiththehaploidgametophyticphase.\nSporophyteisthedominantphase.Sporophytes\nreproduce by means of spores. Spores are\nproduced in sporangium. The sporangia\nbearing leaves are called sporophyll. Most of\nthe plants produce only one type of spore either\nmicrospore or megaspore (homosporous). In\nsome plants both microspore and megaspore\nare produced (heterosporous).\nSpores give rise to gametophytic generation\ncalled prothallus, which is short lived and\nindependent. The gametophytes produce\nthe multicellular sex organs, antheridium\nwhich produces antherozoid (male gamete)\nand archegonium which contains an egg\n(female gamete). The antherozoid fertilizes\nwith egg and form diploid zygote. It develops\ninto an embryo which is differentiated into\nsporophyte.",
+      "source_pages": [
+        197
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.4.1",
+      "title": "Classification of Pteridophytes",
+      "content": "Pteridophytes are classified into four\nclasses. They are:\n1. Psilopsida (Eg. Psilotum)\n2. Lycopsida (Eg. Lycopodium)\n3. Sphenopsida (Eg. Equisetum)\n4. Pteropsida (Eg. Nephrolepis)\nPsilotum Lycopodium\nEquisetum Nephrolepis\nFigure 17.10 Pteridophytes\nMore to Know\nLycopodium, is known as club moss.\nEquisetum is known as horse tail.",
+      "source_pages": [
+        197
+      ],
+      "parent_topic_id": "17.4"
+    },
+    {
+      "topic_id": "17.4.2",
+      "title": "Economic importance of Pteridophytes",
+      "content": "• Ferns are used as ornamental plants.\n• The rhizome and petioles of Dryopteris yield\nthe vermifuge drug.\n• The sporocarp of Marsilea (Water fern) is\nused as food by some people.\nTable 17.5 Difference between Bryophytes and\nPteridophytes\nBryophytes Pteridophytes\nPlant body cannot\nbe differentiated into\nroot, stem and leaf.\nPlant body can be\ndifferentiated into root,\nstem and leaf.\nBryophytes are\namphibians.\nPteridophytes are true\nland plants.\nVascular tissues are\nabsent.\nVascular tissues are\npresent.\nThe dominant phase\nof the plant body is\ngametophyte.\nThe dominant phase\nof the plant body is\nsporophyte.\nSporophytic\ngeneration depends\non the gametophytic\ngeneration.\nE.g. Riccia\nGametophytic generation\ndoes not depend on\nsporophytic generation.\nEg. Selaginella",
+      "source_pages": [
+        197,
+        198
+      ],
+      "parent_topic_id": "17.4"
+    },
+    {
+      "topic_id": "17.5",
+      "title": "Gymnosperms",
+      "content": "Gymnosperm are naked seed plant, i.e. the\novule is not enclosed by ovary. Gymnosperms\nhave two phases in its life cycle (Gametophytic\nand Sporophytic). Sporophytic plant body is\ndominant and it is differentiated into root,\nstem and leaf. They have well developed\nvascular tissues (xylem and phloem). The\nwater conducting tissue is tracheid and the\nfood conducting tissue is sieve cell. They\nhave cone in which sporangia and spores are\nproduced.",
+      "source_pages": [
+        198
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.5.1",
+      "title": "Classification of Gymnosperms",
+      "content": "Gymnosperm are classified into four\ndifferent types. They are:\n1. Cycadales        2. Ginkgoales\n3. Coniferales       4. Gnetales\nCycadales\nThese are palm like small plants (erect and\nunbranched). Leaves are pinnately compound\nforming a crown. They have tap root system and\ncoralloid root. E.g. Cycas sps.\nGinkgoales\nThese are large trees with fan shaped leaves.\nGinko biloba is the only living species in the\ngroup. They produce unpleasant smell.\nConiferales\nThese are evergreen trees with cone like\nappearance. They have needle like leaves or\nscale leaves. Seeds are winged and produced in\nfemale cone. E.g. Pinus sps.\nGnetales\nGnetales are small group of plants. They\npossess advanced characters like angiosperm.\nOvules are naked but, developed on flower like\nshoot. E.g. Gnetum sps.",
+      "source_pages": [
+        198
+      ],
+      "parent_topic_id": "17.5"
+    },
+    {
+      "topic_id": "17.5.2",
+      "title": "Economic importance of Gymnosperms",
+      "content": "• Woods of many conifers are used in the\npaper industries. E.g. Pinus, Agathis\n• Conifers are the sources of soft wood\nfor construction, packing and plywood\nindustry. E.g. Cedrus, Agathis\n• Turpentine, an essential oil, extracted\nfrom the resin of Pinus is used for paint\npreparation. It is also used medicinally to\nget relief from pain, bronchitis etc.,\n• Seeds of Pinus gerardiana are edible.\n• Ephedrine is an alkaloid extracted from\nEphedra. It cures asthma and respiratory\nproblems.\n• Araucaria bidwillii is an ornamental plant.",
+      "source_pages": [
+        198
+      ],
+      "parent_topic_id": "17.5"
+    },
+    {
+      "topic_id": "17.6",
+      "title": "Angiosperms",
+      "content": "The term ‘Angiosperm’ is derived from\ntwo Greek words, i.e. ‘angio’ which means\nbox or closed and ‘sperma’ which means seed.\nHabit of the plants may be herb (Solanaum\nmelongena), shrub (Hibiscus rosasinensis) and\ntree (Mangifera indica - Mango). They have well\ndeveloped vascular tissues called xylem and\nphloem. Xylem contains vessel, tracheid, xylem\nparenchyma and xylem fibre. Phloem contains\nsieve tubes, phloem parenchyma, companion\ncells and phloem fibres.",
+      "source_pages": [
+        198
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.6.1",
+      "title": "Classification of Angiosperms",
+      "content": "Angiosperms are divided into two classes.\nThey are:\n• Dicotyledons   • Monocotyledons\nFigure 17.11 Gymnosperms\nCycas Ginko biloba\nPinus Gnetum\nCharacteristic features of\nDicotyledons\n• Seed has two cotyledons.\n• Plants have tap root system and leaves are\nwith reticulate venation.\n• Flowers are tetramerous or pentamerous.\nCalyx and corolla are well differentiated.\n• Pollination occurs mostly by insects.\n• Examples are: Bean, Mango, Neem\nCharacteristic features of\nMonocotyledons\n• Seed has only one cotyledon.\n• Plants have fibrous root system, and leaves\nare with parallel venation.\n• Flowers are trimerous and not differentiated\ninto calyx and corolla.\n• Pollination occurs mostly by wind.\n• Examples are: Grass, Paddy, Banana.\nActivity 3\nCollect some flowering plants from your\nsurrounding and classify them as monocot or\ndicot based on their root system and venation.",
+      "source_pages": [
+        198,
+        199
+      ],
+      "parent_topic_id": "17.6"
+    },
+    {
+      "topic_id": "17.7",
+      "title": "Taxonomy",
+      "content": "Taxonomy is the branch of biology\nthat deals with the study of identification,\nclassification, description and nomenclature\nof living organisms. The word taxonomy is\nderived from two Greek words (Taxis means\narrangement and Nomos means laws). The\nword 'taxonomy' was first coined by Augustin-\nPyramus de Candolle.",
+      "source_pages": [
+        199
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.7.1",
+      "title": "Classification",
+      "content": "Plants are arranged into different groups\nand categories on the basis of similarities and\ndifferences. It is called classification. There are\nfour types of classification.\n1. Artificial system of classification\n2. Natural system of classification\n3. Phylogenetic system of classification\n4. Modern system of classification\n1. Artificial system of classification\nThis is the earliest system of classification in\nplants. Plants are classified on the basis of one or\nfew morphological characters. The most famous\nartificial system of classification is Linnaeus\nclassification which was proposed by Carolus\nLinnaeus in his book Species plantarum.\n2. Natural system of classification\nIn this system, plants are classified on the\nbasis of several characters. Bentham and\nHooker’s classification is an example of natural\nsystem of classification. This system of\nclassification is based on morphological and\nreproductive characters of the seeded plants.\nBentham and Hooker published their natural\nsystem of classification in their book named\nGeneral Plantarum in three volumes. This\nclassification is widely used in many herbaria\nand botanical gardens all over the world.",
+      "source_pages": [
+        199
+      ],
+      "parent_topic_id": "17.7"
+    },
+    {
+      "topic_id": "17.8",
+      "title": "Binomial Nomenclature",
+      "content": "The naming of an organisms with two\nwords is known as Binomial Nomenclature.\nFor example, the binomial name of mango is\nMangifera indica. Here the first word Mangifera\nrefers to the genus name and the second word\nindica refers to the species name.\nBinomial name was first introduced by\nGaspard Bauhin in the year of 1623. Binomial\nsystem was implemented by Linnaeus in\nhis book, Species Plantarum. The system of\nnaming the plants on scientific basis is known as\nBotanical nomenclature.\nHerbarium is the collection of\npressed, dried plants pasted on\na sheet and arranged according\nto any one of the accepted systems of\nclassification.\nLargest Herbarium of India is in\nKolkata, which has more than\n10,00,000 (one million) species\nof herbarium specimens.",
+      "source_pages": [
+        199,
+        200
+      ],
+      "parent_topic_id": null
+    },
+    {
+      "topic_id": "17.9",
+      "title": "Uses of medicinal plants",
+      "content": "Plants are useful to us in many ways.\nSome plants along with their parts are used as\nmedicines. Uses of some medicinal plants are\ngiven below.\nAcalypha indica (Kuppaimeni)\n• It belongs to the family\nEuphorbiaceae.\n• The paste obtained from\nthe leaves of this plant is\nused to cure the burns on\nthe skin.\n• The juice of this plant leaves is mixed with\nlemon juice to cure ringworm.\nFigure 17.12 Acalypha indica\nSeeded plants (Division)\nDicotyledonae\nClass\nGymnospermae\n(3 families)\nMonocotyledonae\nMonochlamydeae\nPolypetalae\nSub Class Gamopatalae\nThalamiflorae\nDisciflorae\nSeries\nCaliciflorae\nInferae\nHeteromerae\nBicarpellatae\nOutline of Bentham and Hooker’s System of Classification\nActivity 4\nCollect some plants which are growing\ninside your school area. Write their\nvernacularname,binomialnameandclassify\nthem into dicotyledons or monocotyledons\nin the given table.\nVernacular\nname\nBinomial\nname\nMonocotyledons/\nDicotyledons\nInfo bits\nThe rules and recommendations regarding\nbinomial nomenclature were found in\nICBN (International Code of Botanical\nNomenclature). Now it is known as ICN\n(International Code of Nomenclature).\nAegle marmelos (Vilvam)\n• It belongs to the family Rutaceae.\n• The unripe fruit of this tree is used to treat\nindigestion.\n• It is used to cure chronic diarrhoea and\ndysentery.\nFigure 17.13 Aegle marmelos\nSolanum trilobatum\n(Thoodhuvalai)\n• It belongs to the family Solanaceae.\n• The leaves and fruits of this plant cure cough\nand cold.\n• It is widely used in the treatment of\ntuberculosis and bronchial asthma.\nFigure 17.14 Solanum trilobatum\nPhyllanthus amarus (Keezhanelli)\n• It belongs to the family Euphorbiaceae.\n• The entire plant is used for\nthe treatment of jaundice.\n• It gives additional\nstrength to human liver\nand it is used to treat\nother liver disorders.\nAloe vera (Sothu Katrazhai)\n• It belongs to the family Liliaceae.\n• Leaves of this plant is used to cure piles and\ninflammations on the skin.\n• It cures peptic ulcer.\nFig.17.16 Aloe vera",
+      "source_pages": [
+        200,
+        201
+      ],
+      "parent_topic_id": null
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "17.1",
+      "title": "Classification of algae based on pigments",
+      "source_page": 193,
+      "columns": [
+        "Class",
+        "Example",
+        "Types of Pigments",
+        "Reserve food material"
+      ],
+      "rows": [
+        [
+          "Bluegreen algae (Cyanophyceae)",
+          "Ocillatoria",
+          "Phycocyanin",
+          "Cyanophycean Starch"
+        ],
+        [
+          "Green algae (Chlorophyceae)",
+          "Chylamydomonas",
+          "Chlorophyll",
+          "Starch"
+        ],
+        [
+          "Brown algae (Phaeophyceae)",
+          "Laminaria",
+          "Fucoxanthin",
+          "Laminarian starch and Manitol"
+        ],
+        [
+          "Red algae (Rhodophyceae)",
+          "Polysiphonia",
+          "Phycoerythirin",
+          "Floridian Starch"
+        ]
+      ]
+    },
+    {
+      "table_id": "17.2",
+      "title": "Diseases caused by fungi in plants",
+      "source_page": 195,
+      "columns": [
+        "Pathogen",
+        "Name of the Disease"
+      ],
+      "rows": [
+        [
+          "Fusarium oxysporum",
+          "Wilt disease in cotton"
+        ],
+        [
+          "Cercospora personata",
+          "Tikka disease in ground nut"
+        ],
+        [
+          "Colletotrichum falcatum",
+          "Red rot in sugar cane"
+        ],
+        [
+          "Pyricularia oryzae",
+          "Blast disease in paddy"
+        ],
+        [
+          "Albugo candida",
+          "White rust in radish"
+        ]
+      ]
+    },
+    {
+      "table_id": "17.3",
+      "title": "Diseases caused by fungi in human",
+      "source_page": 195,
+      "columns": [
+        "Name of the Fungi",
+        "Name of the Disease"
+      ],
+      "rows": [
+        [
+          "Trichophyton sp.",
+          "Ring worm (Circular rash on the skin)"
+        ],
+        [
+          "Microsporum furfur",
+          "Dandruff"
+        ],
+        [
+          "Tinea pedis",
+          "Athletes foot"
+        ]
+      ]
+    },
+    {
+      "table_id": "17.4",
+      "title": "Difference between algae and fungi",
+      "source_page": 195,
+      "columns": [
+        "Algae",
+        "Fungi"
+      ],
+      "rows": [
+        [
+          "Autotrophs",
+          "Heterotrophs"
+        ],
+        [
+          "Have pigments",
+          "Have no pigments"
+        ],
+        [
+          "Starch",
+          "Glycogen and oil"
+        ],
+        [
+          "Some prokaryotic (Nostac, Anabenae)",
+          "All eukaryotic (Agaricus)"
+        ]
+      ]
+    },
+    {
+      "table_id": "17.5",
+      "title": "Difference between Bryophytes and Pteridophytes",
+      "source_page": 197,
+      "columns": [
+        "Bryophytes",
+        "Pteridophytes"
+      ],
+      "rows": [
+        [
+          "Plant body not differentiated into root, stem and leaf",
+          "Plant body differentiated into root, stem and leaf"
+        ],
+        [
+          "Amphibians",
+          "True land plants"
+        ],
+        [
+          "Vascular tissues absent",
+          "Vascular tissues present"
+        ],
+        [
+          "Gametophyte dominant",
+          "Sporophyte dominant"
+        ],
+        [
+          "Sporophytic generation depends on gametophytic generation (Riccia)",
+          "Gametophytic generation does not depend on sporophytic generation (Selaginella)"
+        ]
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "activity_number": 1,
+      "description": "Take a piece of bread, pour some water on it\nand cover it for four days. After four days place\nthe bread on a slide and observe it through\nmicroscope. What will you see? Name the\norganisms which you see in the slide.",
+      "source_page": 195
+    },
+    {
+      "activity_number": 2,
+      "description": "Visit a nearby nursery and observe how\nSphagnum is used in horticulture and make\na note on it.",
+      "source_page": 197
+    },
+    {
+      "activity_number": 3,
+      "description": "Collect some flowering plants from your\nsurrounding and classify them as monocot or\ndicot based on their root system and venation.",
+      "source_page": 199
+    },
+    {
+      "activity_number": 4,
+      "description": "Collect some plants which are growing\ninside your school area. Write their\nvernacularname,binomialnameandclassify\nthem into dicotyledons or monocotyledons\nin the given table.",
+      "source_page": 200
+    }
+  ],
+  "diagrams": [
+    {
+      "figure_id": "17.1",
+      "caption": "Algae",
+      "source_page": 193
+    },
+    {
+      "figure_id": "17.2",
+      "caption": "Tikka disease in groundnut leaves",
+      "source_page": 194
+    },
+    {
+      "figure_id": "17.3",
+      "caption": "Rhizopus",
+      "source_page": 194
+    },
+    {
+      "figure_id": "17.4",
+      "caption": "Penicillium notatum",
+      "source_page": 194
+    },
+    {
+      "figure_id": "17.5",
+      "caption": "Agaricus",
+      "source_page": 194
+    },
+    {
+      "figure_id": "17.6",
+      "caption": "Yeast",
+      "source_page": 194
+    },
+    {
+      "figure_id": "17.7",
+      "caption": "Diseases caused by fungi in plants",
+      "source_page": 195
+    },
+    {
+      "figure_id": "17.8",
+      "caption": "Diseases caused by Fungi in human",
+      "source_page": 195
+    },
+    {
+      "figure_id": "17.9",
+      "caption": "Bryophytes",
+      "source_page": 196
+    },
+    {
+      "figure_id": "17.10",
+      "caption": "Pteridophytes",
+      "source_page": 197
+    },
+    {
+      "figure_id": "17.11",
+      "caption": "Gymnosperms",
+      "source_page": 198
+    },
+    {
+      "figure_id": "17.12",
+      "caption": "Acalypha indica",
+      "source_page": 200
+    },
+    {
+      "figure_id": "17.13",
+      "caption": "Aegle marmelos",
+      "source_page": 201
+    },
+    {
+      "figure_id": "17.14",
+      "caption": "Solanum trilobatum",
+      "source_page": 201
+    },
+    {
+      "figure_id": "17.16",
+      "caption": "Aloe vera",
+      "source_page": 201
+    },
+    {
+      "figure_id": "17.15",
+      "caption": "Phyllanthus amarus",
+      "source_page": 201
+    }
+  ],
+  "chapter_summary": "¾\n¾ Algae are chlorophyll bearing, simple,\nprimitive plants and they are autotrophs.\n¾\n¾ Gametophytic thallus is dominant phase in\nBryophytes\n¾\n¾ Parasites have special roots called haustoria.\n¾\n¾ Pteridophytes are the first true land plants.\nThey are vascular cryptogams.\n¾\n¾ Gymnosperms are the naked seeded plants.\n¾\n¾ Angiosperms are the closed seeded plants\n(Ovules are enclosed by the ovary).\n¾\n¾ Angiosperms are divided into two classes,\nnamely dicotyledons and monocotyledons.\n¾\n¾ Scientific method of naming the plants with\ntwowordsisknownasBinomialNomenclature.\n¾\n¾ The paste obtained from the leaves of\nAcalypha indica cures burns on the skin.\n¾\n¾ The leaves, flowers and fruits of Solanum\ntrilobatum cure cough and cold.\nFigure 17.15 Phyllanthus amarus",
+  "glossary": "Haustoria Special roots present in parasites.\nMycorrhiza Symbiotic association of fungi with higher plant roots.\nEpiphytes Plants growing upon other plants.\nAutotroups Organisms which prepare their own food.\nHeterotrophs Organisms which depend on other organisms for their nutrition.\nVascular tissues Tissues which conduct water and minerals.\nPolypetalae Petals which are many but not united.\nGamopetalae United petal\nMonochlamydeae\nFlower with single whorl of perianth which can not be differentiated into calyx\nand corolla.",
+  "exercises": {
+    "multiple_choice_questions": [
+      {
+        "question": "Solanum trilobatum is the binomial name of Thoothuvalai. The word ‘Solanum’ refers to",
+        "options": [
+          "Species",
+          "Genus",
+          "Class",
+          "Orders"
+        ]
+      },
+      {
+        "question": "Floridian starch is a reserve food material of",
+        "options": [
+          "Chloroplyceae",
+          "Phaeophyceae",
+          "Rhodophyceae",
+          "Cyanophyceae"
+        ]
+      },
+      {
+        "question": "An example for colonial form of algae is",
+        "options": [
+          "Oscillatoria",
+          "Nostac",
+          "Volvox",
+          "Chlorella"
+        ]
+      },
+      {
+        "question": "One of the following is an edible mushroom",
+        "options": [
+          "Polyporus",
+          "Agaricus",
+          "Pennicillium",
+          "Aspergillus"
+        ]
+      },
+      {
+        "question": "Plants that prevent soil erosion are",
+        "options": [
+          "algae",
+          "fungi",
+          "bryophytes",
+          "pteridophytes"
+        ]
+      },
+      {
+        "question": "The first land plants are",
+        "options": [
+          "bryophytes",
+          "pteridophytes",
+          "gymnosperm",
+          "angiosperm"
+        ]
+      },
+      {
+        "question": "The well-developed sporophytic plant body is seen in",
+        "options": [
+          "bryophytes",
+          "pteridophytes",
+          "gymnosperms",
+          "angiosperms"
+        ]
+      },
+      {
+        "question": "Binominal Nomenclature was first introduced in the year",
+        "options": [
+          "1970",
+          "1975",
+          "1978",
+          "1623"
+        ]
+      },
+      {
+        "question": "Penicillin is an antibiotic which is extracted from",
+        "options": [
+          "algae",
+          "fungi",
+          "bryophytes",
+          "pteridophytes"
+        ]
+      }
+    ],
+    "fill_in_the_blanks": [
+      "The word ‘Taxonomy’ is derived from _________",
+      "Binomialnomenclature wasfirstintroduced by ____________",
+      "The book 'Genera Plantarum' was published by ____________",
+      "Monocotyledon seed bears only ________ cotyledon.",
+      "Brown algae belongs to _________class.",
+      "Agar Agar is obtained from ________algae.",
+      "The reserve food material of fungi are _________ and __________",
+      "The first true land plant is ____________",
+      "Xylem and phloem are absent in________ plants.",
+      "Reticulate venation is present in _______ plants."
+    ],
+    "true_or_false": [
+      "In polypetalae, the petals are free.",
+      "Binomial name should contain more than two words.",
+      "Artificial system of classification is based on a few characters of the plant.",
+      "Cell wall of fungi is made up of chitin.",
+      "Pinus is a closed seeded plant.",
+      "All bryophytes are hydrophytes.",
+      "Dicotyledonshavewelldevelopedcharacters than the gymnosperms.",
+      "Mosses are the well developed plant in bryophytes.",
+      "The dominant phase of the bryophytes is sporophyte.",
+      "The dominant phase of the pteridophyte is gametophytic phase."
+    ],
+    "match_the_following": {
+      "left": [
+        "Cyanophyceae",
+        "Chlorophyceae",
+        "Phaeophyceae",
+        "Rhodophyceae"
+      ],
+      "right": [
+        "Green algae",
+        "Blue green algae",
+        "Red algae",
+        "Brown algae"
+      ]
+    },
+    "very_short_answer_questions": [
+      "Define - Thallus.",
+      "What is meant by binomial nomenclature? Give example.",
+      "Write any two characters of dicotyledons.",
+      "Seeds of gymnosperm plants are naked. Why?",
+      "Write any two economic importance of fungi."
+    ],
+    "short_answer_questions": [
+      "Write a short note on natural system of classification.",
+      "Write any three economic importance of algae.",
+      "Write the differences between algae and fungi.",
+      "How many classes are there in bryophytes? What are they?",
+      "Write any four characters of pteridophytes."
+    ],
+    "long_answer_questions": [
+      "Draw the outline of Bentham and Hooker's system of classification.",
+      "Write any five differences between monocot and dicot plants.",
+      "Write the differences between gymnosperm and angiosperm.",
+      "Write the economic importance of gymnosperms.",
+      "Write the names of medicinal plants and explain their uses."
+    ],
+    "assertion_reason": []
+  },
+  "source_pages": [
+    {
+      "page_number": 192,
+      "pdf_page_number": 196,
+      "content": "Introduction\nThe living organisms found on the earth\ndiffer in their structures, habit, habitat, mode of\nnutrition and physiology. The estimated number\nof plant species on the earth is 8.7 million\n(1 million = 10 lakhs). Among them 6.5 million\nspecies are living on land and 2.2 million species\nare living in the ocean. Out of them 4,00,000\nspecies are flowering plants. The living organisms\nshow lot of similarities and differences so that they\ncan be arranged into many groups systematically.\nIn traditional system of classification, plant\nkingdom is divided into two sub-kingdoms called\nnon flowering plants (Cryptogams) and flowering\nplants (Phenerogams). Thalophyta, bryophyta\nand pteridophyt are non flowering plants. In this\nlesson,wewillstudyaboutalgae,fungi,bryophytes,\npteridophytes and classification of plants.\n17.1 Algae\nAlgae is a latin word (Algae - Sea weeds).\nThey are chlorophyll bearing, simple and\nprimitive plants. These plants are autotrophs.\nAlgae belongs to thallophyta and the plant body\nof algae is called thallus. i.e. the plant body is\nnot differentiated into root, stem and leaf.\nMost of the algae are living in aquatic\nregion. It may be fresh water or marine water.\nVery few algae can survive in wet soil. Some\nalgae are very minute and float on the surface of\nthe water. These algae are called phytoplankton.\nSome of the algae are symbionts (Algae\nliving with fungi and they both are mutually\nbenefitted). E.g. Lichen. A few species of algae\nare epiphytes. The branch of study of algae is\ncalled phycology or algalogy. Algae reproduces\nby three methods. They are:\n• Vegetative reproduction takes place by\nfragmentation. E.g. Spirogyra.\n• Asexual reproduction takes place by spore\nformation. E.g. Chlamydomonos.\n• Sexual reproduction takes place by means of\nfusion of gametes. E.g. Spirogyra, Chara.\n17.1.1 \nClarification of Algae\nAlgae are classified into different classes\nbased on the pigments. They are given in\nTable 17.1.\nLearning Objectives\nAfter the completion of this lesson, students will be able to:\n know the general characteristics of algae.\n classify the types of algae based on the pigmentation.\n know about the salient features, mode of nutrition, classification and the uses of fungi.\n differentiate bryophytes from pteridophytes.\n list out the importance of medicinal plants and their uses.\n understand the classes of angiosperms and their charecteristics.\n tabulate Bentham and Hooker’s classification of seeded plants.\nPLANT KINGDOM\n17\nU N I T"
+    },
+    {
+      "page_number": 193,
+      "pdf_page_number": 197,
+      "content": "17.1.2 Economic importance\nFood\nAlgae are consumed\nas food by people in Japan,\nEngland and also in India.\nE.g. Ulva, Spirulina, Chlorella\netc. Some algae are used as\nfood for domestic animals.\nE.g. Laminaria, Ascophyllum.\nAgriculture\nSome of the blue green algae are essential\nfor the fixing of atmospheric nitrogen into the\nsoil, which increases the fertility of the soil.\nE.g. Nostoc, Anabaena.\nAgar Agar\nAgar agar is extracted from some red algae,\nnamely Gelidium and Gracillaria. It is used to\nprepare growth medium in laboratories.\nIodine\nIodine is obtained from brown algae like\nLaminaria.\nTable 17.1 Classification of algae based on pigments\nClass Example Types of Pigments Reserve food material\nBluegreen algae (Cyanophyceae) Ocillatoria Phycocyanin Cyanophycean Starch\nGreen algae (Chlorophyceae) Chylamydomonas Chlorophyll Starch\nBrown algae (Phaeophyceae) Laminaria Fucoxanthin Laminarian starch and Manitol\nRed algae (Rhodophyceae) Polysiphonia Phycoerythirin Floridian Starch\nSpace travel\nChlorella pyrenoidosa is used in space travel\nto get rid of CO2 and to decompose human\nwastes.\nSingle Cell Protein (SCP)\nSome of the single cell algae and blue green\nalgae are used to produce protein. E.g. Chlorella,\nSpirulina.\n17.2 Fungi\nFungi (Singular – Fungus) belongs to\nthallophyta. Its plant body is not differentiated\ninto root, stem, and leaves. The plant body of\nfungus consists of filament like structures called\nhyphae. Several hyphae are arranged in the\nform of network called mycelium. The cells of\nfungi are multicellular and eukaryotic. Some\nspecies of fungi like yeast are unicellular and\neukaryotic. Cell wall of fungi is made up of a\nchemical substance called chitin.\nThe reserve food materials of fungi are\nglycogen and oil. They have no starch because\nthey have no chlorophyll pigments. So, they are\nheterotrophs. Heterotrophs are of three types\nnamely, parasites, saprophytes and symbionts.\nSome species of fungus live as parasites.\nThey absorb food from the living organisms\nwith the help of special root called haustoria.\nE.g. Cercospora personata. It affects groundnut\nplants and cause Tikka disease.\nFigure 17.1 Algae\nOscillatoria\nChylamydomonas\nLaminaria\nPolysiphonia\nThe branch of study of fungus is\ncalled mycology."
+    },
+    {
+      "page_number": 194,
+      "pdf_page_number": 198,
+      "content": "Figure 17.2 Tikka disease in groundnut leaves\nSome species of fungi live as saprophytes.\nThey grow upon the dead and decaying organic\nmatters and get food from them. E.g. Rhizopus.\nFigure 17.3 Rhizopus\nSome species of fungi are living with algae\nand mutually benefitted. E.g. Lichen. Some of\nthem live symbiotically with higher plants in\ntheir roots called Mycorrhizae\n17.2.1 \nClassification of Fungi\nFungi are classified into different classes as\ngiven below.\nClass 1\nPhycomycetes\nClass 2\nAscomycetes\nClass 3\nBasidiomycetes\nClass 4\nDeuteromycetes\nMyxomycetes Eumycetes\nFungi\n17.2.2 \nEconomic importance of\nFungi\nFungi are useful to us in many ways. The\nimportance of fungi are given below.\nAntibiotic\nPenicillin (Penicillium notatum) and\nCephalosporin which cure different diseases are\nobtained from fungi.\nFigure 17.4 Penicillium notatum\nFood\nMushroom contains rich protein and\nminerals. The most common edible mushroom\nis Agaricus (Button mushroom).\nFigure 17.5 Agaricus\nVitamins\nFungus like Ashbya gospii and Eremothecium\ngoshbyii) are used to produce vitamin B2\n(riboflavin).\nAlcohol\nFungus like yeast contain enzymes invertase\nand zymase, which ferment the sugar molasses\ninto alcohol.\nFigure 17.6 Yeast"
+    },
+    {
+      "page_number": 195,
+      "pdf_page_number": 199,
+      "content": "More to Know\nClaviceps purpuriya is the hallucinogenic fungi\nwhich causes greatest damages to the frustrated\nyouth by giving unreal, extraordinary lightness\nand hovering sensations.\nAspergillus species cause allergy to children\nwhile Cladosporium protects against allergy.\n17.2.3 \nHarmful effects of Fungi\nFungi cause various diseases in plants and\nanimals. They are given in the tables below.\nTable 17.2 Diseases caused by fungi in plants\nPathogen Name of the Disease\nFusarium\noxysporum\nWilt disease in cotton\nCercospora\npersonata\nTikka disease in ground\nnut\nColletotrichum\nfalcatum\nRed rot in sugar cane\nPyricularia oryzae Blast disease in paddy\nAlbugo candida White rust in radish\nWilt disease of Cotton Red rot of Sugar cane\nBlast disease of Paddy White rust of Radish\nFigure.17.7 Diseases caused by fungi in plants\nInfo bits\nFungi are placed as third kingdom in\nR.H. Wittekar’s five kingdom of classification\nbecause of absence of chlorophyll and starch.\nTable 17.3 Diseases caused by fungi in human\nName of the\nFungi\nName of the Disease\nTrichophyton sp.\nRing worm\n(Circular rash on the skin)\nMicrosporum\nfurfur\nDandruff\nTinea pedis Athletes foot\nActivity 1\nTake a piece of bread, pour some water on it\nand cover it for four days. After four days place\nthe bread on a slide and observe it through\nmicroscope. What will you see? Name the\norganisms which you see in the slide.\nTable 17.4 Difference between algae and fungi\nAlgae Fungi\nAlgae are autotrophs. Fungi are heterotrophs.\nThey have pigments. They have no pigments\nReserve food\nmaterial is starch.\nReserve food materials\nare glycogen and oil.\nSome algae are\nprokaryotic in nature\nE.g: Cyanobacteria\n(Nostac, Anabenae)\nAll are eukaryotic\nnature.\nE.g: Agaricus\nFigure 17.8 Diseases caused by Fungi in human\nAthlete's foot\nRing worm\nDandruff"
+    },
+    {
+      "page_number": 196,
+      "pdf_page_number": 200,
+      "content": "Penicillin is known as Queen of\nMedicine. It was discovered by\nSir Alexander Fleming in 1928.\n17.3 Bryophytes\nBryophytes are the primitive and simplest\ngroup of plants. These are terrestrial and non-\nvascular cryptogams (They have no vascular\ntissues like xylem and phloem). Bryophytes\nlive on land and in water. Therefore, they are\nnamed as amphibians of plant kingdom. Water\nis essential to complete their life cycle.\nBryophytes have distinct alternation\nof generation. Gametophyte generation is\ndominant and sporophytic generation is\nsmall. Sporophytic generation depends on the\ngametophytic generation. The gametophytic\nplant can be either thalloid (liverworts) or\nleafy (mosses). The plant remains fixed to the\nsubstratum with the help of root like structure\ncalled rhizoid.\nSexual reproduction is oogamous type.\nThey have well developed sex organs like\nantheridia and archegonia. The male sex organ\nis antheridium, which produces antherozoid.\nThe female sex organ is archegonium which\ncontains an egg. Antherozoid swims with the\nhelp of water and reaches the archegonium.\nIt fertilizes the egg and forms zygote (2n).\nZygote is the first cell which develops into\nsporophytic generation and produces haploid\nspore (n) by meiosis. Spore is the first cell of\nthe gametophytic generation.\n17.3.1 \nClassification of\nBryophytes\nBryophytes are classified into three classes.\nThey are:\n1. Hepaticopsida (Liverworts)\n2. Anthocerotopsida (Hornworts)\n3. Bryopsida (Mosses)\nHepaticopsida (E.g. Riccia)\n• These are lower forms of bryophytes. They\nare simple in structure than moss.\n• Sporophyte is very simple and short lived.\nAnthocerotopsida (E.g. Anthoceros)\n• Gametophyte is undifferentiated thallus.\nRhizoids are unicellular and unbranched.\n• Protonemal stage is absent. Sporophyte is\ndifferentiated into foot and capsule only.\nBryopsida (E.g. Funaria)\n• These are higher forms in which the\ngametophyte is differentiated into stem, leaf\nand root like parts.\n• Protonemal stage is present.\n• Sporophytes are differentiated into foot,\nseta, and capsule.\n17.3.2  Economic importance\n• Bryophytes prevent soil erosion.\n• Sphagnam can absorb large amount of water.\nHence, it is used by the gardeners in nursery.\n• Peat which is a valuable fuel like coal is\nobtained from Sphagnum.\nFigure 17.9 Bryophytes\nAnthoceros Riccia Funaria"
+    },
+    {
+      "page_number": 197,
+      "pdf_page_number": 201,
+      "content": "Activity 2\nVisit a nearby nursery and observe how\nSphagnum is used in horticulture and make\na note on it.\n17.4    Pteridophytes\nPteridophytes are the first true land\nplants with xylem and phloem. Hence, they\nare called vascular cryptogams. The main\nplant body is differentiated into true root,\nstem and leaves.\nPteridophytes also exhibit alternation\nof generation. The diploid sporophytic phase\nalternateswiththehaploidgametophyticphase.\nSporophyteisthedominantphase.Sporophytes\nreproduce by means of spores. Spores are\nproduced in sporangium. The sporangia\nbearing leaves are called sporophyll. Most of\nthe plants produce only one type of spore either\nmicrospore or megaspore (homosporous). In\nsome plants both microspore and megaspore\nare produced (heterosporous).\nSpores give rise to gametophytic generation\ncalled prothallus, which is short lived and\nindependent. The gametophytes produce\nthe multicellular sex organs, antheridium\nwhich produces antherozoid (male gamete)\nand archegonium which contains an egg\n(female gamete). The antherozoid fertilizes\nwith egg and form diploid zygote. It develops\ninto an embryo which is differentiated into\nsporophyte.\n17.4.1 \nClassification of\nPteridophytes\nPteridophytes are classified into four\nclasses. They are:\n1. Psilopsida (Eg. Psilotum)\n2. Lycopsida (Eg. Lycopodium)\n3. Sphenopsida (Eg. Equisetum)\n4. Pteropsida (Eg. Nephrolepis)\nPsilotum Lycopodium\nEquisetum Nephrolepis\nFigure 17.10 Pteridophytes\nMore to Know\nLycopodium, is known as club moss.\nEquisetum is known as horse tail.\n17.4.2 \nEconomic importance of\nPteridophytes\n• Ferns are used as ornamental plants.\n• The rhizome and petioles of Dryopteris yield\nthe vermifuge drug.\n• The sporocarp of Marsilea (Water fern) is\nused as food by some people.\nTable 17.5 Difference between Bryophytes and\nPteridophytes\nBryophytes Pteridophytes\nPlant body cannot\nbe differentiated into\nroot, stem and leaf.\nPlant body can be\ndifferentiated into root,\nstem and leaf.\nBryophytes are\namphibians.\nPteridophytes are true\nland plants.\nVascular tissues are\nabsent.\nVascular tissues are\npresent.\nThe dominant phase\nof the plant body is\ngametophyte.\nThe dominant phase\nof the plant body is\nsporophyte.\nSporophytic\ngeneration depends\non the gametophytic\ngeneration.\nE.g. Riccia\nGametophytic generation\ndoes not depend on\nsporophytic generation.\nEg. Selaginella"
+    },
+    {
+      "page_number": 198,
+      "pdf_page_number": 202,
+      "content": "17.5 \nGymnosperms\nGymnosperm are naked seed plant, i.e. the\novule is not enclosed by ovary. Gymnosperms\nhave two phases in its life cycle (Gametophytic\nand Sporophytic). Sporophytic plant body is\ndominant and it is differentiated into root,\nstem and leaf. They have well developed\nvascular tissues (xylem and phloem). The\nwater conducting tissue is tracheid and the\nfood conducting tissue is sieve cell. They\nhave cone in which sporangia and spores are\nproduced.\n17.5.1 \nClassification of\nGymnosperms\nGymnosperm are classified into four\ndifferent types. They are:\n1. Cycadales        2. Ginkgoales\n3. Coniferales       4. Gnetales\nCycadales\nThese are palm like small plants (erect and\nunbranched). Leaves are pinnately compound\nforming a crown. They have tap root system and\ncoralloid root. E.g. Cycas sps.\nGinkgoales\nThese are large trees with fan shaped leaves.\nGinko biloba is the only living species in the\ngroup. They produce unpleasant smell.\nConiferales\nThese are evergreen trees with cone like\nappearance. They have needle like leaves or\nscale leaves. Seeds are winged and produced in\nfemale cone. E.g. Pinus sps.\nGnetales\nGnetales are small group of plants. They\npossess advanced characters like angiosperm.\nOvules are naked but, developed on flower like\nshoot. E.g. Gnetum sps.\n17.5.2 \nEconomic importance of\nGymnosperms\n• Woods of many conifers are used in the\npaper industries. E.g. Pinus, Agathis\n• Conifers are the sources of soft wood\nfor construction, packing and plywood\nindustry. E.g. Cedrus, Agathis\n• Turpentine, an essential oil, extracted\nfrom the resin of Pinus is used for paint\npreparation. It is also used medicinally to\nget relief from pain, bronchitis etc.,\n• Seeds of Pinus gerardiana are edible.\n• Ephedrine is an alkaloid extracted from\nEphedra. It cures asthma and respiratory\nproblems.\n• Araucaria bidwillii is an ornamental plant.\n17.6  Angiosperms\nThe term ‘Angiosperm’ is derived from\ntwo Greek words, i.e. ‘angio’ which means\nbox or closed and ‘sperma’ which means seed.\nHabit of the plants may be herb (Solanaum\nmelongena), shrub (Hibiscus rosasinensis) and\ntree (Mangifera indica - Mango). They have well\ndeveloped vascular tissues called xylem and\nphloem. Xylem contains vessel, tracheid, xylem\nparenchyma and xylem fibre. Phloem contains\nsieve tubes, phloem parenchyma, companion\ncells and phloem fibres.\n17.6.1 \nClassification of Angiosperms\nAngiosperms are divided into two classes.\nThey are:\n• Dicotyledons   • Monocotyledons\nFigure 17.11 Gymnosperms\nCycas Ginko biloba\nPinus Gnetum"
+    },
+    {
+      "page_number": 199,
+      "pdf_page_number": 203,
+      "content": "Characteristic features of\nDicotyledons\n• Seed has two cotyledons.\n• Plants have tap root system and leaves are\nwith reticulate venation.\n• Flowers are tetramerous or pentamerous.\nCalyx and corolla are well differentiated.\n• Pollination occurs mostly by insects.\n• Examples are: Bean, Mango, Neem\nCharacteristic features of\nMonocotyledons\n• Seed has only one cotyledon.\n• Plants have fibrous root system, and leaves\nare with parallel venation.\n• Flowers are trimerous and not differentiated\ninto calyx and corolla.\n• Pollination occurs mostly by wind.\n• Examples are: Grass, Paddy, Banana.\nActivity 3\nCollect some flowering plants from your\nsurrounding and classify them as monocot or\ndicot based on their root system and venation.\n17.7 Taxonomy\nTaxonomy is the branch of biology\nthat deals with the study of identification,\nclassification, description and nomenclature\nof living organisms. The word taxonomy is\nderived from two Greek words (Taxis means\narrangement and Nomos means laws). The\nword 'taxonomy' was first coined by Augustin-\nPyramus de Candolle.\n17.7.1 Classification\nPlants are arranged into different groups\nand categories on the basis of similarities and\ndifferences. It is called classification. There are\nfour types of classification.\n1. Artificial system of classification\n2. Natural system of classification\n3. Phylogenetic system of classification\n4. Modern system of classification\n1. Artificial system of classification\nThis is the earliest system of classification in\nplants. Plants are classified on the basis of one or\nfew morphological characters. The most famous\nartificial system of classification is Linnaeus\nclassification which was proposed by Carolus\nLinnaeus in his book Species plantarum.\n2. Natural system of classification\nIn this system, plants are classified on the\nbasis of several characters. Bentham and\nHooker’s classification is an example of natural\nsystem of classification. This system of\nclassification is based on morphological and\nreproductive characters of the seeded plants.\nBentham and Hooker published their natural\nsystem of classification in their book named\nGeneral Plantarum in three volumes. This\nclassification is widely used in many herbaria\nand botanical gardens all over the world.\n17.8 Binomial Nomenclature\nThe naming of an organisms with two\nwords is known as Binomial Nomenclature.\nFor example, the binomial name of mango is\nMangifera indica. Here the first word Mangifera\nrefers to the genus name and the second word\nindica refers to the species name.\nBinomial name was first introduced by\nGaspard Bauhin in the year of 1623. Binomial\nsystem was implemented by Linnaeus in\nhis book, Species Plantarum. The system of\nnaming the plants on scientific basis is known as\nBotanical nomenclature.\nHerbarium is the collection of\npressed, dried plants pasted on\na sheet and arranged according\nto any one of the accepted systems of\nclassification.\nLargest Herbarium of India is in\nKolkata, which has more than\n10,00,000 (one million) species\nof herbarium specimens."
+    },
+    {
+      "page_number": 200,
+      "pdf_page_number": 204,
+      "content": "17.9 Uses of medicinal plants\nPlants are useful to us in many ways.\nSome plants along with their parts are used as\nmedicines. Uses of some medicinal plants are\ngiven below.\nAcalypha indica (Kuppaimeni)\n• It belongs to the family\nEuphorbiaceae.\n• The paste obtained from\nthe leaves of this plant is\nused to cure the burns on\nthe skin.\n• The juice of this plant leaves is mixed with\nlemon juice to cure ringworm.\nFigure 17.12 Acalypha indica\nSeeded plants (Division)\nDicotyledonae\nClass\nGymnospermae\n(3 families)\nMonocotyledonae\nMonochlamydeae\nPolypetalae\nSub Class Gamopatalae\nThalamiflorae\nDisciflorae\nSeries\nCaliciflorae\nInferae\nHeteromerae\nBicarpellatae\nOutline of Bentham and Hooker’s System of Classification\nActivity 4\nCollect some plants which are growing\ninside your school area. Write their\nvernacularname,binomialnameandclassify\nthem into dicotyledons or monocotyledons\nin the given table.\nVernacular\nname\nBinomial\nname\nMonocotyledons/\nDicotyledons\nInfo bits\nThe rules and recommendations regarding\nbinomial nomenclature were found in\nICBN (International Code of Botanical\nNomenclature). Now it is known as ICN\n(International Code of Nomenclature)."
+    },
+    {
+      "page_number": 201,
+      "pdf_page_number": 205,
+      "content": "Aegle marmelos (Vilvam)\n• It belongs to the family Rutaceae.\n• The unripe fruit of this tree is used to treat\nindigestion.\n• It is used to cure chronic diarrhoea and\ndysentery.\nFigure 17.13 Aegle marmelos\nSolanum trilobatum\n(Thoodhuvalai)\n• It belongs to the family Solanaceae.\n• The leaves and fruits of this plant cure cough\nand cold.\n• It is widely used in the treatment of\ntuberculosis and bronchial asthma.\nFigure 17.14 Solanum trilobatum\nPhyllanthus amarus (Keezhanelli)\n• It belongs to the family Euphorbiaceae.\n• The entire plant is used for\nthe treatment of jaundice.\n• It gives additional\nstrength to human liver\nand it is used to treat\nother liver disorders.\nAloe vera (Sothu Katrazhai)\n• It belongs to the family Liliaceae.\n• Leaves of this plant is used to cure piles and\ninflammations on the skin.\n• It cures peptic ulcer.\nFig.17.16 Aloe vera\nPoints to Remember\n¾\n¾ Algae are chlorophyll bearing, simple,\nprimitive plants and they are autotrophs.\n¾\n¾ Gametophytic thallus is dominant phase in\nBryophytes\n¾\n¾ Parasites have special roots called haustoria.\n¾\n¾ Pteridophytes are the first true land plants.\nThey are vascular cryptogams.\n¾\n¾ Gymnosperms are the naked seeded plants.\n¾\n¾ Angiosperms are the closed seeded plants\n(Ovules are enclosed by the ovary).\n¾\n¾ Angiosperms are divided into two classes,\nnamely dicotyledons and monocotyledons.\n¾\n¾ Scientific method of naming the plants with\ntwowordsisknownasBinomialNomenclature.\n¾\n¾ The paste obtained from the leaves of\nAcalypha indica cures burns on the skin.\n¾\n¾ The leaves, flowers and fruits of Solanum\ntrilobatum cure cough and cold.\nFigure 17.15 Phyllanthus amarus"
+    },
+    {
+      "page_number": 202,
+      "pdf_page_number": 206,
+      "content": "GLOSSARY\nHaustoria Special roots present in parasites.\nMycorrhiza Symbiotic association of fungi with higher plant roots.\nEpiphytes Plants growing upon other plants.\nAutotroups Organisms which prepare their own food.\nHeterotrophs Organisms which depend on other organisms for their nutrition.\nVascular tissues Tissues which conduct water and minerals.\nPolypetalae Petals which are many but not united.\nGamopetalae United petal\nMonochlamydeae\nFlower with single whorl of perianth which can not be differentiated into calyx\nand corolla.\nTEXTBOOK EXERCISES\nI.Choose the best answer.\n1. Solanum trilobatum is the binomial name of\nThoothuvalai. The word ‘Solanum’ refers to\na) Species\t\t\t b) Genus\nc) Class\t\t\t d) Orders\n2. Floridian starch is a reserve food material of\na) Chloroplyceae\t\t b) Phaeophyceae\nc) Rhodophyceae\t\t d) Cyanophyceae\n3. An example for colonial form of algae is\na) Oscillatoria\t\t b) Nostac\nc) Volvox\t\t\td) Chlorella\n4. One of the following is an edible mushroom\na) Polyporus\t\t b) Agaricus\nc) Pennicillium\t\t d) Aspergillus\n5. Plants that prevent soil erosion are\na) algae\t\t b) fungi\nc) bryophytes d) pteridophytes\n6. The first land plants are\na) bryophytes\t   b) pteridophytes\nc) gymnosperm\t   d) angiosperm\n7. The well-developed sporophytic plant body\nis seen in\na) bryophytes\t\t b) pteridophytes\nc) gymnosperms\t\t d) angiosperms\n8. Binominal Nomenclature was first\nintroduced in the year\na) 1970 b)1975 c) 1978 d) 1623\n9. Penicillin is an antibiotic which is extracted\nfrom\na) algae\t\t\t b) fungi\nc) bryophytes\t\t d) pteridophytes\nII. \nFill in the blanks.\n1. The word ‘Taxonomy’ is derived from\n_________\n2. Binomialnomenclature wasfirstintroduced\nby ____________\n3. The book 'Genera Plantarum' was published\nby ____________\n4. Monocotyledon seed bears only ________\ncotyledon.\n5. Brown algae belongs to _________class.\n6. Agar Agar is obtained from ________algae.\n7. The reserve food material of fungi are\n_________ and __________\n8. The first true land plant is ____________\n9. Xylem and phloem are absent in________\nplants.\n10. Reticulate venation is present in _______\nplants."
+    },
+    {
+      "page_number": 203,
+      "pdf_page_number": 207,
+      "content": "III. \nState true or false. If false,\ncorrect the statement.\n1. In polypetalae, the petals are free.\n2. Binomial name should contain more than\ntwo words.\n3. Artificial system of classification is based on\na few characters of the plant.\n4. Cell wall of fungi is made up of chitin.\n5. Pinus is a closed seeded plant.\n6. All bryophytes are hydrophytes.\n7. Dicotyledonshavewelldevelopedcharacters\nthan the gymnosperms.\n8. Mosses are the well developed plant in\nbryophytes.\n9. The dominant phase of the bryophytes is\nsporophyte.\n10. The dominant phase of the pteridophyte is\ngametophytic phase.\nIV. Match the following.\nCyanophyceae Green algae\nChlorophyceae Blue green algae\nPhaeophyceae Red algae\nRhodophyceae Brown algae\nV. \nAnswer very briefly.\n1. Define - Thallus.\n2. What is meant by binomial nomenclature?\nGive example.\n3. Write any two characters of dicotyledons.\n4. Seeds of gymnosperm plants are naked.\nWhy?\n5. Write any two economic importance of\nfungi.\nVI. \nAnswer briefly.\n1. Write a short note on natural system of\nclassification.\n2. Write any three economic importance of\nalgae.\n3. Write the differences between algae and\nfungi.\n4. How many classes are there in bryophytes?\nWhat are they?\n5. Write any four characters of pteridophytes.\nVII. \nAnswer in detail.\n1. Draw the outline of Bentham and Hooker's\nsystem of classification.\n2. Write any five differences between monocot\nand dicot plants.\n3. Write the differences between gymnosperm\nand angiosperm.\n4. Write the economic importance of\ngymnosperms.\n5. Write the names of medicinal plants and\nexplain their uses.\nREFERENCE BOOKS\n1. Algae - A.V.S.S Sambamurty.\nI.K International publishing house.\n2. Bryophyta - Afroz Alam.\nI.K International publishing house.\n3. Pteridophyta - O.P.Sharma.\nMc Graw Hill Educations.\n4. Gymnosperms - S.P.Bhatnagar.\nNew Age Publishers.\n5. Taxonomy of Angiosperms - B.P.Pandey.\nS.Chand Publishers.\n6. Plant Kingdom - Theresa Greenaway.\nHodder Wayland Publishers.\nINTERNET RESOURCES\n1. https://www.topper.com>guides>biology\n2. https://www.britannica.com>science\n3. https://topper.com.>plant-kingdam\n4. https://merriam-webster.com>binomial"
+    },
+    {
+      "page_number": 204,
+      "pdf_page_number": 208,
+      "content": "Web link : https://www.plantscience4u.com/2018/08/10-medicinal-\nplants-and-their-uses-with.html#.XHZnyogzaM8\n(or) scan the QR Code\nPlant Kingdom\n• Open the Browser and type the URL link (or) Scan the QR Code.\n• Click the title “Medicinal plants and their uses\n• Select and view the images of Medicinal plants and their uses\n• Through this image u can identify the uses of medicinal plants\n*Pictures are indicative only\nSteps\nThrough this activity the students will learn\nabout Medicinal plants and their uses\nStep1 Step2 Step3 Step4\nICT CORNER\nConcept Map\nPlant Kingdom\n• Myxomycetes\n• Phycometes\n• Ascomycetes\n• Basidiomycetes\n• Deuteromycetes\nFungi\n• Psilopsida\n• Lycopsida\n• Sphenopsida\n• Pteropsida\nPteridophytes\n• Hepaticopsida\n• Anthocerotopsida\n• Bryopsida\nBryophytes Angiosperm\n• Monocotyledons\n• Dicotyledons\n• Cycadales\n• Ginkgoales\n• Coniferales\n• Gnetales\nGymnosperm\nAlgae\n• Blue green\nalgae\n• Green\nalgae\n• Brown\nalgae\n• Red algae"
+    }
+  ],
+  "extraction_notes": [
+    "PDF text extraction; original page text retained. Reading order, line breaks and spelling may reflect source PDF. Figures represented by captions; visual-only details may be missing. No exercise answers added."
+  ],
+  "concept_map": {
+    "raw_text": "Plant Kingdom\n• Myxomycetes\n• Phycometes\n• Ascomycetes\n• Basidiomycetes\n• Deuteromycetes\nFungi\n• Psilopsida\n• Lycopsida\n• Sphenopsida\n• Pteropsida\nPteridophytes\n• Hepaticopsida\n• Anthocerotopsida\n• Bryopsida\nBryophytes Angiosperm\n• Monocotyledons\n• Dicotyledons\n• Cycadales\n• Ginkgoales\n• Coniferales\n• Gnetales\nGymnosperm\nAlgae\n• Blue green\nalgae\n• Green\nalgae\n• Brown\nalgae\n• Red algae"
+  },
+  "ict_corner": "Web link : https://www.plantscience4u.com/2018/08/10-medicinal-\nplants-and-their-uses-with.html#.XHZnyogzaM8\n(or) scan the QR Code\nPlant Kingdom\n• Open the Browser and type the URL link (or) Scan the QR Code.\n• Click the title “Medicinal plants and their uses\n• Select and view the images of Medicinal plants and their uses\n• Through this image u can identify the uses of medicinal plants\n*Pictures are indicative only\nSteps\nThrough this activity the students will learn\nabout Medicinal plants and their uses\nStep1 Step2 Step3 Step4\nICT CORNER\n",
+  "references": "1. Algae - A.V.S.S Sambamurty.\nI.K International publishing house.\n2. Bryophyta - Afroz Alam.\nI.K International publishing house.\n3. Pteridophyta - O.P.Sharma.\nMc Graw Hill Educations.\n4. Gymnosperms - S.P.Bhatnagar.\nNew Age Publishers.\n5. Taxonomy of Angiosperms - B.P.Pandey.\nS.Chand Publishers.\n6. Plant Kingdom - Theresa Greenaway.\nHodder Wayland Publishers.\nINTERNET RESOURCES\n1. https://www.topper.com>guides>biology\n2. https://www.britannica.com>science\n3. https://topper.com.>plant-kingdam\n4. https://merriam-webster.com>binomial",
+  "class": 8
+}
